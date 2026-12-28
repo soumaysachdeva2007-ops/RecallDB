@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+build/
+outputs/*.joblib
+outputs/test_results.txt
+data/retrieved_events.csv
+data/training_features.csv

@@ -2,14 +2,18 @@
 
 A DSA revision planner that estimates recall risk and builds a queue within a time budget. Open **index.html** to use the web version. All assets use relative paths, so the app also works under a GitHub Pages project URL.
 
-## Publish on GitHub Pages
+[Open the live demo](https://recalldb.soumays.site/)
 
-1. Extract the ZIP. Create an empty public GitHub repository named RecallDB. Skip the starter README.
-2. Upload the **contents** of the extracted folder, including the subfolders. The repository should show index.html and assets/ side by side at the top level. Commit to main.
-3. In Settings → Pages, choose **Deploy from a branch**, then **main** and **/(root)**. Save.
-4. Once the Pages deployment succeeds, open **Visit site** in Pages settings. Use that URL even if a custom domain is inherited. No separate domain or build command is needed.
+## Seed 42 run (synthetic data only)
+The pipeline generated 5,291 records, including 4,331 later recall tests. The Python database exported all records unchanged. Chronological split at day 45: 3,422 training examples, 909 test examples.
 
-[GitHub Pages publishing instructions](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
+| Model | Accuracy | Log loss | Brier | ROC-AUC |
+|---|---:|---:|---:|---:|
+| Constant prior | 46.42% | 0.6961 | 0.2515 | 0.5000 |
+| Logistic Regression | 74.15% | 0.5055 | 0.1694 | 0.8284 |
+| Half-Life Regression | 74.15% | 0.4952 | 0.1658 | 0.8347 |
+
+These numbers measure learning on a simulator, not predictions for real students. The simulator explicitly uses a half-life equation, so HLR has a structural advantage. No claim of student learning improvement is justified.
 
 ## Use the app
 
@@ -23,7 +27,11 @@ A DSA revision planner that estimates recall risk and builds a queue within a ti
 
 The browser runs the exported Half-Life Regression and Logistic Regression coefficients and planner locally. It needs no Python server, API key, or installation. The public model uses synthetic data only. The simulator favours HLR. The results do not demonstrate real-world effectiveness. Personal entries update inputs without retraining the models.
 
-The included Python project handles training, custom paged storage, full mistake retrieval and tests. See [PYTHON.md](PYTHON.md) for the full workflow. On Windows, run these commands in PowerShell from this directory with Python installed.
+The included Python project handles training, custom paged storage, full mistake retrieval and tests. 
+
+## Run the Python project
+
+Use Python 3.11 or later. On Windows, run these commands in PowerShell from this directory with Python installed.
 
 ```powershell
 python -m venv .venv
@@ -34,3 +42,86 @@ python -m venv .venv
 ```
 
 The demo regenerates data/ and outputs/ including local joblib files. The exporter independently regenerates assets/model.js from seed 42. Commit the updated browser assets to publish changes. Keep real student data out of this public repository.
+
+On Linux or macOS, use `python3 -m venv .venv` and `.venv/bin/python` in place of the Windows interpreter path. To try another profile, pass `--student 12 --budget 60` to `demo.py`.
+
+## How the pipeline works
+
+```text
+Synthetic learning history -> Python 4 KB store -> reopened CSV export
+                               |
+                               v
+                       Python historical features
+                               |
+                   Logistic Regression + HLR
+                               |
+                 mastery + risk + time-budget planner
+                               |
+                       revision suggestions
+
+Synthetic mistakes -> TF-IDF -> vectors.vdb -> cosine search + K-Means
+```
+
+### Storage format
+
+The first 4096-byte page contains magic RDB1 (bytes 0-3), record count (bytes 4-7), and record size (bytes 8-11). Every later page holds up to 102 fixed-size records of 40 bytes each; the remaining bytes are zero padding. Each record has ten unsigned little-endian 32-bit integers in the CSV column order. The Python importer validates the schema and writes pages to a temporary file before atomically replacing the snapshot; the reader validates the header, file length and record ranges. The import/export interface is a bulk snapshot, not a full SQL database or append-safe transaction system.
+
+### Direct Python database usage
+
+```python
+from recall.database import Database
+
+db = Database("data/attempts.rdb")
+# Read only the requested student (sequential filter, not an index).
+for row in db.read_records(student_id=1):
+    print(row)
+# Export a filtered table.
+db.export_csv("data/student_1.csv", student_id=1)
+```
+
+The database uses only Python's standard library (struct, csv, pathlib, tempfile and os). No SQLite backend is used. It preserves the previous RDB1 page format so the old database snapshot is compatible. This is an educational fixed-schema store rather than a general relational DBMS.
+
+### Synthetic data and ML
+
+Each simulated learner studies 12 randomly chosen problems. The first event (review_no=0) records original study metadata and is excluded from ML labels. Later events sample binary recall from a simulated forgetting curve with hidden aptitude, difficulty, confidence, hints and previous outcomes. The generator repeats with a deterministic seed. All mistakes are simulated strings.
+
+The model predicts whether a review will succeed. Its features are difficulty, initial solve duration, hints, confidence, elapsed days, previous successes/failures, and a topic mastery proxy (successes+1)/(successes+failures+2). Only previous outcomes are used; same-day outcomes are withheld from other same-day mastery features. Event day 45 separates earlier training records from later test records for seed 42. This measures forecasting on simulated histories of existing learners, not generalization to entirely new students.
+
+HLR uses p = 2^(-t/h), where h = 2^(w dot x + b). Logistic Regression supplies a comparison. The constant baseline predicts the training set positive rate. HLR is favored in the simulator by construction; results don't establish real-world effectiveness.
+
+The planner uses risk = 1 - HLR recall probability and priority = risk * (2 - mastery) / minutes. It greedily accepts tasks if they fit the remaining time. It uses half of initial solving duration, clipped to 5–30 minutes, as a rough estimate. This is not an optimal scheduling algorithm. Each plan is for a simulated student, seven days after the final dataset event, using fitted models and the latest known history.
+
+### Outputs
+
+- data/synthetic_events.csv: raw simulated attempt/review events.
+- data/synthetic_mistakes.csv: simulated mistake notes.
+- data/attempts.rdb: persistent custom Python record file.
+- data/retrieved_events.csv: exported DB records, verified equal to input.
+- data/training_features.csv: historical features and labels.
+- data/vectors.vdb: saved TF-IDF arrays and IDs.
+- outputs/metrics.json: computed synthetic held-out scores.
+- outputs/demo_report.json: plan, dataset counts and example mistake retrieval.
+- outputs/mistake_clusters.csv: mistake notes with K-Means cluster assignments.
+- outputs/models.joblib / tfidf.joblib: regenerated when running the demo. Only load trusted locally generated model files.
+
+## What to improve next
+
+1. Review each module and reproduce the demo locally. Explain the generator, features and metrics independently.
+2. Add individual live attempt/revision logging and a paged record append operation.
+3. Collect consented real recall-test data or use an appropriate educational dataset; evaluate domain transfer and user-held-out performance.
+4. Compare scheduling policies fairly using a simulation or controlled equal-budget retention study.
+5. Swap TF-IDF for MiniLM embeddings; manually evaluate semantic retrieval and cluster quality.
+6. Add index/query support, richer vector storage and more query operations only after the ML pipeline is sound.
+
+## Development
+
+The prototype was developed with AI coding assistance. The data is simulated, and the models have not been validated on real students.
+
+## Publish on GitHub Pages
+
+1. Extract the ZIP. Create an empty public GitHub repository named RecallDB. Skip the starter README.
+2. Upload the **contents** of the extracted folder, including the subfolders. The repository should show index.html and assets/ side by side at the top level. Commit to main.
+3. In Settings → Pages, choose **Deploy from a branch**, then **main** and **/(root)**. Save.
+4. Once the Pages deployment succeeds, open **Visit site** in Pages settings. Use that URL even if a custom domain is inherited. No separate domain or build command is needed.
+
+[GitHub Pages publishing instructions](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
