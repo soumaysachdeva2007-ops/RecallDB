@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090a0a">
+<title>RecallDB · DSA revision planner</title>
+<link rel="stylesheet" href="assets/app.css">
+<script defer src="assets/model.js"></script>
+<script defer src="assets/app.js"></script>
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="logo" href="#planner"><svg viewBox="0 0 36 36" width="36" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M3 13 18 5 33 13 18 21Z" fill="#72e2cb33"/><path d="m3 19 15 8 15-8M3 25l15 8 15-8"/></svg>RecallDB</a>
+<nav><a href="#planner">Planner</a><a href="#mistakes">Mistake search</a><a href="#models">Models</a></nav>
+<a class="author" href="https://soumays.site/">Soumay Sachdeva ↗</a>
+</div></header>
+<main class="wrap">
+<noscript>Enable JavaScript to run the recall models.</noscript>
+<section id="planner">
+<div class="intro"><div><h1>Revision planner</h1><p>Pick a time budget to see which DSA problems to revisit first.</p></div>
+<label>Practice profile<select id="profile"><option value="0">My practice · local</option></select></label></div>
+<div id="personal" hidden><p>Saved in this browser only. Clearing site data removes your history.</p>
+<button id="add" class="primary">+ Log a problem</button> <button id="clear">Clear history</button></div>
+<div class="grid"><aside>
+<div class="box"><div class="flex"><h2>Time budget</h2><output id="minutes" for="budget"></output></div>
+<input aria-label="Time budget in minutes" type="range" id="budget" min="5" max="120" step="5" value="45">
+<div class="flex presets"><button>15</button><button>30</button><button>45</button><button>60</button><button>90</button></div></div>
+<div class="box"><h2>Forgetting curve</h2><p id="subject"></p>
+<div id="chart"></div><p id="insight"></p></div>
+</aside>
+<article class="box">
+<div class="flex"><h2>Revision queue</h2><button id="download" title="Download this plan as a text file">↓ Save plan</button></div>
+<div class="flex stats" aria-live="polite"><span id="count"></span><span id="total"></span></div>
+<div id="meter"></div>
+<div id="list"></div>
+<p id="tip"></p>
+</article></div>
+</section>
+<section id="mistakes" hidden><h1>Mistake search</h1><p>Search 2,140 synthetic notes, grouped into 18 distinct descriptions. Matches use TF-IDF and cosine similarity.</p>
+<div class="box"><label>Describe a mistake<input id="query" type="search" value="incorrect DP recurrence transition" maxlength="240"></label>
+<div id="matches" aria-live="polite"></div></div></section>
+<section id="models" hidden><h1>Model results</h1><p>Trained on 3,422 simulated reviews before day 45 and tested on 909 later reviews.</p>
+<div class="box"><div class="overflow"><table><thead><tr><th>Model</th><th>Accuracy</th><th>Log loss</th><th>Brier score</th><th>ROC-AUC</th></tr></thead><tbody id="scores"></tbody></table></div>
+<h2>What the scores mean</h2><p>Both learned models correctly classified about 74% of later reviews. Half-Life Regression (HLR) had slightly lower probability errors. The simulator itself uses a half-life equation, so it gives HLR an advantage. These results do not establish accuracy for real students.</p>
+<h2>How the queue works</h2><p>HLR estimates how long it takes recall probability to halve. The planner ranks problems by forgetting risk × (2 − topic mastery) ÷ estimated minutes, then takes each problem that fits. A review takes roughly half the original solve time, limited to 5–30 minutes. Expand a problem to compare Logistic Regression with HLR.</p>
+<p>Simulated profiles start on day 95. In My practice, every logged problem starts with a study session. Mark a later attempt as recalled or missed to update its history. The models stay fixed.</p></div></section>
+<footer>RecallDB <span>Experimental · Trained on synthetic data</span></footer>
+</main>
+<dialog id="dialog"><form id="entry"><div class="flex"><h2>Log a solved problem</h2><button type="button" id="close" aria-label="Close">×</button></div>
+<label>Problem name<input id="name" required maxlength="80" pattern=".*\S.*" placeholder="e.g. Two Sum"></label>
+<label>Topic<select id="topic"></select></label>
+<label>Difficulty<select id="difficulty"><option value="1">Easy</option><option value="2">Medium</option><option value="3">Hard</option></select></label>
+<label>Solve time (minutes)<input id="solve" type="number" required min="1" max="480" value="20"></label>
+<label>Hints used<input id="hints" type="number" required min="0" max="5" value="0"></label>
+<label>Confidence (1–5)<input id="confidence" type="number" required min="1" max="5" value="3"></label>
+<label>Days since solving<input id="elapsed" type="number" required min="0" max="3650" value="1"></label>
+<button class="primary">Save problem</button></form></dialog>
+</body></html>

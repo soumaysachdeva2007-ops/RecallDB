@@ -1,0 +1,86 @@
+{
+  "data_origin": "synthetic only",
+  "seed": 42,
+  "students": 80,
+  "records": 5291,
+  "recall_tests": 4331,
+  "mistake_notes": 2140,
+  "as_of_day": 95,
+  "student": 1,
+  "budget": 45,
+  "scheduled_minutes": 39,
+  "revision_plan": [
+    {
+      "problem": "Coin Change",
+      "topic": "Dynamic Programming",
+      "minutes": 5,
+      "hlr_recall": 0.0543,
+      "logistic_recall": 0.0003,
+      "topic_mastery": 0.4667,
+      "priority": 0.29001,
+      "sm2_due_day": 50
+    },
+    {
+      "problem": "Graph BFS",
+      "topic": "Graphs",
+      "minutes": 7,
+      "hlr_recall": 0.074,
+      "logistic_recall": 0.0,
+      "topic_mastery": 0.6667,
+      "priority": 0.17638,
+      "sm2_due_day": 41
+    },
+    {
+      "problem": "Longest Subsequence",
+      "topic": "Dynamic Programming",
+      "minutes": 12,
+      "hlr_recall": 0.0352,
+      "logistic_recall": 0.0,
+      "topic_mastery": 0.4667,
+      "priority": 0.12327,
+      "sm2_due_day": 40
+    },
+    {
+      "problem": "Tree Diameter",
+      "topic": "Trees",
+      "minutes": 15,
+      "hlr_recall": 0.0001,
+      "logistic_recall": 0.0,
+      "topic_mastery": 0.3333,
+      "priority": 0.1111,
+      "sm2_due_day": 30
+    }
+  ],
+  "example_global_mistake_search": [
+    {
+      "mistake": "incorrect DP state transition",
+      "score": 0.6541739711298287,
+      "student_id": 1,
+      "problem_id": 14
+    },
+    {
+      "mistake": "incorrect DP state transition",
+      "score": 0.6541739711298287,
+      "student_id": 1,
+      "problem_id": 14
+    },
+    {
+      "mistake": "incorrect DP state transition",
+      "score": 0.6541739711298287,
+      "student_id": 1,
+      "problem_id": 12
+    },
+    {
+      "mistake": "incorrect DP state transition",
+      "score": 0.6541739711298287,
+      "student_id": 2,
+      "problem_id": 12
+    },
+    {
+      "mistake": "incorrect DP state transition",
+      "score": 0.6541739711298287,
+      "student_id": 2,
+      "problem_id": 14
+    }
+  ]
+}

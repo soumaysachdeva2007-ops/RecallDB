@@ -1,0 +1,1 @@
+"""RecallDB educational MVP."""

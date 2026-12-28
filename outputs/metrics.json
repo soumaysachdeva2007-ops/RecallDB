@@ -1,0 +1,27 @@
+{
+  "data_origin": "synthetic only",
+  "split_day": 45,
+  "train_rows": 3422,
+  "test_rows": 909,
+  "test_positive_rate": 0.46424642464246424,
+  "models": {
+    "constant_baseline": {
+      "accuracy": 0.46424642464246424,
+      "log_loss": 0.696146958770876,
+      "brier_score": 0.25149925937724493,
+      "roc_auc": 0.5
+    },
+    "logistic_regression": {
+      "accuracy": 0.7414741474147415,
+      "log_loss": 0.5054977933551078,
+      "brier_score": 0.16938277314693745,
+      "roc_auc": 0.8283523263621944
+    },
+    "half_life_regression": {
+      "accuracy": 0.7414741474147415,
+      "log_loss": 0.495230478914365,
+      "brier_score": 0.16575718011927768,
+      "roc_auc": 0.8346633319384567
+    }
+  }
+}
