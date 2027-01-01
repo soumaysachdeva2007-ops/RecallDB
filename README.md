@@ -121,11 +121,3 @@ The planner uses risk = 1 - HLR recall probability and priority = risk * (2 - ma
 
 The prototype was developed with AI coding assistance. The data is simulated, and the models have not been validated on real students.
 
-## Publish on GitHub Pages
-
-1. Extract the ZIP. Create an empty public GitHub repository named RecallDB. Skip the starter README.
-2. Upload the **contents** of the extracted folder, including the subfolders. The repository should show index.html and assets/ side by side at the top level. Commit to main.
-3. In Settings → Pages, choose **Deploy from a branch**, then **main** and **/(root)**. Save.
-4. Once the Pages deployment succeeds, open **Visit site** in Pages settings. Use that URL even if a custom domain is inherited. No separate domain or build command is needed.
-
-[GitHub Pages publishing instructions](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
