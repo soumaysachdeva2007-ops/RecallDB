@@ -6,3 +6,5 @@ outputs/*.joblib
 outputs/test_results.txt
 data/retrieved_events.csv
 data/training_features.csv
+hybrid_results/original_predictions.csv
+hybrid_results/per_seed.csv

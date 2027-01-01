@@ -1,0 +1,2 @@
+band: 33 wins, 3 ties, 14 losses; 95% paired seed bootstrap interval 0.66 to 2.32 percentage points
+all: 33 wins, 3 ties, 14 losses; 95% paired seed bootstrap interval 0.11 to 0.39 percentage points

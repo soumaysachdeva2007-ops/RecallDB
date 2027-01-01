@@ -15,6 +15,10 @@ The pipeline generated 5,291 records, including 4,331 later recall tests. The Py
 
 These numbers measure learning on a simulator, not predictions for real students. The simulator explicitly uses a half-life equation, so HLR has a structural advantage. No claim of student learning improvement is justified.
 
+## Hybrid recall experiment
+
+Run `python benchmark_hybrid.py` to compare HLR with a logistic classifier that uses additional topic history when HLR predicts 42–58% recall. On 50 new simulated cohorts, accuracy in this range rose from 53.69% to 55.19%. The website still uses HLR for scheduling. See [the experiment guide](HYBRID.md) and [evaluation results](hybrid_results/metrics.csv).
+
 ## Use the app
 
 - Select Student 01 and 45 minutes to reproduce the demo. The expected queue contains Coin Change, Graph BFS, Longest Subsequence and Tree Diameter, totalling 39 minutes. Try another budget or one of 80 profiles.
