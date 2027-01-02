@@ -127,14 +127,34 @@ $('download').onclick=()=>{
   const text=['RecallDB — '+$('profile').selectedOptions[0].textContent,'Budget '+$('budget').value+' min. Trained on synthetic data.',...rows,$('total').textContent].join('\n');
   const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([text],{type:'text/plain'}));a.download='RecallDB-plan.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000);
 };
+let generation=0, searchTimer, ready=false;
 function search(){
-  const words=$('query').value.toLowerCase().match(/\w{2,}/g)||[];
-  const tokens=words.concat(words.slice(1).map((w,i)=>words[i]+' '+w));
-  const q=data.terms.map((term,i)=>tokens.filter(t=>t===term).length*data.idf[i]);
-  const norm=Math.hypot(...q)||1;
-  const hits=data.notes.map(([note,cluster,v])=>({note,cluster,score:v.reduce((s,n,i)=>s+n*q[i],0)/norm}))
-    .filter(x=>x.score>0).sort((a,b)=>b.score-a.score).slice(0,5);
-  $('matches').innerHTML=hits.map(r=>`<div class="match flex"><span>${escapeHTML(r.note)}<small>K-Means cluster ${r.cluster+1}</small></span><span class="accent">${pct(r.score)} similarity</span></div>`).join('')||'No matching terms. Try “visited”, “boundary” or “base case”.';
+  const ticket=++generation;
+  clearTimeout(searchTimer);
+  const query=$('query').value.trim();
+  const target=$('matches');
+  if(!query){target.textContent='Enter a mistake to find similar notes.';return;}
+  if(location.protocol==='file:'){
+    target.textContent='Open the site through a local server to enable MiniLM. Run python serve.py from the project folder.';
+    return;
+  }
+  target.textContent=ready?'Searching…':'Loading MiniLM for local search (about 34 MB on first use)…';
+  searchTimer=setTimeout(async()=>{
+    try {
+      const {embed}=await import('./semantic.mjs');
+      const q=await embed(query);
+      ready=true;
+      if(ticket!==generation)return;
+      const hits=data.notes.map(([note,cluster,v])=>({note,cluster,
+        score:Math.min(1,v.reduce((s,n,i)=>s+n*q[i],0))}))
+        .filter(x=>x.score>0).sort((a,b)=>b.score-a.score).slice(0,5);
+      target.innerHTML=hits.map(r=>`<div class="match flex"><span>${escapeHTML(r.note)}<small>K-Means cluster ${r.cluster+1}</small></span><span class="accent">${pct(r.score)} similarity</span></div>`).join('')||'No positive matches.';
+    } catch(err) {
+      if(ticket!==generation)return;
+      console.error('MiniLM search failed',err);
+      target.textContent='Search could not load. Check the model files and WebAssembly support, then try again.';
+    }
+  },220);
 }
 $('query').oninput=search;
 $('scores').innerHTML=Object.values(data.metrics.models).map((r,i)=>`<tr><td>${['Constant baseline','Logistic Regression','Half-Life Regression'][i]}</td><td>${(r.accuracy*100).toFixed(2)}%</td><td>${r.log_loss.toFixed(4)}</td><td>${r.brier_score.toFixed(4)}</td><td>${r.roc_auc.toFixed(4)}</td></tr>`).join('');
@@ -142,7 +162,8 @@ function route(){
   const id=['models','mistakes'].includes(location.hash.slice(1))?location.hash.slice(1):'planner';
   document.querySelectorAll('main section').forEach(s=>s.hidden=s.id!==id);
   document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+id?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+  if(id==='mistakes')search();
   window.scrollTo(0,0);
 }
 window.onhashchange=route;
-render();search();route();
+render();route();

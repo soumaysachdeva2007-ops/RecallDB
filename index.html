@@ -37,8 +37,8 @@
 <p id="tip"></p>
 </article></div>
 </section>
-<section id="mistakes" hidden><h1>Mistake search</h1><p>Search 2,140 synthetic notes, grouped into 18 distinct descriptions. Matches use TF-IDF and cosine similarity.</p>
-<div class="box"><label>Describe a mistake<input id="query" type="search" value="incorrect DP recurrence transition" maxlength="240"></label>
+<section id="mistakes" hidden><h1>Mistake search</h1><p>Search 2,140 synthetic notes, grouped into 18 distinct descriptions. MiniLM compares your query with each description in this browser. Scores show cosine similarity, not recall probability.</p>
+<div class="box"><label>Describe a mistake<input id="query" type="search" value="I keep revisiting nodes in my graph" maxlength="240"></label>
 <div id="matches" aria-live="polite"></div></div></section>
 <section id="models" hidden><h1>Model results</h1><p>Trained on 3,422 simulated reviews before day 45 and tested on 909 later reviews.</p>
 <div class="box"><div class="overflow"><table><thead><tr><th>Model</th><th>Accuracy</th><th>Log loss</th><th>Brier score</th><th>ROC-AUC</th></tr></thead><tbody id="scores"></tbody></table></div>

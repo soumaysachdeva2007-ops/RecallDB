@@ -1,2141 +1,2141 @@
 student_id,problem_id,day,mistake,cluster
-1,15,16,failed to initialize DP state,1
-1,2,23,forgot to include final element,2
-1,2,32,incorrect array boundary,5
-1,2,35,incorrect array boundary,5
-1,2,37,off by one array index,5
-1,2,44,incorrect array boundary,5
-1,20,29,forgot leaf node condition,2
-1,20,37,forgot leaf node condition,2
-1,20,46,missed null child,0
-1,9,14,visited graph vertex twice,3
-1,10,50,missing visited set in traversal,3
-1,14,20,failed to initialize DP state,1
-1,14,31,incorrect DP state transition,1
-1,14,46,incorrect DP state transition,1
+1,15,16,failed to initialize DP state,3
+1,2,23,forgot to include final element,1
+1,2,32,incorrect array boundary,0
+1,2,35,incorrect array boundary,0
+1,2,37,off by one array index,0
+1,2,44,incorrect array boundary,0
+1,20,29,forgot leaf node condition,1
+1,20,37,forgot leaf node condition,1
+1,20,46,missed null child,1
+1,9,14,visited graph vertex twice,5
+1,10,50,missing visited set in traversal,5
+1,14,20,failed to initialize DP state,3
+1,14,31,incorrect DP state transition,3
+1,14,46,incorrect DP state transition,3
 1,12,26,wrong recurrence relation,4
-1,12,30,incorrect DP state transition,1
-1,12,42,failed to initialize DP state,1
-1,22,14,missed null child,0
-1,22,21,forgot leaf node condition,2
-1,22,29,forgot leaf node condition,2
-1,4,18,wrong binary search left boundary,4
-1,4,38,binary search termination incorrect,4
-1,8,19,forgot to mark visited node,2
-1,8,32,visited graph vertex twice,3
-1,19,12,missing recursion base case,3
-1,19,26,missing recursion base case,3
-1,19,35,recursive call never terminates,3
-1,19,46,missing recursion base case,3
-1,21,29,missed null child,0
-1,21,42,incorrect tree traversal order,3
-1,21,57,missed null child,0
-2,16,27,recursive call never terminates,3
-2,16,31,missing recursion base case,3
-2,16,46,recursive call never terminates,3
-2,12,17,failed to initialize DP state,1
-2,12,24,incorrect DP state transition,1
-2,2,30,forgot to include final element,2
-2,10,29,forgot to mark visited node,2
-2,9,17,missing visited set in traversal,3
-2,9,42,missing visited set in traversal,3
-2,0,23,forgot to include final element,2
-2,14,20,incorrect DP state transition,1
-2,14,31,incorrect DP state transition,1
-2,14,44,failed to initialize DP state,1
-2,14,49,failed to initialize DP state,1
-2,18,17,recursive call never terminates,3
-2,18,30,recursive call never terminates,3
-2,18,41,recursive call never terminates,3
-2,19,26,forgot termination condition,2
-2,19,40,forgot termination condition,2
-2,3,31,forgot to include final element,2
-2,3,69,forgot to include final element,2
-3,4,25,wrong binary search left boundary,4
-3,4,36,failed to update midpoint range,1
-3,4,51,binary search termination incorrect,4
-3,4,63,binary search termination incorrect,4
-3,17,9,recursive call never terminates,3
-3,23,37,incorrect tree traversal order,3
-3,12,23,failed to initialize DP state,1
-3,12,46,failed to initialize DP state,1
-3,11,9,forgot to mark visited node,2
-3,11,22,forgot to mark visited node,2
-3,11,40,forgot to mark visited node,2
-3,14,34,failed to initialize DP state,1
-3,14,47,failed to initialize DP state,1
+1,12,30,incorrect DP state transition,3
+1,12,42,failed to initialize DP state,3
+1,22,14,missed null child,1
+1,22,21,forgot leaf node condition,1
+1,22,29,forgot leaf node condition,1
+1,4,18,wrong binary search left boundary,2
+1,4,38,binary search termination incorrect,2
+1,8,19,forgot to mark visited node,5
+1,8,32,visited graph vertex twice,5
+1,19,12,missing recursion base case,4
+1,19,26,missing recursion base case,4
+1,19,35,recursive call never terminates,4
+1,19,46,missing recursion base case,4
+1,21,29,missed null child,1
+1,21,42,incorrect tree traversal order,4
+1,21,57,missed null child,1
+2,16,27,recursive call never terminates,4
+2,16,31,missing recursion base case,4
+2,16,46,recursive call never terminates,4
+2,12,17,failed to initialize DP state,3
+2,12,24,incorrect DP state transition,3
+2,2,30,forgot to include final element,1
+2,10,29,forgot to mark visited node,5
+2,9,17,missing visited set in traversal,5
+2,9,42,missing visited set in traversal,5
+2,0,23,forgot to include final element,1
+2,14,20,incorrect DP state transition,3
+2,14,31,incorrect DP state transition,3
+2,14,44,failed to initialize DP state,3
+2,14,49,failed to initialize DP state,3
+2,18,17,recursive call never terminates,4
+2,18,30,recursive call never terminates,4
+2,18,41,recursive call never terminates,4
+2,19,26,forgot termination condition,1
+2,19,40,forgot termination condition,1
+2,3,31,forgot to include final element,1
+2,3,69,forgot to include final element,1
+3,4,25,wrong binary search left boundary,2
+3,4,36,failed to update midpoint range,3
+3,4,51,binary search termination incorrect,2
+3,4,63,binary search termination incorrect,2
+3,17,9,recursive call never terminates,4
+3,23,37,incorrect tree traversal order,4
+3,12,23,failed to initialize DP state,3
+3,12,46,failed to initialize DP state,3
+3,11,9,forgot to mark visited node,5
+3,11,22,forgot to mark visited node,5
+3,11,40,forgot to mark visited node,5
+3,14,34,failed to initialize DP state,3
+3,14,47,failed to initialize DP state,3
 3,14,66,wrong recurrence relation,4
 3,14,75,wrong recurrence relation,4
-3,1,10,incorrect array boundary,5
-3,1,32,off by one array index,5
-3,16,3,recursive call never terminates,3
-3,16,10,missing recursion base case,3
-3,16,27,missing recursion base case,3
-3,2,18,forgot to include final element,2
-3,2,21,off by one array index,5
-3,2,27,forgot to include final element,2
-3,2,36,forgot to include final element,2
+3,1,10,incorrect array boundary,0
+3,1,32,off by one array index,0
+3,16,3,recursive call never terminates,4
+3,16,10,missing recursion base case,4
+3,16,27,missing recursion base case,4
+3,2,18,forgot to include final element,1
+3,2,21,off by one array index,0
+3,2,27,forgot to include final element,1
+3,2,36,forgot to include final element,1
 3,13,20,wrong recurrence relation,4
-3,13,33,failed to initialize DP state,1
-3,13,49,incorrect DP state transition,1
-3,19,46,missing recursion base case,3
-3,19,60,missing recursion base case,3
-4,20,17,incorrect tree traversal order,3
-4,20,30,missed null child,0
-4,20,37,forgot leaf node condition,2
-4,5,23,binary search termination incorrect,4
-4,5,30,binary search termination incorrect,4
-4,16,27,missing recursion base case,3
-4,16,38,recursive call never terminates,3
-4,14,17,failed to initialize DP state,1
-4,14,25,failed to initialize DP state,1
-4,14,35,failed to initialize DP state,1
-4,14,37,incorrect DP state transition,1
+3,13,33,failed to initialize DP state,3
+3,13,49,incorrect DP state transition,3
+3,19,46,missing recursion base case,4
+3,19,60,missing recursion base case,4
+4,20,17,incorrect tree traversal order,4
+4,20,30,missed null child,1
+4,20,37,forgot leaf node condition,1
+4,5,23,binary search termination incorrect,2
+4,5,30,binary search termination incorrect,2
+4,16,27,missing recursion base case,4
+4,16,38,recursive call never terminates,4
+4,14,17,failed to initialize DP state,3
+4,14,25,failed to initialize DP state,3
+4,14,35,failed to initialize DP state,3
+4,14,37,incorrect DP state transition,3
 4,14,50,wrong recurrence relation,4
-4,8,24,forgot to mark visited node,2
-4,8,39,visited graph vertex twice,3
-4,8,52,visited graph vertex twice,3
-4,8,56,visited graph vertex twice,3
-4,8,66,forgot to mark visited node,2
-4,13,25,incorrect DP state transition,1
-4,13,39,failed to initialize DP state,1
-4,13,49,failed to initialize DP state,1
-4,13,61,failed to initialize DP state,1
-4,13,67,incorrect DP state transition,1
+4,8,24,forgot to mark visited node,5
+4,8,39,visited graph vertex twice,5
+4,8,52,visited graph vertex twice,5
+4,8,56,visited graph vertex twice,5
+4,8,66,forgot to mark visited node,5
+4,13,25,incorrect DP state transition,3
+4,13,39,failed to initialize DP state,3
+4,13,49,failed to initialize DP state,3
+4,13,61,failed to initialize DP state,3
+4,13,67,incorrect DP state transition,3
 4,13,69,wrong recurrence relation,4
-4,6,19,binary search termination incorrect,4
-4,6,23,wrong binary search left boundary,4
-4,6,31,failed to update midpoint range,1
-4,18,52,recursive call never terminates,3
-4,18,59,forgot termination condition,2
-4,11,13,visited graph vertex twice,3
-4,11,25,forgot to mark visited node,2
-4,15,25,failed to initialize DP state,1
+4,6,19,binary search termination incorrect,2
+4,6,23,wrong binary search left boundary,2
+4,6,31,failed to update midpoint range,3
+4,18,52,recursive call never terminates,4
+4,18,59,forgot termination condition,1
+4,11,13,visited graph vertex twice,5
+4,11,25,forgot to mark visited node,5
+4,15,25,failed to initialize DP state,3
 4,15,33,wrong recurrence relation,4
-4,15,39,failed to initialize DP state,1
-4,2,24,off by one array index,5
-4,2,27,off by one array index,5
-4,2,33,forgot to include final element,2
-5,8,15,forgot to mark visited node,2
-5,5,25,failed to update midpoint range,1
-5,5,35,failed to update midpoint range,1
-5,11,28,missing visited set in traversal,3
-5,11,33,forgot to mark visited node,2
-5,11,42,visited graph vertex twice,3
-5,17,37,missing recursion base case,3
-5,17,57,forgot termination condition,2
-5,22,38,incorrect tree traversal order,3
-5,22,67,incorrect tree traversal order,3
-5,6,26,wrong binary search left boundary,4
-5,20,15,forgot leaf node condition,2
-5,20,27,missed null child,0
-5,20,38,forgot leaf node condition,2
-5,10,44,visited graph vertex twice,3
-5,10,47,forgot to mark visited node,2
-5,10,64,missing visited set in traversal,3
-5,2,14,incorrect array boundary,5
-5,2,38,incorrect array boundary,5
-5,7,48,binary search termination incorrect,4
-6,17,23,recursive call never terminates,3
-6,17,28,recursive call never terminates,3
-6,1,25,incorrect array boundary,5
-6,1,39,forgot to include final element,2
-6,1,54,forgot to include final element,2
-6,16,30,recursive call never terminates,3
-6,22,29,incorrect tree traversal order,3
-6,22,33,missed null child,0
-6,22,35,forgot leaf node condition,2
-6,13,23,failed to initialize DP state,1
-6,5,32,wrong binary search left boundary,4
-6,18,11,missing recursion base case,3
-6,18,19,missing recursion base case,3
-6,6,44,wrong binary search left boundary,4
-6,7,16,failed to update midpoint range,1
-7,2,18,off by one array index,5
-7,2,33,incorrect array boundary,5
-7,2,47,incorrect array boundary,5
-7,11,26,missing visited set in traversal,3
-7,11,35,visited graph vertex twice,3
-7,11,40,visited graph vertex twice,3
-7,11,51,missing visited set in traversal,3
-7,12,33,failed to initialize DP state,1
-7,15,32,failed to initialize DP state,1
-7,18,63,forgot termination condition,2
+4,15,39,failed to initialize DP state,3
+4,2,24,off by one array index,0
+4,2,27,off by one array index,0
+4,2,33,forgot to include final element,1
+5,8,15,forgot to mark visited node,5
+5,5,25,failed to update midpoint range,3
+5,5,35,failed to update midpoint range,3
+5,11,28,missing visited set in traversal,5
+5,11,33,forgot to mark visited node,5
+5,11,42,visited graph vertex twice,5
+5,17,37,missing recursion base case,4
+5,17,57,forgot termination condition,1
+5,22,38,incorrect tree traversal order,4
+5,22,67,incorrect tree traversal order,4
+5,6,26,wrong binary search left boundary,2
+5,20,15,forgot leaf node condition,1
+5,20,27,missed null child,1
+5,20,38,forgot leaf node condition,1
+5,10,44,visited graph vertex twice,5
+5,10,47,forgot to mark visited node,5
+5,10,64,missing visited set in traversal,5
+5,2,14,incorrect array boundary,0
+5,2,38,incorrect array boundary,0
+5,7,48,binary search termination incorrect,2
+6,17,23,recursive call never terminates,4
+6,17,28,recursive call never terminates,4
+6,1,25,incorrect array boundary,0
+6,1,39,forgot to include final element,1
+6,1,54,forgot to include final element,1
+6,16,30,recursive call never terminates,4
+6,22,29,incorrect tree traversal order,4
+6,22,33,missed null child,1
+6,22,35,forgot leaf node condition,1
+6,13,23,failed to initialize DP state,3
+6,5,32,wrong binary search left boundary,2
+6,18,11,missing recursion base case,4
+6,18,19,missing recursion base case,4
+6,6,44,wrong binary search left boundary,2
+6,7,16,failed to update midpoint range,3
+7,2,18,off by one array index,0
+7,2,33,incorrect array boundary,0
+7,2,47,incorrect array boundary,0
+7,11,26,missing visited set in traversal,5
+7,11,35,visited graph vertex twice,5
+7,11,40,visited graph vertex twice,5
+7,11,51,missing visited set in traversal,5
+7,12,33,failed to initialize DP state,3
+7,15,32,failed to initialize DP state,3
+7,18,63,forgot termination condition,1
 7,14,36,wrong recurrence relation,4
-7,14,45,incorrect DP state transition,1
-7,17,28,missing recursion base case,3
-7,10,13,forgot to mark visited node,2
-7,10,21,forgot to mark visited node,2
-7,10,24,missing visited set in traversal,3
-7,6,32,wrong binary search left boundary,4
-7,6,55,wrong binary search left boundary,4
-7,6,63,binary search termination incorrect,4
-7,22,49,forgot leaf node condition,2
-8,5,33,binary search termination incorrect,4
-8,16,38,missing recursion base case,3
-8,1,26,incorrect array boundary,5
-8,18,14,missing recursion base case,3
-8,3,28,incorrect array boundary,5
-8,3,31,off by one array index,5
-8,3,39,off by one array index,5
-8,2,34,incorrect array boundary,5
-8,2,43,forgot to include final element,2
-8,0,13,forgot to include final element,2
-8,0,19,forgot to include final element,2
-8,0,34,off by one array index,5
-8,9,25,visited graph vertex twice,3
-8,9,33,forgot to mark visited node,2
-8,9,48,missing visited set in traversal,3
-8,9,61,missing visited set in traversal,3
-8,8,18,forgot to mark visited node,2
-8,8,35,visited graph vertex twice,3
-8,8,51,forgot to mark visited node,2
-8,20,22,missed null child,0
-8,20,26,forgot leaf node condition,2
-8,20,38,forgot leaf node condition,2
-8,20,52,missed null child,0
-8,12,21,failed to initialize DP state,1
+7,14,45,incorrect DP state transition,3
+7,17,28,missing recursion base case,4
+7,10,13,forgot to mark visited node,5
+7,10,21,forgot to mark visited node,5
+7,10,24,missing visited set in traversal,5
+7,6,32,wrong binary search left boundary,2
+7,6,55,wrong binary search left boundary,2
+7,6,63,binary search termination incorrect,2
+7,22,49,forgot leaf node condition,1
+8,5,33,binary search termination incorrect,2
+8,16,38,missing recursion base case,4
+8,1,26,incorrect array boundary,0
+8,18,14,missing recursion base case,4
+8,3,28,incorrect array boundary,0
+8,3,31,off by one array index,0
+8,3,39,off by one array index,0
+8,2,34,incorrect array boundary,0
+8,2,43,forgot to include final element,1
+8,0,13,forgot to include final element,1
+8,0,19,forgot to include final element,1
+8,0,34,off by one array index,0
+8,9,25,visited graph vertex twice,5
+8,9,33,forgot to mark visited node,5
+8,9,48,missing visited set in traversal,5
+8,9,61,missing visited set in traversal,5
+8,8,18,forgot to mark visited node,5
+8,8,35,visited graph vertex twice,5
+8,8,51,forgot to mark visited node,5
+8,20,22,missed null child,1
+8,20,26,forgot leaf node condition,1
+8,20,38,forgot leaf node condition,1
+8,20,52,missed null child,1
+8,12,21,failed to initialize DP state,3
 8,12,35,wrong recurrence relation,4
-8,12,44,incorrect DP state transition,1
-9,19,24,forgot termination condition,2
-9,19,41,recursive call never terminates,3
-9,9,31,missing visited set in traversal,3
-9,9,61,visited graph vertex twice,3
-9,11,45,forgot to mark visited node,2
-9,11,56,forgot to mark visited node,2
-9,3,43,incorrect array boundary,5
-9,14,26,failed to initialize DP state,1
-9,14,29,failed to initialize DP state,1
-9,22,21,incorrect tree traversal order,3
-9,22,31,forgot leaf node condition,2
-9,22,36,forgot leaf node condition,2
-9,22,43,incorrect tree traversal order,3
-9,22,46,missed null child,0
-9,7,26,failed to update midpoint range,1
-9,7,27,wrong binary search left boundary,4
-9,7,35,wrong binary search left boundary,4
-9,7,56,binary search termination incorrect,4
-9,2,26,incorrect array boundary,5
-9,2,37,forgot to include final element,2
-9,2,47,incorrect array boundary,5
-9,2,60,forgot to include final element,2
-9,2,72,forgot to include final element,2
-10,22,22,missed null child,0
-10,22,36,missed null child,0
-10,22,48,forgot leaf node condition,2
-10,22,59,missed null child,0
-10,21,20,incorrect tree traversal order,3
-10,21,22,forgot leaf node condition,2
-10,21,33,forgot leaf node condition,2
-10,8,21,forgot to mark visited node,2
-10,8,33,visited graph vertex twice,3
-10,3,15,off by one array index,5
-10,3,27,off by one array index,5
-10,7,31,binary search termination incorrect,4
-10,7,44,binary search termination incorrect,4
-10,7,66,binary search termination incorrect,4
-10,6,22,wrong binary search left boundary,4
-10,6,34,failed to update midpoint range,1
-10,6,46,binary search termination incorrect,4
-10,4,16,wrong binary search left boundary,4
-10,4,30,wrong binary search left boundary,4
-10,20,12,missed null child,0
-10,20,19,missed null child,0
-10,20,32,incorrect tree traversal order,3
-10,18,25,forgot termination condition,2
-10,18,31,recursive call never terminates,3
-10,5,27,failed to update midpoint range,1
-10,5,34,failed to update midpoint range,1
-10,15,15,failed to initialize DP state,1
-10,15,27,incorrect DP state transition,1
-10,15,34,failed to initialize DP state,1
-10,15,47,failed to initialize DP state,1
+8,12,44,incorrect DP state transition,3
+9,19,24,forgot termination condition,1
+9,19,41,recursive call never terminates,4
+9,9,31,missing visited set in traversal,5
+9,9,61,visited graph vertex twice,5
+9,11,45,forgot to mark visited node,5
+9,11,56,forgot to mark visited node,5
+9,3,43,incorrect array boundary,0
+9,14,26,failed to initialize DP state,3
+9,14,29,failed to initialize DP state,3
+9,22,21,incorrect tree traversal order,4
+9,22,31,forgot leaf node condition,1
+9,22,36,forgot leaf node condition,1
+9,22,43,incorrect tree traversal order,4
+9,22,46,missed null child,1
+9,7,26,failed to update midpoint range,3
+9,7,27,wrong binary search left boundary,2
+9,7,35,wrong binary search left boundary,2
+9,7,56,binary search termination incorrect,2
+9,2,26,incorrect array boundary,0
+9,2,37,forgot to include final element,1
+9,2,47,incorrect array boundary,0
+9,2,60,forgot to include final element,1
+9,2,72,forgot to include final element,1
+10,22,22,missed null child,1
+10,22,36,missed null child,1
+10,22,48,forgot leaf node condition,1
+10,22,59,missed null child,1
+10,21,20,incorrect tree traversal order,4
+10,21,22,forgot leaf node condition,1
+10,21,33,forgot leaf node condition,1
+10,8,21,forgot to mark visited node,5
+10,8,33,visited graph vertex twice,5
+10,3,15,off by one array index,0
+10,3,27,off by one array index,0
+10,7,31,binary search termination incorrect,2
+10,7,44,binary search termination incorrect,2
+10,7,66,binary search termination incorrect,2
+10,6,22,wrong binary search left boundary,2
+10,6,34,failed to update midpoint range,3
+10,6,46,binary search termination incorrect,2
+10,4,16,wrong binary search left boundary,2
+10,4,30,wrong binary search left boundary,2
+10,20,12,missed null child,1
+10,20,19,missed null child,1
+10,20,32,incorrect tree traversal order,4
+10,18,25,forgot termination condition,1
+10,18,31,recursive call never terminates,4
+10,5,27,failed to update midpoint range,3
+10,5,34,failed to update midpoint range,3
+10,15,15,failed to initialize DP state,3
+10,15,27,incorrect DP state transition,3
+10,15,34,failed to initialize DP state,3
+10,15,47,failed to initialize DP state,3
 10,15,53,wrong recurrence relation,4
-10,2,37,forgot to include final element,2
-10,2,43,forgot to include final element,2
-10,2,57,off by one array index,5
-11,23,22,incorrect tree traversal order,3
-11,23,29,incorrect tree traversal order,3
-11,23,36,forgot leaf node condition,2
-11,23,42,forgot leaf node condition,2
-11,18,28,missing recursion base case,3
-11,18,31,missing recursion base case,3
-11,18,45,forgot termination condition,2
-11,21,25,forgot leaf node condition,2
-11,21,36,missed null child,0
-11,21,38,incorrect tree traversal order,3
-11,21,50,incorrect tree traversal order,3
-11,21,62,incorrect tree traversal order,3
-11,21,73,incorrect tree traversal order,3
-11,9,19,missing visited set in traversal,3
-11,17,34,missing recursion base case,3
-11,17,47,forgot termination condition,2
+10,2,37,forgot to include final element,1
+10,2,43,forgot to include final element,1
+10,2,57,off by one array index,0
+11,23,22,incorrect tree traversal order,4
+11,23,29,incorrect tree traversal order,4
+11,23,36,forgot leaf node condition,1
+11,23,42,forgot leaf node condition,1
+11,18,28,missing recursion base case,4
+11,18,31,missing recursion base case,4
+11,18,45,forgot termination condition,1
+11,21,25,forgot leaf node condition,1
+11,21,36,missed null child,1
+11,21,38,incorrect tree traversal order,4
+11,21,50,incorrect tree traversal order,4
+11,21,62,incorrect tree traversal order,4
+11,21,73,incorrect tree traversal order,4
+11,9,19,missing visited set in traversal,5
+11,17,34,missing recursion base case,4
+11,17,47,forgot termination condition,1
 11,14,30,wrong recurrence relation,4
 11,14,40,wrong recurrence relation,4
-11,14,52,failed to initialize DP state,1
+11,14,52,failed to initialize DP state,3
 11,14,61,wrong recurrence relation,4
-11,5,20,failed to update midpoint range,1
-11,5,41,binary search termination incorrect,4
-11,5,44,binary search termination incorrect,4
-11,19,33,recursive call never terminates,3
-11,19,46,forgot termination condition,2
-11,10,13,forgot to mark visited node,2
-11,10,28,visited graph vertex twice,3
-11,10,38,visited graph vertex twice,3
-11,10,58,visited graph vertex twice,3
-11,1,14,forgot to include final element,2
-11,1,17,forgot to include final element,2
-11,1,24,forgot to include final element,2
-11,1,37,forgot to include final element,2
+11,5,20,failed to update midpoint range,3
+11,5,41,binary search termination incorrect,2
+11,5,44,binary search termination incorrect,2
+11,19,33,recursive call never terminates,4
+11,19,46,forgot termination condition,1
+11,10,13,forgot to mark visited node,5
+11,10,28,visited graph vertex twice,5
+11,10,38,visited graph vertex twice,5
+11,10,58,visited graph vertex twice,5
+11,1,14,forgot to include final element,1
+11,1,17,forgot to include final element,1
+11,1,24,forgot to include final element,1
+11,1,37,forgot to include final element,1
 12,13,27,wrong recurrence relation,4
-12,10,19,missing visited set in traversal,3
-12,10,34,visited graph vertex twice,3
-12,4,38,failed to update midpoint range,1
-12,4,67,binary search termination incorrect,4
-12,22,33,forgot leaf node condition,2
+12,10,19,missing visited set in traversal,5
+12,10,34,visited graph vertex twice,5
+12,4,38,failed to update midpoint range,3
+12,4,67,binary search termination incorrect,2
+12,22,33,forgot leaf node condition,1
 12,14,20,wrong recurrence relation,4
-12,14,35,incorrect DP state transition,1
+12,14,35,incorrect DP state transition,3
 12,14,39,wrong recurrence relation,4
-12,14,45,failed to initialize DP state,1
-12,23,36,missed null child,0
-12,8,19,forgot to mark visited node,2
-12,8,36,visited graph vertex twice,3
-12,2,12,off by one array index,5
-12,2,35,forgot to include final element,2
-12,1,12,forgot to include final element,2
-12,1,24,off by one array index,5
-12,1,52,off by one array index,5
-12,9,55,visited graph vertex twice,3
-12,18,36,missing recursion base case,3
-12,21,43,missed null child,0
-13,3,37,incorrect array boundary,5
-13,3,52,off by one array index,5
-13,19,39,recursive call never terminates,3
-13,8,13,visited graph vertex twice,3
-13,8,27,forgot to mark visited node,2
-13,8,39,missing visited set in traversal,3
-13,10,33,missing visited set in traversal,3
-13,22,28,missed null child,0
-13,22,43,incorrect tree traversal order,3
-13,23,9,incorrect tree traversal order,3
-13,23,23,forgot leaf node condition,2
-13,23,42,incorrect tree traversal order,3
-13,2,18,off by one array index,5
-13,2,32,off by one array index,5
-13,2,37,forgot to include final element,2
-13,2,48,forgot to include final element,2
-13,15,11,failed to initialize DP state,1
-13,15,22,failed to initialize DP state,1
-13,5,10,failed to update midpoint range,1
-13,5,24,failed to update midpoint range,1
-13,5,26,binary search termination incorrect,4
-13,5,38,failed to update midpoint range,1
-14,9,21,missing visited set in traversal,3
-14,9,35,visited graph vertex twice,3
-14,9,44,missing visited set in traversal,3
-14,8,14,missing visited set in traversal,3
-14,8,25,forgot to mark visited node,2
-14,8,36,missing visited set in traversal,3
-14,8,41,forgot to mark visited node,2
-14,8,44,missing visited set in traversal,3
-14,8,48,forgot to mark visited node,2
-14,23,28,forgot leaf node condition,2
-14,23,45,forgot leaf node condition,2
-14,4,22,binary search termination incorrect,4
-14,21,15,incorrect tree traversal order,3
-14,18,10,missing recursion base case,3
-14,15,30,incorrect DP state transition,1
-14,5,13,wrong binary search left boundary,4
-14,5,21,failed to update midpoint range,1
-14,5,24,binary search termination incorrect,4
-14,19,40,missing recursion base case,3
-14,2,22,off by one array index,5
-14,2,31,incorrect array boundary,5
-14,2,45,incorrect array boundary,5
-15,18,31,missing recursion base case,3
-15,18,41,forgot termination condition,2
-15,18,53,recursive call never terminates,3
-15,22,10,forgot leaf node condition,2
-15,22,19,missed null child,0
-15,22,30,incorrect tree traversal order,3
-15,22,42,forgot leaf node condition,2
+12,14,45,failed to initialize DP state,3
+12,23,36,missed null child,1
+12,8,19,forgot to mark visited node,5
+12,8,36,visited graph vertex twice,5
+12,2,12,off by one array index,0
+12,2,35,forgot to include final element,1
+12,1,12,forgot to include final element,1
+12,1,24,off by one array index,0
+12,1,52,off by one array index,0
+12,9,55,visited graph vertex twice,5
+12,18,36,missing recursion base case,4
+12,21,43,missed null child,1
+13,3,37,incorrect array boundary,0
+13,3,52,off by one array index,0
+13,19,39,recursive call never terminates,4
+13,8,13,visited graph vertex twice,5
+13,8,27,forgot to mark visited node,5
+13,8,39,missing visited set in traversal,5
+13,10,33,missing visited set in traversal,5
+13,22,28,missed null child,1
+13,22,43,incorrect tree traversal order,4
+13,23,9,incorrect tree traversal order,4
+13,23,23,forgot leaf node condition,1
+13,23,42,incorrect tree traversal order,4
+13,2,18,off by one array index,0
+13,2,32,off by one array index,0
+13,2,37,forgot to include final element,1
+13,2,48,forgot to include final element,1
+13,15,11,failed to initialize DP state,3
+13,15,22,failed to initialize DP state,3
+13,5,10,failed to update midpoint range,3
+13,5,24,failed to update midpoint range,3
+13,5,26,binary search termination incorrect,2
+13,5,38,failed to update midpoint range,3
+14,9,21,missing visited set in traversal,5
+14,9,35,visited graph vertex twice,5
+14,9,44,missing visited set in traversal,5
+14,8,14,missing visited set in traversal,5
+14,8,25,forgot to mark visited node,5
+14,8,36,missing visited set in traversal,5
+14,8,41,forgot to mark visited node,5
+14,8,44,missing visited set in traversal,5
+14,8,48,forgot to mark visited node,5
+14,23,28,forgot leaf node condition,1
+14,23,45,forgot leaf node condition,1
+14,4,22,binary search termination incorrect,2
+14,21,15,incorrect tree traversal order,4
+14,18,10,missing recursion base case,4
+14,15,30,incorrect DP state transition,3
+14,5,13,wrong binary search left boundary,2
+14,5,21,failed to update midpoint range,3
+14,5,24,binary search termination incorrect,2
+14,19,40,missing recursion base case,4
+14,2,22,off by one array index,0
+14,2,31,incorrect array boundary,0
+14,2,45,incorrect array boundary,0
+15,18,31,missing recursion base case,4
+15,18,41,forgot termination condition,1
+15,18,53,recursive call never terminates,4
+15,22,10,forgot leaf node condition,1
+15,22,19,missed null child,1
+15,22,30,incorrect tree traversal order,4
+15,22,42,forgot leaf node condition,1
 15,14,18,wrong recurrence relation,4
-15,14,44,failed to initialize DP state,1
-15,14,57,failed to initialize DP state,1
-15,2,26,off by one array index,5
-15,2,29,forgot to include final element,2
-15,1,14,incorrect array boundary,5
-15,1,28,incorrect array boundary,5
-15,3,26,incorrect array boundary,5
-15,3,42,forgot to include final element,2
-15,3,57,incorrect array boundary,5
-15,17,24,recursive call never terminates,3
-15,17,34,recursive call never terminates,3
-15,17,61,missing recursion base case,3
-15,11,54,visited graph vertex twice,3
-15,13,27,failed to initialize DP state,1
+15,14,44,failed to initialize DP state,3
+15,14,57,failed to initialize DP state,3
+15,2,26,off by one array index,0
+15,2,29,forgot to include final element,1
+15,1,14,incorrect array boundary,0
+15,1,28,incorrect array boundary,0
+15,3,26,incorrect array boundary,0
+15,3,42,forgot to include final element,1
+15,3,57,incorrect array boundary,0
+15,17,24,recursive call never terminates,4
+15,17,34,recursive call never terminates,4
+15,17,61,missing recursion base case,4
+15,11,54,visited graph vertex twice,5
+15,13,27,failed to initialize DP state,3
 15,15,20,wrong recurrence relation,4
-15,15,31,failed to initialize DP state,1
-16,5,16,failed to update midpoint range,1
-16,5,24,wrong binary search left boundary,4
-16,9,18,visited graph vertex twice,3
-16,9,32,visited graph vertex twice,3
-16,9,36,missing visited set in traversal,3
-16,22,19,missed null child,0
-16,22,29,incorrect tree traversal order,3
-16,22,46,incorrect tree traversal order,3
-16,22,52,incorrect tree traversal order,3
-16,12,22,failed to initialize DP state,1
-16,12,33,incorrect DP state transition,1
+15,15,31,failed to initialize DP state,3
+16,5,16,failed to update midpoint range,3
+16,5,24,wrong binary search left boundary,2
+16,9,18,visited graph vertex twice,5
+16,9,32,visited graph vertex twice,5
+16,9,36,missing visited set in traversal,5
+16,22,19,missed null child,1
+16,22,29,incorrect tree traversal order,4
+16,22,46,incorrect tree traversal order,4
+16,22,52,incorrect tree traversal order,4
+16,12,22,failed to initialize DP state,3
+16,12,33,incorrect DP state transition,3
 16,12,40,wrong recurrence relation,4
-16,1,31,incorrect array boundary,5
-16,1,40,forgot to include final element,2
-16,16,25,missing recursion base case,3
-16,16,33,forgot termination condition,2
-16,16,46,missing recursion base case,3
-16,16,52,recursive call never terminates,3
-16,17,28,recursive call never terminates,3
-16,17,36,recursive call never terminates,3
-16,17,42,missing recursion base case,3
-16,17,57,missing recursion base case,3
-16,17,60,recursive call never terminates,3
-16,20,11,missed null child,0
-16,20,25,missed null child,0
-16,20,28,forgot leaf node condition,2
-16,20,43,incorrect tree traversal order,3
+16,1,31,incorrect array boundary,0
+16,1,40,forgot to include final element,1
+16,16,25,missing recursion base case,4
+16,16,33,forgot termination condition,1
+16,16,46,missing recursion base case,4
+16,16,52,recursive call never terminates,4
+16,17,28,recursive call never terminates,4
+16,17,36,recursive call never terminates,4
+16,17,42,missing recursion base case,4
+16,17,57,missing recursion base case,4
+16,17,60,recursive call never terminates,4
+16,20,11,missed null child,1
+16,20,25,missed null child,1
+16,20,28,forgot leaf node condition,1
+16,20,43,incorrect tree traversal order,4
 16,13,8,wrong recurrence relation,4
-16,13,22,failed to initialize DP state,1
-16,13,30,failed to initialize DP state,1
-16,8,36,missing visited set in traversal,3
-16,8,42,forgot to mark visited node,2
-16,18,29,recursive call never terminates,3
-16,18,41,recursive call never terminates,3
-16,18,52,recursive call never terminates,3
-16,23,23,missed null child,0
-16,23,24,forgot leaf node condition,2
-16,23,29,incorrect tree traversal order,3
-16,23,47,missed null child,0
-16,23,53,missed null child,0
+16,13,22,failed to initialize DP state,3
+16,13,30,failed to initialize DP state,3
+16,8,36,missing visited set in traversal,5
+16,8,42,forgot to mark visited node,5
+16,18,29,recursive call never terminates,4
+16,18,41,recursive call never terminates,4
+16,18,52,recursive call never terminates,4
+16,23,23,missed null child,1
+16,23,24,forgot leaf node condition,1
+16,23,29,incorrect tree traversal order,4
+16,23,47,missed null child,1
+16,23,53,missed null child,1
 17,14,8,wrong recurrence relation,4
-17,14,13,incorrect DP state transition,1
-17,14,22,failed to initialize DP state,1
-17,14,36,incorrect DP state transition,1
-17,14,40,failed to initialize DP state,1
-17,22,12,missed null child,0
-17,22,24,incorrect tree traversal order,3
-17,22,34,incorrect tree traversal order,3
-17,3,32,incorrect array boundary,5
-17,3,55,incorrect array boundary,5
-17,4,19,binary search termination incorrect,4
-17,4,34,failed to update midpoint range,1
-17,4,42,wrong binary search left boundary,4
-17,10,15,forgot to mark visited node,2
-17,6,23,binary search termination incorrect,4
-17,6,33,failed to update midpoint range,1
-17,6,44,wrong binary search left boundary,4
-17,6,51,wrong binary search left boundary,4
-17,6,67,wrong binary search left boundary,4
-17,13,11,failed to initialize DP state,1
-17,13,14,incorrect DP state transition,1
-17,13,25,incorrect DP state transition,1
-17,20,18,incorrect tree traversal order,3
-17,20,29,missed null child,0
-17,20,35,missed null child,0
-17,20,58,missed null child,0
-17,17,28,missing recursion base case,3
-17,17,41,missing recursion base case,3
-17,17,56,missing recursion base case,3
-17,17,68,recursive call never terminates,3
-17,17,77,forgot termination condition,2
-17,11,44,missing visited set in traversal,3
-17,11,58,forgot to mark visited node,2
-18,20,20,incorrect tree traversal order,3
-18,20,30,forgot leaf node condition,2
-18,23,8,missed null child,0
-18,23,34,missed null child,0
-18,23,48,incorrect tree traversal order,3
-18,9,19,missing visited set in traversal,3
-18,3,12,off by one array index,5
-18,4,16,failed to update midpoint range,1
-18,4,20,binary search termination incorrect,4
-18,4,27,failed to update midpoint range,1
-18,10,12,forgot to mark visited node,2
-18,10,25,visited graph vertex twice,3
-18,17,19,forgot termination condition,2
-18,17,24,missing recursion base case,3
-18,17,26,forgot termination condition,2
-18,17,28,forgot termination condition,2
-18,11,35,missing visited set in traversal,3
-18,18,22,missing recursion base case,3
-18,18,33,forgot termination condition,2
-18,19,25,missing recursion base case,3
-18,19,33,missing recursion base case,3
-18,2,19,incorrect array boundary,5
-18,2,41,off by one array index,5
-18,2,56,off by one array index,5
-18,2,58,off by one array index,5
-19,21,18,missed null child,0
-19,21,28,forgot leaf node condition,2
-19,7,34,binary search termination incorrect,4
-19,7,46,failed to update midpoint range,1
-19,23,13,missed null child,0
-19,23,28,forgot leaf node condition,2
-19,17,20,missing recursion base case,3
-19,17,32,missing recursion base case,3
-19,4,17,binary search termination incorrect,4
-19,4,31,wrong binary search left boundary,4
-19,4,38,failed to update midpoint range,1
-19,4,48,binary search termination incorrect,4
-19,5,6,wrong binary search left boundary,4
-19,5,21,binary search termination incorrect,4
-19,10,23,visited graph vertex twice,3
-19,10,34,forgot to mark visited node,2
-19,2,4,forgot to include final element,2
-19,2,22,off by one array index,5
-19,1,18,incorrect array boundary,5
-19,1,33,incorrect array boundary,5
-19,1,51,off by one array index,5
-20,22,28,forgot leaf node condition,2
-20,22,36,incorrect tree traversal order,3
-20,19,22,recursive call never terminates,3
-20,19,30,missing recursion base case,3
-20,15,10,incorrect DP state transition,1
+17,14,13,incorrect DP state transition,3
+17,14,22,failed to initialize DP state,3
+17,14,36,incorrect DP state transition,3
+17,14,40,failed to initialize DP state,3
+17,22,12,missed null child,1
+17,22,24,incorrect tree traversal order,4
+17,22,34,incorrect tree traversal order,4
+17,3,32,incorrect array boundary,0
+17,3,55,incorrect array boundary,0
+17,4,19,binary search termination incorrect,2
+17,4,34,failed to update midpoint range,3
+17,4,42,wrong binary search left boundary,2
+17,10,15,forgot to mark visited node,5
+17,6,23,binary search termination incorrect,2
+17,6,33,failed to update midpoint range,3
+17,6,44,wrong binary search left boundary,2
+17,6,51,wrong binary search left boundary,2
+17,6,67,wrong binary search left boundary,2
+17,13,11,failed to initialize DP state,3
+17,13,14,incorrect DP state transition,3
+17,13,25,incorrect DP state transition,3
+17,20,18,incorrect tree traversal order,4
+17,20,29,missed null child,1
+17,20,35,missed null child,1
+17,20,58,missed null child,1
+17,17,28,missing recursion base case,4
+17,17,41,missing recursion base case,4
+17,17,56,missing recursion base case,4
+17,17,68,recursive call never terminates,4
+17,17,77,forgot termination condition,1
+17,11,44,missing visited set in traversal,5
+17,11,58,forgot to mark visited node,5
+18,20,20,incorrect tree traversal order,4
+18,20,30,forgot leaf node condition,1
+18,23,8,missed null child,1
+18,23,34,missed null child,1
+18,23,48,incorrect tree traversal order,4
+18,9,19,missing visited set in traversal,5
+18,3,12,off by one array index,0
+18,4,16,failed to update midpoint range,3
+18,4,20,binary search termination incorrect,2
+18,4,27,failed to update midpoint range,3
+18,10,12,forgot to mark visited node,5
+18,10,25,visited graph vertex twice,5
+18,17,19,forgot termination condition,1
+18,17,24,missing recursion base case,4
+18,17,26,forgot termination condition,1
+18,17,28,forgot termination condition,1
+18,11,35,missing visited set in traversal,5
+18,18,22,missing recursion base case,4
+18,18,33,forgot termination condition,1
+18,19,25,missing recursion base case,4
+18,19,33,missing recursion base case,4
+18,2,19,incorrect array boundary,0
+18,2,41,off by one array index,0
+18,2,56,off by one array index,0
+18,2,58,off by one array index,0
+19,21,18,missed null child,1
+19,21,28,forgot leaf node condition,1
+19,7,34,binary search termination incorrect,2
+19,7,46,failed to update midpoint range,3
+19,23,13,missed null child,1
+19,23,28,forgot leaf node condition,1
+19,17,20,missing recursion base case,4
+19,17,32,missing recursion base case,4
+19,4,17,binary search termination incorrect,2
+19,4,31,wrong binary search left boundary,2
+19,4,38,failed to update midpoint range,3
+19,4,48,binary search termination incorrect,2
+19,5,6,wrong binary search left boundary,2
+19,5,21,binary search termination incorrect,2
+19,10,23,visited graph vertex twice,5
+19,10,34,forgot to mark visited node,5
+19,2,4,forgot to include final element,1
+19,2,22,off by one array index,0
+19,1,18,incorrect array boundary,0
+19,1,33,incorrect array boundary,0
+19,1,51,off by one array index,0
+20,22,28,forgot leaf node condition,1
+20,22,36,incorrect tree traversal order,4
+20,19,22,recursive call never terminates,4
+20,19,30,missing recursion base case,4
+20,15,10,incorrect DP state transition,3
 20,15,15,wrong recurrence relation,4
 20,15,29,wrong recurrence relation,4
 20,15,48,wrong recurrence relation,4
-20,18,29,forgot termination condition,2
-20,3,10,off by one array index,5
-20,3,24,forgot to include final element,2
-20,11,21,forgot to mark visited node,2
-20,11,34,forgot to mark visited node,2
-20,9,16,forgot to mark visited node,2
-20,9,27,missing visited set in traversal,3
-20,9,38,visited graph vertex twice,3
-20,20,26,missed null child,0
-20,20,35,incorrect tree traversal order,3
-20,1,21,off by one array index,5
-20,1,36,off by one array index,5
-20,8,16,missing visited set in traversal,3
-20,8,40,missing visited set in traversal,3
-20,17,17,forgot termination condition,2
-20,17,31,missing recursion base case,3
-20,17,44,recursive call never terminates,3
-21,21,24,forgot leaf node condition,2
-21,21,28,forgot leaf node condition,2
-21,21,42,forgot leaf node condition,2
-21,21,55,incorrect tree traversal order,3
-21,8,28,visited graph vertex twice,3
-21,8,41,missing visited set in traversal,3
-21,8,64,forgot to mark visited node,2
-21,6,26,failed to update midpoint range,1
-21,6,48,wrong binary search left boundary,4
-21,12,7,failed to initialize DP state,1
+20,18,29,forgot termination condition,1
+20,3,10,off by one array index,0
+20,3,24,forgot to include final element,1
+20,11,21,forgot to mark visited node,5
+20,11,34,forgot to mark visited node,5
+20,9,16,forgot to mark visited node,5
+20,9,27,missing visited set in traversal,5
+20,9,38,visited graph vertex twice,5
+20,20,26,missed null child,1
+20,20,35,incorrect tree traversal order,4
+20,1,21,off by one array index,0
+20,1,36,off by one array index,0
+20,8,16,missing visited set in traversal,5
+20,8,40,missing visited set in traversal,5
+20,17,17,forgot termination condition,1
+20,17,31,missing recursion base case,4
+20,17,44,recursive call never terminates,4
+21,21,24,forgot leaf node condition,1
+21,21,28,forgot leaf node condition,1
+21,21,42,forgot leaf node condition,1
+21,21,55,incorrect tree traversal order,4
+21,8,28,visited graph vertex twice,5
+21,8,41,missing visited set in traversal,5
+21,8,64,forgot to mark visited node,5
+21,6,26,failed to update midpoint range,3
+21,6,48,wrong binary search left boundary,2
+21,12,7,failed to initialize DP state,3
 21,12,15,wrong recurrence relation,4
 21,12,25,wrong recurrence relation,4
-21,12,36,incorrect DP state transition,1
-21,14,21,failed to initialize DP state,1
+21,12,36,incorrect DP state transition,3
+21,14,21,failed to initialize DP state,3
 21,14,28,wrong recurrence relation,4
 21,14,34,wrong recurrence relation,4
-21,14,38,incorrect DP state transition,1
+21,14,38,incorrect DP state transition,3
 21,14,40,wrong recurrence relation,4
 21,14,52,wrong recurrence relation,4
-21,20,27,incorrect tree traversal order,3
-21,20,40,incorrect tree traversal order,3
-21,20,41,missed null child,0
-21,20,55,incorrect tree traversal order,3
-21,23,23,forgot leaf node condition,2
-21,23,48,incorrect tree traversal order,3
-21,9,22,visited graph vertex twice,3
-21,9,43,visited graph vertex twice,3
-21,9,61,forgot to mark visited node,2
-21,9,72,forgot to mark visited node,2
-21,3,34,forgot to include final element,2
-21,13,25,failed to initialize DP state,1
-21,13,35,failed to initialize DP state,1
-21,19,21,recursive call never terminates,3
-21,19,30,missing recursion base case,3
-21,19,44,forgot termination condition,2
-21,19,59,recursive call never terminates,3
-21,16,9,forgot termination condition,2
-21,16,21,recursive call never terminates,3
-21,16,26,missing recursion base case,3
-22,6,36,wrong binary search left boundary,4
-22,6,49,failed to update midpoint range,1
+21,20,27,incorrect tree traversal order,4
+21,20,40,incorrect tree traversal order,4
+21,20,41,missed null child,1
+21,20,55,incorrect tree traversal order,4
+21,23,23,forgot leaf node condition,1
+21,23,48,incorrect tree traversal order,4
+21,9,22,visited graph vertex twice,5
+21,9,43,visited graph vertex twice,5
+21,9,61,forgot to mark visited node,5
+21,9,72,forgot to mark visited node,5
+21,3,34,forgot to include final element,1
+21,13,25,failed to initialize DP state,3
+21,13,35,failed to initialize DP state,3
+21,19,21,recursive call never terminates,4
+21,19,30,missing recursion base case,4
+21,19,44,forgot termination condition,1
+21,19,59,recursive call never terminates,4
+21,16,9,forgot termination condition,1
+21,16,21,recursive call never terminates,4
+21,16,26,missing recursion base case,4
+22,6,36,wrong binary search left boundary,2
+22,6,49,failed to update midpoint range,3
 22,13,23,wrong recurrence relation,4
 22,13,32,wrong recurrence relation,4
 22,13,35,wrong recurrence relation,4
-22,13,47,failed to initialize DP state,1
-22,13,57,incorrect DP state transition,1
-22,13,59,failed to initialize DP state,1
-22,12,30,failed to initialize DP state,1
-22,2,16,incorrect array boundary,5
-22,2,20,forgot to include final element,2
-22,2,25,forgot to include final element,2
-22,18,43,missing recursion base case,3
-22,5,20,failed to update midpoint range,1
-22,5,35,binary search termination incorrect,4
-22,5,44,binary search termination incorrect,4
-22,20,22,missed null child,0
-22,20,34,incorrect tree traversal order,3
-22,20,43,missed null child,0
-22,4,24,failed to update midpoint range,1
-22,4,34,failed to update midpoint range,1
-22,4,42,wrong binary search left boundary,4
-22,4,49,binary search termination incorrect,4
-22,4,50,failed to update midpoint range,1
-22,14,16,incorrect DP state transition,1
+22,13,47,failed to initialize DP state,3
+22,13,57,incorrect DP state transition,3
+22,13,59,failed to initialize DP state,3
+22,12,30,failed to initialize DP state,3
+22,2,16,incorrect array boundary,0
+22,2,20,forgot to include final element,1
+22,2,25,forgot to include final element,1
+22,18,43,missing recursion base case,4
+22,5,20,failed to update midpoint range,3
+22,5,35,binary search termination incorrect,2
+22,5,44,binary search termination incorrect,2
+22,20,22,missed null child,1
+22,20,34,incorrect tree traversal order,4
+22,20,43,missed null child,1
+22,4,24,failed to update midpoint range,3
+22,4,34,failed to update midpoint range,3
+22,4,42,wrong binary search left boundary,2
+22,4,49,binary search termination incorrect,2
+22,4,50,failed to update midpoint range,3
+22,14,16,incorrect DP state transition,3
 22,14,21,wrong recurrence relation,4
-22,14,26,failed to initialize DP state,1
-22,14,32,incorrect DP state transition,1
-22,14,36,incorrect DP state transition,1
-22,0,10,forgot to include final element,2
-22,0,19,off by one array index,5
-23,18,21,forgot termination condition,2
-23,2,16,forgot to include final element,2
-23,2,25,off by one array index,5
-23,2,33,incorrect array boundary,5
-23,19,26,forgot termination condition,2
-23,19,46,forgot termination condition,2
-23,19,65,missing recursion base case,3
-23,19,74,missing recursion base case,3
-23,16,17,recursive call never terminates,3
-23,10,21,missing visited set in traversal,3
-23,10,23,visited graph vertex twice,3
-23,10,33,missing visited set in traversal,3
-23,7,8,failed to update midpoint range,1
+22,14,26,failed to initialize DP state,3
+22,14,32,incorrect DP state transition,3
+22,14,36,incorrect DP state transition,3
+22,0,10,forgot to include final element,1
+22,0,19,off by one array index,0
+23,18,21,forgot termination condition,1
+23,2,16,forgot to include final element,1
+23,2,25,off by one array index,0
+23,2,33,incorrect array boundary,0
+23,19,26,forgot termination condition,1
+23,19,46,forgot termination condition,1
+23,19,65,missing recursion base case,4
+23,19,74,missing recursion base case,4
+23,16,17,recursive call never terminates,4
+23,10,21,missing visited set in traversal,5
+23,10,23,visited graph vertex twice,5
+23,10,33,missing visited set in traversal,5
+23,7,8,failed to update midpoint range,3
 23,13,30,wrong recurrence relation,4
-23,13,40,incorrect DP state transition,1
-23,6,26,wrong binary search left boundary,4
-23,6,37,binary search termination incorrect,4
-24,11,17,missing visited set in traversal,3
-24,11,29,forgot to mark visited node,2
-24,11,42,forgot to mark visited node,2
-24,17,21,recursive call never terminates,3
-24,17,26,forgot termination condition,2
-24,17,40,forgot termination condition,2
-24,0,24,off by one array index,5
-24,0,35,off by one array index,5
-24,8,12,missing visited set in traversal,3
-24,8,20,visited graph vertex twice,3
-24,8,29,missing visited set in traversal,3
-24,8,36,visited graph vertex twice,3
-24,20,23,incorrect tree traversal order,3
-24,20,36,incorrect tree traversal order,3
-24,22,27,incorrect tree traversal order,3
-24,6,24,failed to update midpoint range,1
-24,6,28,binary search termination incorrect,4
-24,6,43,failed to update midpoint range,1
-24,23,24,missed null child,0
-24,23,39,forgot leaf node condition,2
-24,23,53,incorrect tree traversal order,3
-24,23,68,missed null child,0
-24,23,75,forgot leaf node condition,2
-24,21,41,incorrect tree traversal order,3
-24,21,53,incorrect tree traversal order,3
-25,19,21,forgot termination condition,2
-25,5,16,wrong binary search left boundary,4
-25,16,13,forgot termination condition,2
-25,16,18,forgot termination condition,2
-25,16,40,forgot termination condition,2
-25,21,52,incorrect tree traversal order,3
-25,4,3,binary search termination incorrect,4
-25,4,7,binary search termination incorrect,4
-25,6,24,wrong binary search left boundary,4
-25,6,54,failed to update midpoint range,1
-25,1,22,incorrect array boundary,5
-25,1,34,incorrect array boundary,5
-25,1,40,incorrect array boundary,5
-25,1,49,incorrect array boundary,5
-25,23,14,forgot leaf node condition,2
-25,23,16,incorrect tree traversal order,3
-25,7,41,binary search termination incorrect,4
-25,7,56,binary search termination incorrect,4
-25,2,23,off by one array index,5
-25,2,27,incorrect array boundary,5
-25,2,35,off by one array index,5
-25,2,45,incorrect array boundary,5
-25,2,57,forgot to include final element,2
-25,13,23,incorrect DP state transition,1
-25,13,30,incorrect DP state transition,1
-25,13,41,incorrect DP state transition,1
+23,13,40,incorrect DP state transition,3
+23,6,26,wrong binary search left boundary,2
+23,6,37,binary search termination incorrect,2
+24,11,17,missing visited set in traversal,5
+24,11,29,forgot to mark visited node,5
+24,11,42,forgot to mark visited node,5
+24,17,21,recursive call never terminates,4
+24,17,26,forgot termination condition,1
+24,17,40,forgot termination condition,1
+24,0,24,off by one array index,0
+24,0,35,off by one array index,0
+24,8,12,missing visited set in traversal,5
+24,8,20,visited graph vertex twice,5
+24,8,29,missing visited set in traversal,5
+24,8,36,visited graph vertex twice,5
+24,20,23,incorrect tree traversal order,4
+24,20,36,incorrect tree traversal order,4
+24,22,27,incorrect tree traversal order,4
+24,6,24,failed to update midpoint range,3
+24,6,28,binary search termination incorrect,2
+24,6,43,failed to update midpoint range,3
+24,23,24,missed null child,1
+24,23,39,forgot leaf node condition,1
+24,23,53,incorrect tree traversal order,4
+24,23,68,missed null child,1
+24,23,75,forgot leaf node condition,1
+24,21,41,incorrect tree traversal order,4
+24,21,53,incorrect tree traversal order,4
+25,19,21,forgot termination condition,1
+25,5,16,wrong binary search left boundary,2
+25,16,13,forgot termination condition,1
+25,16,18,forgot termination condition,1
+25,16,40,forgot termination condition,1
+25,21,52,incorrect tree traversal order,4
+25,4,3,binary search termination incorrect,2
+25,4,7,binary search termination incorrect,2
+25,6,24,wrong binary search left boundary,2
+25,6,54,failed to update midpoint range,3
+25,1,22,incorrect array boundary,0
+25,1,34,incorrect array boundary,0
+25,1,40,incorrect array boundary,0
+25,1,49,incorrect array boundary,0
+25,23,14,forgot leaf node condition,1
+25,23,16,incorrect tree traversal order,4
+25,7,41,binary search termination incorrect,2
+25,7,56,binary search termination incorrect,2
+25,2,23,off by one array index,0
+25,2,27,incorrect array boundary,0
+25,2,35,off by one array index,0
+25,2,45,incorrect array boundary,0
+25,2,57,forgot to include final element,1
+25,13,23,incorrect DP state transition,3
+25,13,30,incorrect DP state transition,3
+25,13,41,incorrect DP state transition,3
 25,12,13,wrong recurrence relation,4
-25,12,31,failed to initialize DP state,1
-26,2,19,forgot to include final element,2
-26,2,23,incorrect array boundary,5
-26,2,37,off by one array index,5
-26,22,39,incorrect tree traversal order,3
-26,5,22,binary search termination incorrect,4
-26,5,36,failed to update midpoint range,1
-26,5,46,wrong binary search left boundary,4
-26,14,12,incorrect DP state transition,1
-26,14,27,failed to initialize DP state,1
-26,14,43,incorrect DP state transition,1
-26,21,13,missed null child,0
-26,21,20,forgot leaf node condition,2
-26,21,51,incorrect tree traversal order,3
-26,23,12,missed null child,0
-26,23,28,incorrect tree traversal order,3
-26,6,26,wrong binary search left boundary,4
-26,17,16,recursive call never terminates,3
-26,17,26,recursive call never terminates,3
-26,17,34,missing recursion base case,3
-26,17,44,forgot termination condition,2
-26,17,47,forgot termination condition,2
-26,7,15,wrong binary search left boundary,4
-26,7,26,wrong binary search left boundary,4
-26,7,32,wrong binary search left boundary,4
-26,7,38,wrong binary search left boundary,4
-26,16,27,forgot termination condition,2
-26,16,42,recursive call never terminates,3
-27,13,36,incorrect DP state transition,1
-27,18,30,missing recursion base case,3
-27,11,15,visited graph vertex twice,3
+25,12,31,failed to initialize DP state,3
+26,2,19,forgot to include final element,1
+26,2,23,incorrect array boundary,0
+26,2,37,off by one array index,0
+26,22,39,incorrect tree traversal order,4
+26,5,22,binary search termination incorrect,2
+26,5,36,failed to update midpoint range,3
+26,5,46,wrong binary search left boundary,2
+26,14,12,incorrect DP state transition,3
+26,14,27,failed to initialize DP state,3
+26,14,43,incorrect DP state transition,3
+26,21,13,missed null child,1
+26,21,20,forgot leaf node condition,1
+26,21,51,incorrect tree traversal order,4
+26,23,12,missed null child,1
+26,23,28,incorrect tree traversal order,4
+26,6,26,wrong binary search left boundary,2
+26,17,16,recursive call never terminates,4
+26,17,26,recursive call never terminates,4
+26,17,34,missing recursion base case,4
+26,17,44,forgot termination condition,1
+26,17,47,forgot termination condition,1
+26,7,15,wrong binary search left boundary,2
+26,7,26,wrong binary search left boundary,2
+26,7,32,wrong binary search left boundary,2
+26,7,38,wrong binary search left boundary,2
+26,16,27,forgot termination condition,1
+26,16,42,recursive call never terminates,4
+27,13,36,incorrect DP state transition,3
+27,18,30,missing recursion base case,4
+27,11,15,visited graph vertex twice,5
 27,15,21,wrong recurrence relation,4
-27,1,20,off by one array index,5
-27,1,33,incorrect array boundary,5
-27,14,53,incorrect DP state transition,1
-27,8,31,forgot to mark visited node,2
-27,8,39,visited graph vertex twice,3
-27,8,50,visited graph vertex twice,3
-27,8,56,visited graph vertex twice,3
-27,20,48,missed null child,0
-27,20,62,incorrect tree traversal order,3
-27,19,12,forgot termination condition,2
-27,19,34,recursive call never terminates,3
-27,21,40,forgot leaf node condition,2
-27,23,45,missed null child,0
-28,1,23,forgot to include final element,2
-28,7,10,failed to update midpoint range,1
-28,7,25,wrong binary search left boundary,4
-28,7,34,binary search termination incorrect,4
-28,7,48,binary search termination incorrect,4
-28,7,60,wrong binary search left boundary,4
-28,7,71,binary search termination incorrect,4
-28,12,14,failed to initialize DP state,1
+27,1,20,off by one array index,0
+27,1,33,incorrect array boundary,0
+27,14,53,incorrect DP state transition,3
+27,8,31,forgot to mark visited node,5
+27,8,39,visited graph vertex twice,5
+27,8,50,visited graph vertex twice,5
+27,8,56,visited graph vertex twice,5
+27,20,48,missed null child,1
+27,20,62,incorrect tree traversal order,4
+27,19,12,forgot termination condition,1
+27,19,34,recursive call never terminates,4
+27,21,40,forgot leaf node condition,1
+27,23,45,missed null child,1
+28,1,23,forgot to include final element,1
+28,7,10,failed to update midpoint range,3
+28,7,25,wrong binary search left boundary,2
+28,7,34,binary search termination incorrect,2
+28,7,48,binary search termination incorrect,2
+28,7,60,wrong binary search left boundary,2
+28,7,71,binary search termination incorrect,2
+28,12,14,failed to initialize DP state,3
 28,12,35,wrong recurrence relation,4
-28,12,50,failed to initialize DP state,1
-28,20,31,forgot leaf node condition,2
-28,20,39,forgot leaf node condition,2
-28,20,48,missed null child,0
-28,20,53,missed null child,0
-28,14,26,incorrect DP state transition,1
-28,14,35,incorrect DP state transition,1
-28,14,46,incorrect DP state transition,1
-28,14,51,failed to initialize DP state,1
-28,14,66,incorrect DP state transition,1
-28,2,6,forgot to include final element,2
-28,2,9,off by one array index,5
-28,2,13,off by one array index,5
-28,2,26,incorrect array boundary,5
-28,2,28,forgot to include final element,2
-28,6,17,wrong binary search left boundary,4
-28,6,22,binary search termination incorrect,4
-28,6,60,failed to update midpoint range,1
-28,18,22,missing recursion base case,3
-28,18,27,recursive call never terminates,3
-28,18,36,missing recursion base case,3
-28,19,28,recursive call never terminates,3
-28,19,33,missing recursion base case,3
-28,19,41,recursive call never terminates,3
-28,19,52,forgot termination condition,2
-28,10,18,missing visited set in traversal,3
-28,10,27,visited graph vertex twice,3
-28,10,41,visited graph vertex twice,3
-28,17,28,missing recursion base case,3
-28,17,38,recursive call never terminates,3
-28,17,51,missing recursion base case,3
-28,17,56,forgot termination condition,2
-28,22,20,incorrect tree traversal order,3
-28,22,34,forgot leaf node condition,2
-28,22,42,incorrect tree traversal order,3
-28,22,48,incorrect tree traversal order,3
-28,22,58,forgot leaf node condition,2
-28,22,67,forgot leaf node condition,2
-29,8,14,missing visited set in traversal,3
-29,8,27,missing visited set in traversal,3
-29,3,50,off by one array index,5
-29,1,44,off by one array index,5
-29,1,71,off by one array index,5
-29,1,81,incorrect array boundary,5
-29,5,23,wrong binary search left boundary,4
-29,5,30,wrong binary search left boundary,4
-29,11,30,visited graph vertex twice,3
-29,11,34,missing visited set in traversal,3
-29,23,5,missed null child,0
-29,23,10,forgot leaf node condition,2
-29,23,19,missed null child,0
-29,23,31,incorrect tree traversal order,3
-29,23,38,incorrect tree traversal order,3
-29,4,31,failed to update midpoint range,1
-29,4,41,wrong binary search left boundary,4
-29,13,22,failed to initialize DP state,1
-29,13,30,failed to initialize DP state,1
-29,13,42,failed to initialize DP state,1
-29,9,33,missing visited set in traversal,3
-29,9,43,missing visited set in traversal,3
-29,17,25,recursive call never terminates,3
-29,17,31,missing recursion base case,3
-29,17,43,forgot termination condition,2
-29,17,45,missing recursion base case,3
-30,9,18,forgot to mark visited node,2
+28,12,50,failed to initialize DP state,3
+28,20,31,forgot leaf node condition,1
+28,20,39,forgot leaf node condition,1
+28,20,48,missed null child,1
+28,20,53,missed null child,1
+28,14,26,incorrect DP state transition,3
+28,14,35,incorrect DP state transition,3
+28,14,46,incorrect DP state transition,3
+28,14,51,failed to initialize DP state,3
+28,14,66,incorrect DP state transition,3
+28,2,6,forgot to include final element,1
+28,2,9,off by one array index,0
+28,2,13,off by one array index,0
+28,2,26,incorrect array boundary,0
+28,2,28,forgot to include final element,1
+28,6,17,wrong binary search left boundary,2
+28,6,22,binary search termination incorrect,2
+28,6,60,failed to update midpoint range,3
+28,18,22,missing recursion base case,4
+28,18,27,recursive call never terminates,4
+28,18,36,missing recursion base case,4
+28,19,28,recursive call never terminates,4
+28,19,33,missing recursion base case,4
+28,19,41,recursive call never terminates,4
+28,19,52,forgot termination condition,1
+28,10,18,missing visited set in traversal,5
+28,10,27,visited graph vertex twice,5
+28,10,41,visited graph vertex twice,5
+28,17,28,missing recursion base case,4
+28,17,38,recursive call never terminates,4
+28,17,51,missing recursion base case,4
+28,17,56,forgot termination condition,1
+28,22,20,incorrect tree traversal order,4
+28,22,34,forgot leaf node condition,1
+28,22,42,incorrect tree traversal order,4
+28,22,48,incorrect tree traversal order,4
+28,22,58,forgot leaf node condition,1
+28,22,67,forgot leaf node condition,1
+29,8,14,missing visited set in traversal,5
+29,8,27,missing visited set in traversal,5
+29,3,50,off by one array index,0
+29,1,44,off by one array index,0
+29,1,71,off by one array index,0
+29,1,81,incorrect array boundary,0
+29,5,23,wrong binary search left boundary,2
+29,5,30,wrong binary search left boundary,2
+29,11,30,visited graph vertex twice,5
+29,11,34,missing visited set in traversal,5
+29,23,5,missed null child,1
+29,23,10,forgot leaf node condition,1
+29,23,19,missed null child,1
+29,23,31,incorrect tree traversal order,4
+29,23,38,incorrect tree traversal order,4
+29,4,31,failed to update midpoint range,3
+29,4,41,wrong binary search left boundary,2
+29,13,22,failed to initialize DP state,3
+29,13,30,failed to initialize DP state,3
+29,13,42,failed to initialize DP state,3
+29,9,33,missing visited set in traversal,5
+29,9,43,missing visited set in traversal,5
+29,17,25,recursive call never terminates,4
+29,17,31,missing recursion base case,4
+29,17,43,forgot termination condition,1
+29,17,45,missing recursion base case,4
+30,9,18,forgot to mark visited node,5
 30,14,21,wrong recurrence relation,4
-30,14,27,incorrect DP state transition,1
-30,14,39,failed to initialize DP state,1
-30,0,32,forgot to include final element,2
-30,0,53,off by one array index,5
-30,23,8,forgot leaf node condition,2
-30,23,19,missed null child,0
-30,23,31,forgot leaf node condition,2
-30,15,25,failed to initialize DP state,1
-30,8,15,visited graph vertex twice,3
-30,8,37,forgot to mark visited node,2
-30,5,41,binary search termination incorrect,4
-30,5,51,binary search termination incorrect,4
-30,1,25,off by one array index,5
-30,1,41,forgot to include final element,2
-30,1,55,incorrect array boundary,5
-30,1,68,incorrect array boundary,5
-30,4,30,binary search termination incorrect,4
-30,4,45,binary search termination incorrect,4
-30,4,63,failed to update midpoint range,1
-30,4,73,failed to update midpoint range,1
-30,22,10,incorrect tree traversal order,3
-30,22,20,missed null child,0
-30,22,32,missed null child,0
-30,22,41,incorrect tree traversal order,3
-30,22,56,incorrect tree traversal order,3
-31,11,18,missing visited set in traversal,3
-31,11,28,forgot to mark visited node,2
-31,11,33,missing visited set in traversal,3
-31,11,34,missing visited set in traversal,3
-31,0,23,incorrect array boundary,5
-31,0,27,forgot to include final element,2
-31,0,39,forgot to include final element,2
-31,0,49,off by one array index,5
-31,0,63,off by one array index,5
-31,19,17,forgot termination condition,2
-31,19,39,missing recursion base case,3
-31,19,61,missing recursion base case,3
-31,19,74,missing recursion base case,3
-31,15,21,failed to initialize DP state,1
-31,18,26,missing recursion base case,3
-31,23,14,forgot leaf node condition,2
-31,23,20,incorrect tree traversal order,3
-31,23,27,incorrect tree traversal order,3
+30,14,27,incorrect DP state transition,3
+30,14,39,failed to initialize DP state,3
+30,0,32,forgot to include final element,1
+30,0,53,off by one array index,0
+30,23,8,forgot leaf node condition,1
+30,23,19,missed null child,1
+30,23,31,forgot leaf node condition,1
+30,15,25,failed to initialize DP state,3
+30,8,15,visited graph vertex twice,5
+30,8,37,forgot to mark visited node,5
+30,5,41,binary search termination incorrect,2
+30,5,51,binary search termination incorrect,2
+30,1,25,off by one array index,0
+30,1,41,forgot to include final element,1
+30,1,55,incorrect array boundary,0
+30,1,68,incorrect array boundary,0
+30,4,30,binary search termination incorrect,2
+30,4,45,binary search termination incorrect,2
+30,4,63,failed to update midpoint range,3
+30,4,73,failed to update midpoint range,3
+30,22,10,incorrect tree traversal order,4
+30,22,20,missed null child,1
+30,22,32,missed null child,1
+30,22,41,incorrect tree traversal order,4
+30,22,56,incorrect tree traversal order,4
+31,11,18,missing visited set in traversal,5
+31,11,28,forgot to mark visited node,5
+31,11,33,missing visited set in traversal,5
+31,11,34,missing visited set in traversal,5
+31,0,23,incorrect array boundary,0
+31,0,27,forgot to include final element,1
+31,0,39,forgot to include final element,1
+31,0,49,off by one array index,0
+31,0,63,off by one array index,0
+31,19,17,forgot termination condition,1
+31,19,39,missing recursion base case,4
+31,19,61,missing recursion base case,4
+31,19,74,missing recursion base case,4
+31,15,21,failed to initialize DP state,3
+31,18,26,missing recursion base case,4
+31,23,14,forgot leaf node condition,1
+31,23,20,incorrect tree traversal order,4
+31,23,27,incorrect tree traversal order,4
 31,12,21,wrong recurrence relation,4
-31,12,26,failed to initialize DP state,1
-31,22,24,incorrect tree traversal order,3
-31,22,39,incorrect tree traversal order,3
-31,22,52,incorrect tree traversal order,3
-31,22,67,incorrect tree traversal order,3
-31,1,25,incorrect array boundary,5
-31,1,28,forgot to include final element,2
-31,5,17,wrong binary search left boundary,4
-31,8,25,forgot to mark visited node,2
-32,2,32,off by one array index,5
-32,2,60,forgot to include final element,2
-32,3,31,incorrect array boundary,5
-32,13,22,incorrect DP state transition,1
-32,13,58,incorrect DP state transition,1
-32,7,11,binary search termination incorrect,4
-32,7,48,failed to update midpoint range,1
-32,16,17,recursive call never terminates,3
-32,16,32,missing recursion base case,3
-32,16,37,forgot termination condition,2
-32,16,47,recursive call never terminates,3
-32,16,59,recursive call never terminates,3
-32,16,60,missing recursion base case,3
-32,18,25,forgot termination condition,2
-32,18,33,recursive call never terminates,3
-32,11,21,missing visited set in traversal,3
-32,11,41,visited graph vertex twice,3
-32,20,16,forgot leaf node condition,2
-32,20,30,incorrect tree traversal order,3
-32,8,7,visited graph vertex twice,3
-32,8,19,forgot to mark visited node,2
-32,8,29,missing visited set in traversal,3
-32,22,18,incorrect tree traversal order,3
-32,22,39,incorrect tree traversal order,3
-33,1,23,off by one array index,5
-33,1,36,forgot to include final element,2
-33,1,60,incorrect array boundary,5
-33,15,26,failed to initialize DP state,1
+31,12,26,failed to initialize DP state,3
+31,22,24,incorrect tree traversal order,4
+31,22,39,incorrect tree traversal order,4
+31,22,52,incorrect tree traversal order,4
+31,22,67,incorrect tree traversal order,4
+31,1,25,incorrect array boundary,0
+31,1,28,forgot to include final element,1
+31,5,17,wrong binary search left boundary,2
+31,8,25,forgot to mark visited node,5
+32,2,32,off by one array index,0
+32,2,60,forgot to include final element,1
+32,3,31,incorrect array boundary,0
+32,13,22,incorrect DP state transition,3
+32,13,58,incorrect DP state transition,3
+32,7,11,binary search termination incorrect,2
+32,7,48,failed to update midpoint range,3
+32,16,17,recursive call never terminates,4
+32,16,32,missing recursion base case,4
+32,16,37,forgot termination condition,1
+32,16,47,recursive call never terminates,4
+32,16,59,recursive call never terminates,4
+32,16,60,missing recursion base case,4
+32,18,25,forgot termination condition,1
+32,18,33,recursive call never terminates,4
+32,11,21,missing visited set in traversal,5
+32,11,41,visited graph vertex twice,5
+32,20,16,forgot leaf node condition,1
+32,20,30,incorrect tree traversal order,4
+32,8,7,visited graph vertex twice,5
+32,8,19,forgot to mark visited node,5
+32,8,29,missing visited set in traversal,5
+32,22,18,incorrect tree traversal order,4
+32,22,39,incorrect tree traversal order,4
+33,1,23,off by one array index,0
+33,1,36,forgot to include final element,1
+33,1,60,incorrect array boundary,0
+33,15,26,failed to initialize DP state,3
 33,15,28,wrong recurrence relation,4
-33,0,34,off by one array index,5
-33,13,23,incorrect DP state transition,1
-33,13,34,failed to initialize DP state,1
-33,13,37,failed to initialize DP state,1
-33,13,47,incorrect DP state transition,1
-33,13,61,incorrect DP state transition,1
-33,5,29,wrong binary search left boundary,4
-33,5,44,binary search termination incorrect,4
-33,5,50,wrong binary search left boundary,4
-33,5,62,wrong binary search left boundary,4
-33,5,72,binary search termination incorrect,4
-33,5,80,wrong binary search left boundary,4
-33,18,17,recursive call never terminates,3
-33,18,30,forgot termination condition,2
-33,18,43,missing recursion base case,3
-33,16,41,recursive call never terminates,3
-33,16,58,forgot termination condition,2
+33,0,34,off by one array index,0
+33,13,23,incorrect DP state transition,3
+33,13,34,failed to initialize DP state,3
+33,13,37,failed to initialize DP state,3
+33,13,47,incorrect DP state transition,3
+33,13,61,incorrect DP state transition,3
+33,5,29,wrong binary search left boundary,2
+33,5,44,binary search termination incorrect,2
+33,5,50,wrong binary search left boundary,2
+33,5,62,wrong binary search left boundary,2
+33,5,72,binary search termination incorrect,2
+33,5,80,wrong binary search left boundary,2
+33,18,17,recursive call never terminates,4
+33,18,30,forgot termination condition,1
+33,18,43,missing recursion base case,4
+33,16,41,recursive call never terminates,4
+33,16,58,forgot termination condition,1
 33,12,28,wrong recurrence relation,4
 33,12,36,wrong recurrence relation,4
 33,12,60,wrong recurrence relation,4
-33,12,71,failed to initialize DP state,1
+33,12,71,failed to initialize DP state,3
 33,12,81,wrong recurrence relation,4
-33,8,30,visited graph vertex twice,3
-33,8,40,missing visited set in traversal,3
-33,8,48,visited graph vertex twice,3
-33,8,57,forgot to mark visited node,2
-33,19,22,missing recursion base case,3
-33,19,30,forgot termination condition,2
-33,19,44,missing recursion base case,3
-33,20,20,missed null child,0
-33,20,35,incorrect tree traversal order,3
-33,20,38,missed null child,0
-34,20,7,incorrect tree traversal order,3
-34,20,11,forgot leaf node condition,2
-34,20,26,missed null child,0
-34,20,35,incorrect tree traversal order,3
-34,20,50,incorrect tree traversal order,3
-34,23,21,incorrect tree traversal order,3
-34,23,36,missed null child,0
-34,23,49,forgot leaf node condition,2
-34,0,31,forgot to include final element,2
-34,0,45,forgot to include final element,2
-34,0,59,incorrect array boundary,5
-34,1,8,incorrect array boundary,5
-34,1,21,off by one array index,5
-34,1,22,forgot to include final element,2
-34,16,21,recursive call never terminates,3
-34,7,27,binary search termination incorrect,4
-34,14,9,failed to initialize DP state,1
-34,14,20,incorrect DP state transition,1
-34,14,32,failed to initialize DP state,1
-34,14,40,incorrect DP state transition,1
+33,8,30,visited graph vertex twice,5
+33,8,40,missing visited set in traversal,5
+33,8,48,visited graph vertex twice,5
+33,8,57,forgot to mark visited node,5
+33,19,22,missing recursion base case,4
+33,19,30,forgot termination condition,1
+33,19,44,missing recursion base case,4
+33,20,20,missed null child,1
+33,20,35,incorrect tree traversal order,4
+33,20,38,missed null child,1
+34,20,7,incorrect tree traversal order,4
+34,20,11,forgot leaf node condition,1
+34,20,26,missed null child,1
+34,20,35,incorrect tree traversal order,4
+34,20,50,incorrect tree traversal order,4
+34,23,21,incorrect tree traversal order,4
+34,23,36,missed null child,1
+34,23,49,forgot leaf node condition,1
+34,0,31,forgot to include final element,1
+34,0,45,forgot to include final element,1
+34,0,59,incorrect array boundary,0
+34,1,8,incorrect array boundary,0
+34,1,21,off by one array index,0
+34,1,22,forgot to include final element,1
+34,16,21,recursive call never terminates,4
+34,7,27,binary search termination incorrect,2
+34,14,9,failed to initialize DP state,3
+34,14,20,incorrect DP state transition,3
+34,14,32,failed to initialize DP state,3
+34,14,40,incorrect DP state transition,3
 34,14,53,wrong recurrence relation,4
 34,12,40,wrong recurrence relation,4
-34,11,13,visited graph vertex twice,3
-34,11,28,missing visited set in traversal,3
-34,11,30,missing visited set in traversal,3
-34,11,45,missing visited set in traversal,3
-34,17,23,recursive call never terminates,3
-34,17,38,forgot termination condition,2
-35,0,45,incorrect array boundary,5
-35,3,16,off by one array index,5
-35,10,36,forgot to mark visited node,2
-35,18,13,missing recursion base case,3
-35,18,31,missing recursion base case,3
-35,7,19,wrong binary search left boundary,4
-35,1,22,incorrect array boundary,5
-35,20,29,forgot leaf node condition,2
-35,4,12,failed to update midpoint range,1
-36,11,27,visited graph vertex twice,3
-36,11,34,missing visited set in traversal,3
-36,11,38,forgot to mark visited node,2
-36,23,28,missed null child,0
-36,23,41,incorrect tree traversal order,3
-36,4,21,wrong binary search left boundary,4
-36,4,31,binary search termination incorrect,4
+34,11,13,visited graph vertex twice,5
+34,11,28,missing visited set in traversal,5
+34,11,30,missing visited set in traversal,5
+34,11,45,missing visited set in traversal,5
+34,17,23,recursive call never terminates,4
+34,17,38,forgot termination condition,1
+35,0,45,incorrect array boundary,0
+35,3,16,off by one array index,0
+35,10,36,forgot to mark visited node,5
+35,18,13,missing recursion base case,4
+35,18,31,missing recursion base case,4
+35,7,19,wrong binary search left boundary,2
+35,1,22,incorrect array boundary,0
+35,20,29,forgot leaf node condition,1
+35,4,12,failed to update midpoint range,3
+36,11,27,visited graph vertex twice,5
+36,11,34,missing visited set in traversal,5
+36,11,38,forgot to mark visited node,5
+36,23,28,missed null child,1
+36,23,41,incorrect tree traversal order,4
+36,4,21,wrong binary search left boundary,2
+36,4,31,binary search termination incorrect,2
 36,12,9,wrong recurrence relation,4
-36,12,18,failed to initialize DP state,1
-36,2,12,forgot to include final element,2
-36,2,15,off by one array index,5
-36,17,26,missing recursion base case,3
-36,18,11,forgot termination condition,2
-36,18,24,forgot termination condition,2
-36,18,34,missing recursion base case,3
-36,15,18,incorrect DP state transition,1
-36,15,31,incorrect DP state transition,1
-36,15,51,failed to initialize DP state,1
-36,8,23,missing visited set in traversal,3
-36,8,36,visited graph vertex twice,3
-36,8,45,missing visited set in traversal,3
-36,8,58,forgot to mark visited node,2
-36,8,65,visited graph vertex twice,3
-36,8,72,forgot to mark visited node,2
-36,9,25,missing visited set in traversal,3
-36,9,40,missing visited set in traversal,3
-36,9,53,missing visited set in traversal,3
-36,21,31,incorrect tree traversal order,3
-37,3,27,forgot to include final element,2
-37,3,30,forgot to include final element,2
-37,9,29,visited graph vertex twice,3
-37,8,31,forgot to mark visited node,2
-37,16,12,missing recursion base case,3
-37,16,22,forgot termination condition,2
-37,16,32,recursive call never terminates,3
-37,14,18,failed to initialize DP state,1
+36,12,18,failed to initialize DP state,3
+36,2,12,forgot to include final element,1
+36,2,15,off by one array index,0
+36,17,26,missing recursion base case,4
+36,18,11,forgot termination condition,1
+36,18,24,forgot termination condition,1
+36,18,34,missing recursion base case,4
+36,15,18,incorrect DP state transition,3
+36,15,31,incorrect DP state transition,3
+36,15,51,failed to initialize DP state,3
+36,8,23,missing visited set in traversal,5
+36,8,36,visited graph vertex twice,5
+36,8,45,missing visited set in traversal,5
+36,8,58,forgot to mark visited node,5
+36,8,65,visited graph vertex twice,5
+36,8,72,forgot to mark visited node,5
+36,9,25,missing visited set in traversal,5
+36,9,40,missing visited set in traversal,5
+36,9,53,missing visited set in traversal,5
+36,21,31,incorrect tree traversal order,4
+37,3,27,forgot to include final element,1
+37,3,30,forgot to include final element,1
+37,9,29,visited graph vertex twice,5
+37,8,31,forgot to mark visited node,5
+37,16,12,missing recursion base case,4
+37,16,22,forgot termination condition,1
+37,16,32,recursive call never terminates,4
+37,14,18,failed to initialize DP state,3
 37,14,28,wrong recurrence relation,4
-37,14,42,incorrect DP state transition,1
-37,19,22,missing recursion base case,3
-37,19,33,missing recursion base case,3
-37,19,38,forgot termination condition,2
-37,6,20,wrong binary search left boundary,4
-37,20,29,forgot leaf node condition,2
-37,20,36,forgot leaf node condition,2
-37,20,51,missed null child,0
-37,20,67,forgot leaf node condition,2
-37,2,16,off by one array index,5
-37,2,22,off by one array index,5
-37,2,27,incorrect array boundary,5
-37,1,10,forgot to include final element,2
-37,1,17,incorrect array boundary,5
-37,1,58,incorrect array boundary,5
-37,15,33,incorrect DP state transition,1
-38,11,20,missing visited set in traversal,3
-38,11,25,visited graph vertex twice,3
-38,11,36,forgot to mark visited node,2
-38,23,22,missed null child,0
-38,23,33,missed null child,0
-38,23,43,missed null child,0
-38,6,19,failed to update midpoint range,1
-38,6,34,failed to update midpoint range,1
-38,6,47,failed to update midpoint range,1
-38,17,19,forgot termination condition,2
-38,17,30,missing recursion base case,3
-38,17,37,recursive call never terminates,3
-38,17,52,forgot termination condition,2
-38,16,11,missing recursion base case,3
-38,16,14,missing recursion base case,3
-38,16,25,missing recursion base case,3
-38,18,24,missing recursion base case,3
-38,18,39,recursive call never terminates,3
-38,18,45,missing recursion base case,3
-38,22,24,incorrect tree traversal order,3
-38,22,54,forgot leaf node condition,2
-38,7,12,wrong binary search left boundary,4
-38,7,22,failed to update midpoint range,1
-38,7,31,binary search termination incorrect,4
-38,7,38,wrong binary search left boundary,4
-38,21,48,missed null child,0
-38,2,28,forgot to include final element,2
-38,2,37,forgot to include final element,2
+37,14,42,incorrect DP state transition,3
+37,19,22,missing recursion base case,4
+37,19,33,missing recursion base case,4
+37,19,38,forgot termination condition,1
+37,6,20,wrong binary search left boundary,2
+37,20,29,forgot leaf node condition,1
+37,20,36,forgot leaf node condition,1
+37,20,51,missed null child,1
+37,20,67,forgot leaf node condition,1
+37,2,16,off by one array index,0
+37,2,22,off by one array index,0
+37,2,27,incorrect array boundary,0
+37,1,10,forgot to include final element,1
+37,1,17,incorrect array boundary,0
+37,1,58,incorrect array boundary,0
+37,15,33,incorrect DP state transition,3
+38,11,20,missing visited set in traversal,5
+38,11,25,visited graph vertex twice,5
+38,11,36,forgot to mark visited node,5
+38,23,22,missed null child,1
+38,23,33,missed null child,1
+38,23,43,missed null child,1
+38,6,19,failed to update midpoint range,3
+38,6,34,failed to update midpoint range,3
+38,6,47,failed to update midpoint range,3
+38,17,19,forgot termination condition,1
+38,17,30,missing recursion base case,4
+38,17,37,recursive call never terminates,4
+38,17,52,forgot termination condition,1
+38,16,11,missing recursion base case,4
+38,16,14,missing recursion base case,4
+38,16,25,missing recursion base case,4
+38,18,24,missing recursion base case,4
+38,18,39,recursive call never terminates,4
+38,18,45,missing recursion base case,4
+38,22,24,incorrect tree traversal order,4
+38,22,54,forgot leaf node condition,1
+38,7,12,wrong binary search left boundary,2
+38,7,22,failed to update midpoint range,3
+38,7,31,binary search termination incorrect,2
+38,7,38,wrong binary search left boundary,2
+38,21,48,missed null child,1
+38,2,28,forgot to include final element,1
+38,2,37,forgot to include final element,1
 39,12,13,wrong recurrence relation,4
 39,12,25,wrong recurrence relation,4
-39,21,20,forgot leaf node condition,2
-39,1,20,forgot to include final element,2
-39,1,35,incorrect array boundary,5
-39,1,48,forgot to include final element,2
-39,8,21,visited graph vertex twice,3
-39,10,32,missing visited set in traversal,3
-39,2,17,forgot to include final element,2
-39,2,29,off by one array index,5
-39,2,37,forgot to include final element,2
-39,20,26,forgot leaf node condition,2
-39,20,36,forgot leaf node condition,2
-39,4,21,binary search termination incorrect,4
-39,4,35,failed to update midpoint range,1
-39,16,32,forgot termination condition,2
-39,16,45,recursive call never terminates,3
-40,7,35,wrong binary search left boundary,4
-40,20,16,missed null child,0
-40,1,18,incorrect array boundary,5
-40,1,26,incorrect array boundary,5
-40,1,41,incorrect array boundary,5
-40,1,54,incorrect array boundary,5
-40,19,27,recursive call never terminates,3
-40,19,34,missing recursion base case,3
-40,19,46,recursive call never terminates,3
-40,10,24,forgot to mark visited node,2
-40,10,39,visited graph vertex twice,3
-40,10,50,forgot to mark visited node,2
-40,10,61,forgot to mark visited node,2
-40,10,72,missing visited set in traversal,3
-40,2,28,off by one array index,5
-40,2,33,off by one array index,5
-40,2,39,off by one array index,5
-40,16,28,forgot termination condition,2
-40,16,37,forgot termination condition,2
-40,16,56,forgot termination condition,2
-40,14,26,failed to initialize DP state,1
-40,14,35,incorrect DP state transition,1
-40,14,50,incorrect DP state transition,1
-40,4,17,wrong binary search left boundary,4
-40,4,29,binary search termination incorrect,4
-40,4,41,binary search termination incorrect,4
-40,4,55,binary search termination incorrect,4
-40,4,69,binary search termination incorrect,4
+39,21,20,forgot leaf node condition,1
+39,1,20,forgot to include final element,1
+39,1,35,incorrect array boundary,0
+39,1,48,forgot to include final element,1
+39,8,21,visited graph vertex twice,5
+39,10,32,missing visited set in traversal,5
+39,2,17,forgot to include final element,1
+39,2,29,off by one array index,0
+39,2,37,forgot to include final element,1
+39,20,26,forgot leaf node condition,1
+39,20,36,forgot leaf node condition,1
+39,4,21,binary search termination incorrect,2
+39,4,35,failed to update midpoint range,3
+39,16,32,forgot termination condition,1
+39,16,45,recursive call never terminates,4
+40,7,35,wrong binary search left boundary,2
+40,20,16,missed null child,1
+40,1,18,incorrect array boundary,0
+40,1,26,incorrect array boundary,0
+40,1,41,incorrect array boundary,0
+40,1,54,incorrect array boundary,0
+40,19,27,recursive call never terminates,4
+40,19,34,missing recursion base case,4
+40,19,46,recursive call never terminates,4
+40,10,24,forgot to mark visited node,5
+40,10,39,visited graph vertex twice,5
+40,10,50,forgot to mark visited node,5
+40,10,61,forgot to mark visited node,5
+40,10,72,missing visited set in traversal,5
+40,2,28,off by one array index,0
+40,2,33,off by one array index,0
+40,2,39,off by one array index,0
+40,16,28,forgot termination condition,1
+40,16,37,forgot termination condition,1
+40,16,56,forgot termination condition,1
+40,14,26,failed to initialize DP state,3
+40,14,35,incorrect DP state transition,3
+40,14,50,incorrect DP state transition,3
+40,4,17,wrong binary search left boundary,2
+40,4,29,binary search termination incorrect,2
+40,4,41,binary search termination incorrect,2
+40,4,55,binary search termination incorrect,2
+40,4,69,binary search termination incorrect,2
 40,12,19,wrong recurrence relation,4
-40,12,31,incorrect DP state transition,1
-40,3,9,incorrect array boundary,5
-40,3,22,forgot to include final element,2
-40,3,31,off by one array index,5
-41,10,34,missing visited set in traversal,3
-41,10,42,visited graph vertex twice,3
-41,10,45,missing visited set in traversal,3
-41,16,14,forgot termination condition,2
-41,16,25,recursive call never terminates,3
-41,8,15,missing visited set in traversal,3
-41,8,28,visited graph vertex twice,3
-41,8,40,missing visited set in traversal,3
-41,8,50,forgot to mark visited node,2
-41,3,22,forgot to include final element,2
-41,3,35,incorrect array boundary,5
-41,5,26,wrong binary search left boundary,4
-41,5,32,wrong binary search left boundary,4
-41,5,47,failed to update midpoint range,1
-41,5,54,wrong binary search left boundary,4
-41,5,63,failed to update midpoint range,1
-41,15,15,incorrect DP state transition,1
+40,12,31,incorrect DP state transition,3
+40,3,9,incorrect array boundary,0
+40,3,22,forgot to include final element,1
+40,3,31,off by one array index,0
+41,10,34,missing visited set in traversal,5
+41,10,42,visited graph vertex twice,5
+41,10,45,missing visited set in traversal,5
+41,16,14,forgot termination condition,1
+41,16,25,recursive call never terminates,4
+41,8,15,missing visited set in traversal,5
+41,8,28,visited graph vertex twice,5
+41,8,40,missing visited set in traversal,5
+41,8,50,forgot to mark visited node,5
+41,3,22,forgot to include final element,1
+41,3,35,incorrect array boundary,0
+41,5,26,wrong binary search left boundary,2
+41,5,32,wrong binary search left boundary,2
+41,5,47,failed to update midpoint range,3
+41,5,54,wrong binary search left boundary,2
+41,5,63,failed to update midpoint range,3
+41,15,15,incorrect DP state transition,3
 41,15,33,wrong recurrence relation,4
-41,15,47,failed to initialize DP state,1
-41,15,62,failed to initialize DP state,1
-41,2,16,forgot to include final element,2
-41,2,27,forgot to include final element,2
-41,2,31,incorrect array boundary,5
-41,2,34,forgot to include final element,2
-41,2,45,forgot to include final element,2
-41,2,47,forgot to include final element,2
-41,20,29,forgot leaf node condition,2
-41,20,42,missed null child,0
-41,20,55,missed null child,0
-41,7,17,failed to update midpoint range,1
-41,7,28,failed to update midpoint range,1
-41,1,9,off by one array index,5
-41,1,24,incorrect array boundary,5
-41,1,31,off by one array index,5
-41,1,37,incorrect array boundary,5
-41,1,41,off by one array index,5
-41,13,33,incorrect DP state transition,1
-41,13,41,incorrect DP state transition,1
-42,2,29,incorrect array boundary,5
-42,2,35,incorrect array boundary,5
-42,2,43,incorrect array boundary,5
-42,2,52,forgot to include final element,2
-42,2,63,off by one array index,5
-42,2,70,off by one array index,5
-42,4,27,failed to update midpoint range,1
-42,4,34,binary search termination incorrect,4
-42,4,40,wrong binary search left boundary,4
-42,23,33,missed null child,0
-42,23,61,incorrect tree traversal order,3
-42,15,30,incorrect DP state transition,1
-42,15,33,failed to initialize DP state,1
-42,15,48,incorrect DP state transition,1
-42,15,61,incorrect DP state transition,1
-42,11,14,missing visited set in traversal,3
-42,11,15,forgot to mark visited node,2
-42,11,31,forgot to mark visited node,2
-42,3,56,off by one array index,5
-42,20,8,missed null child,0
-42,20,21,forgot leaf node condition,2
-42,20,39,missed null child,0
-42,17,31,recursive call never terminates,3
-42,17,36,missing recursion base case,3
-42,12,20,failed to initialize DP state,1
-42,12,30,incorrect DP state transition,1
-42,18,18,forgot termination condition,2
-42,18,26,missing recursion base case,3
-42,18,40,recursive call never terminates,3
-42,19,29,recursive call never terminates,3
-42,8,30,missing visited set in traversal,3
-42,8,45,missing visited set in traversal,3
-42,8,55,forgot to mark visited node,2
-43,22,24,forgot leaf node condition,2
-43,22,33,missed null child,0
+41,15,47,failed to initialize DP state,3
+41,15,62,failed to initialize DP state,3
+41,2,16,forgot to include final element,1
+41,2,27,forgot to include final element,1
+41,2,31,incorrect array boundary,0
+41,2,34,forgot to include final element,1
+41,2,45,forgot to include final element,1
+41,2,47,forgot to include final element,1
+41,20,29,forgot leaf node condition,1
+41,20,42,missed null child,1
+41,20,55,missed null child,1
+41,7,17,failed to update midpoint range,3
+41,7,28,failed to update midpoint range,3
+41,1,9,off by one array index,0
+41,1,24,incorrect array boundary,0
+41,1,31,off by one array index,0
+41,1,37,incorrect array boundary,0
+41,1,41,off by one array index,0
+41,13,33,incorrect DP state transition,3
+41,13,41,incorrect DP state transition,3
+42,2,29,incorrect array boundary,0
+42,2,35,incorrect array boundary,0
+42,2,43,incorrect array boundary,0
+42,2,52,forgot to include final element,1
+42,2,63,off by one array index,0
+42,2,70,off by one array index,0
+42,4,27,failed to update midpoint range,3
+42,4,34,binary search termination incorrect,2
+42,4,40,wrong binary search left boundary,2
+42,23,33,missed null child,1
+42,23,61,incorrect tree traversal order,4
+42,15,30,incorrect DP state transition,3
+42,15,33,failed to initialize DP state,3
+42,15,48,incorrect DP state transition,3
+42,15,61,incorrect DP state transition,3
+42,11,14,missing visited set in traversal,5
+42,11,15,forgot to mark visited node,5
+42,11,31,forgot to mark visited node,5
+42,3,56,off by one array index,0
+42,20,8,missed null child,1
+42,20,21,forgot leaf node condition,1
+42,20,39,missed null child,1
+42,17,31,recursive call never terminates,4
+42,17,36,missing recursion base case,4
+42,12,20,failed to initialize DP state,3
+42,12,30,incorrect DP state transition,3
+42,18,18,forgot termination condition,1
+42,18,26,missing recursion base case,4
+42,18,40,recursive call never terminates,4
+42,19,29,recursive call never terminates,4
+42,8,30,missing visited set in traversal,5
+42,8,45,missing visited set in traversal,5
+42,8,55,forgot to mark visited node,5
+43,22,24,forgot leaf node condition,1
+43,22,33,missed null child,1
 43,14,6,wrong recurrence relation,4
-43,14,20,failed to initialize DP state,1
-43,17,16,forgot termination condition,2
-43,17,17,recursive call never terminates,3
-43,17,43,missing recursion base case,3
-43,17,58,forgot termination condition,2
-43,23,15,missed null child,0
-43,23,29,incorrect tree traversal order,3
+43,14,20,failed to initialize DP state,3
+43,17,16,forgot termination condition,1
+43,17,17,recursive call never terminates,4
+43,17,43,missing recursion base case,4
+43,17,58,forgot termination condition,1
+43,23,15,missed null child,1
+43,23,29,incorrect tree traversal order,4
 43,12,33,wrong recurrence relation,4
-43,12,48,incorrect DP state transition,1
-43,10,12,forgot to mark visited node,2
-43,10,20,missing visited set in traversal,3
-43,10,35,visited graph vertex twice,3
-43,10,45,visited graph vertex twice,3
-43,11,32,forgot to mark visited node,2
-43,11,44,forgot to mark visited node,2
-43,11,55,forgot to mark visited node,2
-43,20,21,forgot leaf node condition,2
-43,20,25,missed null child,0
-43,20,33,missed null child,0
-43,20,60,incorrect tree traversal order,3
-43,15,49,failed to initialize DP state,1
-44,1,14,off by one array index,5
-44,1,17,incorrect array boundary,5
-44,1,27,off by one array index,5
-44,1,33,incorrect array boundary,5
-44,19,23,missing recursion base case,3
-44,19,38,missing recursion base case,3
-44,19,46,recursive call never terminates,3
-44,19,60,forgot termination condition,2
-44,13,21,failed to initialize DP state,1
-44,13,29,failed to initialize DP state,1
-44,13,44,failed to initialize DP state,1
-44,10,47,missing visited set in traversal,3
-44,10,61,visited graph vertex twice,3
-44,11,19,forgot to mark visited node,2
-44,2,11,off by one array index,5
-44,2,23,off by one array index,5
-44,2,26,incorrect array boundary,5
-44,2,33,incorrect array boundary,5
-44,5,19,failed to update midpoint range,1
-44,5,27,wrong binary search left boundary,4
-44,5,30,failed to update midpoint range,1
-44,5,37,wrong binary search left boundary,4
-44,7,11,binary search termination incorrect,4
-44,7,19,failed to update midpoint range,1
-44,7,25,wrong binary search left boundary,4
-44,7,34,failed to update midpoint range,1
-44,7,40,wrong binary search left boundary,4
-44,4,21,wrong binary search left boundary,4
-44,4,36,failed to update midpoint range,1
-44,17,26,forgot termination condition,2
-44,0,21,incorrect array boundary,5
-44,0,47,incorrect array boundary,5
-44,0,64,off by one array index,5
-44,23,19,missed null child,0
-44,23,28,forgot leaf node condition,2
-44,23,32,forgot leaf node condition,2
-45,7,17,wrong binary search left boundary,4
-45,7,22,binary search termination incorrect,4
-45,7,29,wrong binary search left boundary,4
-45,6,27,wrong binary search left boundary,4
-45,6,40,binary search termination incorrect,4
-45,6,54,binary search termination incorrect,4
+43,12,48,incorrect DP state transition,3
+43,10,12,forgot to mark visited node,5
+43,10,20,missing visited set in traversal,5
+43,10,35,visited graph vertex twice,5
+43,10,45,visited graph vertex twice,5
+43,11,32,forgot to mark visited node,5
+43,11,44,forgot to mark visited node,5
+43,11,55,forgot to mark visited node,5
+43,20,21,forgot leaf node condition,1
+43,20,25,missed null child,1
+43,20,33,missed null child,1
+43,20,60,incorrect tree traversal order,4
+43,15,49,failed to initialize DP state,3
+44,1,14,off by one array index,0
+44,1,17,incorrect array boundary,0
+44,1,27,off by one array index,0
+44,1,33,incorrect array boundary,0
+44,19,23,missing recursion base case,4
+44,19,38,missing recursion base case,4
+44,19,46,recursive call never terminates,4
+44,19,60,forgot termination condition,1
+44,13,21,failed to initialize DP state,3
+44,13,29,failed to initialize DP state,3
+44,13,44,failed to initialize DP state,3
+44,10,47,missing visited set in traversal,5
+44,10,61,visited graph vertex twice,5
+44,11,19,forgot to mark visited node,5
+44,2,11,off by one array index,0
+44,2,23,off by one array index,0
+44,2,26,incorrect array boundary,0
+44,2,33,incorrect array boundary,0
+44,5,19,failed to update midpoint range,3
+44,5,27,wrong binary search left boundary,2
+44,5,30,failed to update midpoint range,3
+44,5,37,wrong binary search left boundary,2
+44,7,11,binary search termination incorrect,2
+44,7,19,failed to update midpoint range,3
+44,7,25,wrong binary search left boundary,2
+44,7,34,failed to update midpoint range,3
+44,7,40,wrong binary search left boundary,2
+44,4,21,wrong binary search left boundary,2
+44,4,36,failed to update midpoint range,3
+44,17,26,forgot termination condition,1
+44,0,21,incorrect array boundary,0
+44,0,47,incorrect array boundary,0
+44,0,64,off by one array index,0
+44,23,19,missed null child,1
+44,23,28,forgot leaf node condition,1
+44,23,32,forgot leaf node condition,1
+45,7,17,wrong binary search left boundary,2
+45,7,22,binary search termination incorrect,2
+45,7,29,wrong binary search left boundary,2
+45,6,27,wrong binary search left boundary,2
+45,6,40,binary search termination incorrect,2
+45,6,54,binary search termination incorrect,2
 45,15,32,wrong recurrence relation,4
-45,20,9,forgot leaf node condition,2
-45,20,29,forgot leaf node condition,2
-45,20,38,missed null child,0
-45,8,12,visited graph vertex twice,3
-45,8,21,visited graph vertex twice,3
-45,8,25,visited graph vertex twice,3
-45,8,29,visited graph vertex twice,3
-45,8,32,visited graph vertex twice,3
-45,12,26,incorrect DP state transition,1
-45,10,30,forgot to mark visited node,2
-45,19,15,missing recursion base case,3
-45,19,27,forgot termination condition,2
-45,19,42,recursive call never terminates,3
-45,23,27,incorrect tree traversal order,3
-45,23,42,incorrect tree traversal order,3
-45,23,49,missed null child,0
-45,23,50,missed null child,0
-45,21,21,missed null child,0
-45,21,24,incorrect tree traversal order,3
-45,21,37,incorrect tree traversal order,3
-45,21,48,missed null child,0
-45,21,54,missed null child,0
-45,21,60,incorrect tree traversal order,3
-45,2,26,incorrect array boundary,5
-45,2,38,incorrect array boundary,5
-45,2,47,off by one array index,5
-45,2,52,forgot to include final element,2
-45,2,63,forgot to include final element,2
-45,2,78,forgot to include final element,2
-46,1,27,incorrect array boundary,5
-46,1,38,forgot to include final element,2
-46,4,7,wrong binary search left boundary,4
-46,20,33,forgot leaf node condition,2
-46,20,34,forgot leaf node condition,2
-46,20,48,missed null child,0
-46,20,63,missed null child,0
-46,22,23,missed null child,0
-46,22,36,forgot leaf node condition,2
-46,22,51,missed null child,0
-46,12,15,failed to initialize DP state,1
-46,12,33,failed to initialize DP state,1
+45,20,9,forgot leaf node condition,1
+45,20,29,forgot leaf node condition,1
+45,20,38,missed null child,1
+45,8,12,visited graph vertex twice,5
+45,8,21,visited graph vertex twice,5
+45,8,25,visited graph vertex twice,5
+45,8,29,visited graph vertex twice,5
+45,8,32,visited graph vertex twice,5
+45,12,26,incorrect DP state transition,3
+45,10,30,forgot to mark visited node,5
+45,19,15,missing recursion base case,4
+45,19,27,forgot termination condition,1
+45,19,42,recursive call never terminates,4
+45,23,27,incorrect tree traversal order,4
+45,23,42,incorrect tree traversal order,4
+45,23,49,missed null child,1
+45,23,50,missed null child,1
+45,21,21,missed null child,1
+45,21,24,incorrect tree traversal order,4
+45,21,37,incorrect tree traversal order,4
+45,21,48,missed null child,1
+45,21,54,missed null child,1
+45,21,60,incorrect tree traversal order,4
+45,2,26,incorrect array boundary,0
+45,2,38,incorrect array boundary,0
+45,2,47,off by one array index,0
+45,2,52,forgot to include final element,1
+45,2,63,forgot to include final element,1
+45,2,78,forgot to include final element,1
+46,1,27,incorrect array boundary,0
+46,1,38,forgot to include final element,1
+46,4,7,wrong binary search left boundary,2
+46,20,33,forgot leaf node condition,1
+46,20,34,forgot leaf node condition,1
+46,20,48,missed null child,1
+46,20,63,missed null child,1
+46,22,23,missed null child,1
+46,22,36,forgot leaf node condition,1
+46,22,51,missed null child,1
+46,12,15,failed to initialize DP state,3
+46,12,33,failed to initialize DP state,3
 46,12,40,wrong recurrence relation,4
 46,12,60,wrong recurrence relation,4
-46,3,18,off by one array index,5
-46,13,33,incorrect DP state transition,1
-46,5,40,failed to update midpoint range,1
-46,5,52,wrong binary search left boundary,4
-46,5,71,binary search termination incorrect,4
-46,7,18,wrong binary search left boundary,4
-46,7,40,failed to update midpoint range,1
-46,0,24,incorrect array boundary,5
-46,0,37,forgot to include final element,2
-46,11,27,visited graph vertex twice,3
-46,11,72,visited graph vertex twice,3
-47,8,29,forgot to mark visited node,2
-47,5,29,wrong binary search left boundary,4
-47,5,41,wrong binary search left boundary,4
-47,5,51,wrong binary search left boundary,4
-47,5,65,binary search termination incorrect,4
-47,7,32,failed to update midpoint range,1
-47,7,42,wrong binary search left boundary,4
-47,7,53,wrong binary search left boundary,4
-47,4,24,binary search termination incorrect,4
-47,23,16,forgot leaf node condition,2
-47,23,18,missed null child,0
-47,23,33,incorrect tree traversal order,3
-47,23,39,incorrect tree traversal order,3
-47,23,48,incorrect tree traversal order,3
-47,3,17,incorrect array boundary,5
-47,3,46,incorrect array boundary,5
-47,6,23,binary search termination incorrect,4
-47,6,37,failed to update midpoint range,1
-47,22,33,forgot leaf node condition,2
-47,22,51,missed null child,0
-47,18,23,recursive call never terminates,3
-47,18,31,forgot termination condition,2
-47,18,46,forgot termination condition,2
-48,21,13,missed null child,0
-48,19,9,forgot termination condition,2
-48,11,19,visited graph vertex twice,3
-48,9,25,missing visited set in traversal,3
-48,0,19,forgot to include final element,2
-48,0,27,forgot to include final element,2
-48,0,36,incorrect array boundary,5
-48,0,38,forgot to include final element,2
-48,0,49,forgot to include final element,2
-48,10,11,visited graph vertex twice,3
-48,10,22,visited graph vertex twice,3
-48,17,10,missing recursion base case,3
-48,16,23,forgot termination condition,2
-48,16,36,missing recursion base case,3
-48,16,47,forgot termination condition,2
-48,16,58,missing recursion base case,3
-48,16,66,recursive call never terminates,3
-48,2,18,forgot to include final element,2
-48,2,33,off by one array index,5
-48,2,42,forgot to include final element,2
-48,4,18,binary search termination incorrect,4
-48,4,30,wrong binary search left boundary,4
-48,4,37,failed to update midpoint range,1
-48,4,52,binary search termination incorrect,4
-48,6,42,binary search termination incorrect,4
-48,6,53,failed to update midpoint range,1
+46,3,18,off by one array index,0
+46,13,33,incorrect DP state transition,3
+46,5,40,failed to update midpoint range,3
+46,5,52,wrong binary search left boundary,2
+46,5,71,binary search termination incorrect,2
+46,7,18,wrong binary search left boundary,2
+46,7,40,failed to update midpoint range,3
+46,0,24,incorrect array boundary,0
+46,0,37,forgot to include final element,1
+46,11,27,visited graph vertex twice,5
+46,11,72,visited graph vertex twice,5
+47,8,29,forgot to mark visited node,5
+47,5,29,wrong binary search left boundary,2
+47,5,41,wrong binary search left boundary,2
+47,5,51,wrong binary search left boundary,2
+47,5,65,binary search termination incorrect,2
+47,7,32,failed to update midpoint range,3
+47,7,42,wrong binary search left boundary,2
+47,7,53,wrong binary search left boundary,2
+47,4,24,binary search termination incorrect,2
+47,23,16,forgot leaf node condition,1
+47,23,18,missed null child,1
+47,23,33,incorrect tree traversal order,4
+47,23,39,incorrect tree traversal order,4
+47,23,48,incorrect tree traversal order,4
+47,3,17,incorrect array boundary,0
+47,3,46,incorrect array boundary,0
+47,6,23,binary search termination incorrect,2
+47,6,37,failed to update midpoint range,3
+47,22,33,forgot leaf node condition,1
+47,22,51,missed null child,1
+47,18,23,recursive call never terminates,4
+47,18,31,forgot termination condition,1
+47,18,46,forgot termination condition,1
+48,21,13,missed null child,1
+48,19,9,forgot termination condition,1
+48,11,19,visited graph vertex twice,5
+48,9,25,missing visited set in traversal,5
+48,0,19,forgot to include final element,1
+48,0,27,forgot to include final element,1
+48,0,36,incorrect array boundary,0
+48,0,38,forgot to include final element,1
+48,0,49,forgot to include final element,1
+48,10,11,visited graph vertex twice,5
+48,10,22,visited graph vertex twice,5
+48,17,10,missing recursion base case,4
+48,16,23,forgot termination condition,1
+48,16,36,missing recursion base case,4
+48,16,47,forgot termination condition,1
+48,16,58,missing recursion base case,4
+48,16,66,recursive call never terminates,4
+48,2,18,forgot to include final element,1
+48,2,33,off by one array index,0
+48,2,42,forgot to include final element,1
+48,4,18,binary search termination incorrect,2
+48,4,30,wrong binary search left boundary,2
+48,4,37,failed to update midpoint range,3
+48,4,52,binary search termination incorrect,2
+48,6,42,binary search termination incorrect,2
+48,6,53,failed to update midpoint range,3
 48,13,16,wrong recurrence relation,4
-48,13,24,incorrect DP state transition,1
-48,13,32,failed to initialize DP state,1
-48,13,38,incorrect DP state transition,1
-49,4,3,wrong binary search left boundary,4
-49,4,38,failed to update midpoint range,1
-49,0,28,off by one array index,5
-49,0,45,forgot to include final element,2
-49,10,9,forgot to mark visited node,2
-49,10,34,forgot to mark visited node,2
-49,21,36,forgot leaf node condition,2
-49,1,33,incorrect array boundary,5
-49,12,24,failed to initialize DP state,1
-49,23,19,missed null child,0
-49,23,28,missed null child,0
-49,16,49,missing recursion base case,3
-49,18,20,missing recursion base case,3
-50,19,27,forgot termination condition,2
-50,19,40,missing recursion base case,3
-50,19,60,recursive call never terminates,3
-50,18,30,missing recursion base case,3
-50,18,43,forgot termination condition,2
-50,14,10,incorrect DP state transition,1
-50,5,25,binary search termination incorrect,4
-50,5,41,wrong binary search left boundary,4
-50,23,33,forgot leaf node condition,2
-50,20,12,missed null child,0
-50,20,34,forgot leaf node condition,2
-50,20,37,forgot leaf node condition,2
-50,20,46,forgot leaf node condition,2
-50,6,20,wrong binary search left boundary,4
-50,8,16,forgot to mark visited node,2
-50,8,28,forgot to mark visited node,2
-50,16,22,forgot termination condition,2
-50,3,23,incorrect array boundary,5
-50,3,37,off by one array index,5
-50,13,23,incorrect DP state transition,1
-50,13,29,failed to initialize DP state,1
-50,13,41,incorrect DP state transition,1
-50,13,45,failed to initialize DP state,1
-50,13,60,failed to initialize DP state,1
-51,1,34,forgot to include final element,2
-51,1,49,off by one array index,5
-51,1,67,forgot to include final element,2
-51,10,4,forgot to mark visited node,2
-51,10,19,forgot to mark visited node,2
-51,10,34,forgot to mark visited node,2
-51,20,21,incorrect tree traversal order,3
-51,20,29,missed null child,0
-51,20,41,missed null child,0
-51,20,46,incorrect tree traversal order,3
-51,14,10,failed to initialize DP state,1
+48,13,24,incorrect DP state transition,3
+48,13,32,failed to initialize DP state,3
+48,13,38,incorrect DP state transition,3
+49,4,3,wrong binary search left boundary,2
+49,4,38,failed to update midpoint range,3
+49,0,28,off by one array index,0
+49,0,45,forgot to include final element,1
+49,10,9,forgot to mark visited node,5
+49,10,34,forgot to mark visited node,5
+49,21,36,forgot leaf node condition,1
+49,1,33,incorrect array boundary,0
+49,12,24,failed to initialize DP state,3
+49,23,19,missed null child,1
+49,23,28,missed null child,1
+49,16,49,missing recursion base case,4
+49,18,20,missing recursion base case,4
+50,19,27,forgot termination condition,1
+50,19,40,missing recursion base case,4
+50,19,60,recursive call never terminates,4
+50,18,30,missing recursion base case,4
+50,18,43,forgot termination condition,1
+50,14,10,incorrect DP state transition,3
+50,5,25,binary search termination incorrect,2
+50,5,41,wrong binary search left boundary,2
+50,23,33,forgot leaf node condition,1
+50,20,12,missed null child,1
+50,20,34,forgot leaf node condition,1
+50,20,37,forgot leaf node condition,1
+50,20,46,forgot leaf node condition,1
+50,6,20,wrong binary search left boundary,2
+50,8,16,forgot to mark visited node,5
+50,8,28,forgot to mark visited node,5
+50,16,22,forgot termination condition,1
+50,3,23,incorrect array boundary,0
+50,3,37,off by one array index,0
+50,13,23,incorrect DP state transition,3
+50,13,29,failed to initialize DP state,3
+50,13,41,incorrect DP state transition,3
+50,13,45,failed to initialize DP state,3
+50,13,60,failed to initialize DP state,3
+51,1,34,forgot to include final element,1
+51,1,49,off by one array index,0
+51,1,67,forgot to include final element,1
+51,10,4,forgot to mark visited node,5
+51,10,19,forgot to mark visited node,5
+51,10,34,forgot to mark visited node,5
+51,20,21,incorrect tree traversal order,4
+51,20,29,missed null child,1
+51,20,41,missed null child,1
+51,20,46,incorrect tree traversal order,4
+51,14,10,failed to initialize DP state,3
 51,14,23,wrong recurrence relation,4
-51,15,18,failed to initialize DP state,1
+51,15,18,failed to initialize DP state,3
 51,15,29,wrong recurrence relation,4
-51,15,40,incorrect DP state transition,1
-51,2,17,incorrect array boundary,5
-51,2,54,forgot to include final element,2
-51,8,31,forgot to mark visited node,2
-51,8,37,missing visited set in traversal,3
-51,6,39,wrong binary search left boundary,4
-51,23,8,forgot leaf node condition,2
-51,23,13,missed null child,0
-51,23,26,missed null child,0
-51,23,41,forgot leaf node condition,2
-51,23,56,forgot leaf node condition,2
+51,15,40,incorrect DP state transition,3
+51,2,17,incorrect array boundary,0
+51,2,54,forgot to include final element,1
+51,8,31,forgot to mark visited node,5
+51,8,37,missing visited set in traversal,5
+51,6,39,wrong binary search left boundary,2
+51,23,8,forgot leaf node condition,1
+51,23,13,missed null child,1
+51,23,26,missed null child,1
+51,23,41,forgot leaf node condition,1
+51,23,56,forgot leaf node condition,1
 52,13,22,wrong recurrence relation,4
-52,13,38,incorrect DP state transition,1
-52,13,51,incorrect DP state transition,1
-52,13,57,failed to initialize DP state,1
-52,6,24,wrong binary search left boundary,4
-52,16,15,forgot termination condition,2
-52,2,24,forgot to include final element,2
-52,2,32,incorrect array boundary,5
-52,2,38,incorrect array boundary,5
-52,0,27,forgot to include final element,2
-52,0,38,incorrect array boundary,5
-52,0,48,off by one array index,5
-52,20,14,missed null child,0
-52,20,30,missed null child,0
-52,5,19,binary search termination incorrect,4
-52,5,34,binary search termination incorrect,4
-52,5,42,wrong binary search left boundary,4
-52,5,49,wrong binary search left boundary,4
-52,23,18,missed null child,0
-52,23,28,incorrect tree traversal order,3
-52,23,38,incorrect tree traversal order,3
-52,23,50,incorrect tree traversal order,3
-52,22,30,missed null child,0
-52,19,15,recursive call never terminates,3
-53,17,23,recursive call never terminates,3
-53,17,32,missing recursion base case,3
-53,17,37,recursive call never terminates,3
-53,17,40,forgot termination condition,2
-53,17,47,missing recursion base case,3
-53,0,12,incorrect array boundary,5
-53,19,7,missing recursion base case,3
-53,19,18,forgot termination condition,2
-53,19,31,missing recursion base case,3
-53,19,43,missing recursion base case,3
-53,19,59,forgot termination condition,2
-53,5,17,binary search termination incorrect,4
-53,5,35,wrong binary search left boundary,4
-53,12,16,failed to initialize DP state,1
-53,12,34,incorrect DP state transition,1
+52,13,38,incorrect DP state transition,3
+52,13,51,incorrect DP state transition,3
+52,13,57,failed to initialize DP state,3
+52,6,24,wrong binary search left boundary,2
+52,16,15,forgot termination condition,1
+52,2,24,forgot to include final element,1
+52,2,32,incorrect array boundary,0
+52,2,38,incorrect array boundary,0
+52,0,27,forgot to include final element,1
+52,0,38,incorrect array boundary,0
+52,0,48,off by one array index,0
+52,20,14,missed null child,1
+52,20,30,missed null child,1
+52,5,19,binary search termination incorrect,2
+52,5,34,binary search termination incorrect,2
+52,5,42,wrong binary search left boundary,2
+52,5,49,wrong binary search left boundary,2
+52,23,18,missed null child,1
+52,23,28,incorrect tree traversal order,4
+52,23,38,incorrect tree traversal order,4
+52,23,50,incorrect tree traversal order,4
+52,22,30,missed null child,1
+52,19,15,recursive call never terminates,4
+53,17,23,recursive call never terminates,4
+53,17,32,missing recursion base case,4
+53,17,37,recursive call never terminates,4
+53,17,40,forgot termination condition,1
+53,17,47,missing recursion base case,4
+53,0,12,incorrect array boundary,0
+53,19,7,missing recursion base case,4
+53,19,18,forgot termination condition,1
+53,19,31,missing recursion base case,4
+53,19,43,missing recursion base case,4
+53,19,59,forgot termination condition,1
+53,5,17,binary search termination incorrect,2
+53,5,35,wrong binary search left boundary,2
+53,12,16,failed to initialize DP state,3
+53,12,34,incorrect DP state transition,3
 53,12,58,wrong recurrence relation,4
-53,2,20,incorrect array boundary,5
-53,2,39,incorrect array boundary,5
-53,9,34,missing visited set in traversal,3
-53,6,33,binary search termination incorrect,4
-53,6,55,failed to update midpoint range,1
-53,18,24,recursive call never terminates,3
-53,18,46,recursive call never terminates,3
-53,18,59,recursive call never terminates,3
-53,8,19,missing visited set in traversal,3
-53,8,32,visited graph vertex twice,3
-53,8,43,forgot to mark visited node,2
+53,2,20,incorrect array boundary,0
+53,2,39,incorrect array boundary,0
+53,9,34,missing visited set in traversal,5
+53,6,33,binary search termination incorrect,2
+53,6,55,failed to update midpoint range,3
+53,18,24,recursive call never terminates,4
+53,18,46,recursive call never terminates,4
+53,18,59,recursive call never terminates,4
+53,8,19,missing visited set in traversal,5
+53,8,32,visited graph vertex twice,5
+53,8,43,forgot to mark visited node,5
 53,14,33,wrong recurrence relation,4
-53,14,40,incorrect DP state transition,1
+53,14,40,incorrect DP state transition,3
 53,14,51,wrong recurrence relation,4
-53,13,15,incorrect DP state transition,1
-53,13,25,failed to initialize DP state,1
-54,7,34,wrong binary search left boundary,4
-54,7,41,binary search termination incorrect,4
-54,7,43,wrong binary search left boundary,4
-54,7,47,binary search termination incorrect,4
+53,13,15,incorrect DP state transition,3
+53,13,25,failed to initialize DP state,3
+54,7,34,wrong binary search left boundary,2
+54,7,41,binary search termination incorrect,2
+54,7,43,wrong binary search left boundary,2
+54,7,47,binary search termination incorrect,2
 54,13,27,wrong recurrence relation,4
-54,12,15,incorrect DP state transition,1
-54,23,22,incorrect tree traversal order,3
-54,23,31,missed null child,0
-54,23,43,missed null child,0
-54,23,46,incorrect tree traversal order,3
-54,23,61,missed null child,0
-54,1,28,forgot to include final element,2
-54,1,39,off by one array index,5
-54,0,17,forgot to include final element,2
-54,0,21,off by one array index,5
-54,9,39,visited graph vertex twice,3
-54,14,16,incorrect DP state transition,1
+54,12,15,incorrect DP state transition,3
+54,23,22,incorrect tree traversal order,4
+54,23,31,missed null child,1
+54,23,43,missed null child,1
+54,23,46,incorrect tree traversal order,4
+54,23,61,missed null child,1
+54,1,28,forgot to include final element,1
+54,1,39,off by one array index,0
+54,0,17,forgot to include final element,1
+54,0,21,off by one array index,0
+54,9,39,visited graph vertex twice,5
+54,14,16,incorrect DP state transition,3
 54,14,31,wrong recurrence relation,4
-54,14,37,incorrect DP state transition,1
-54,14,51,failed to initialize DP state,1
-54,3,11,off by one array index,5
-54,3,28,forgot to include final element,2
-54,3,39,off by one array index,5
-54,10,4,missing visited set in traversal,3
-54,10,28,missing visited set in traversal,3
-54,5,20,failed to update midpoint range,1
-54,5,33,failed to update midpoint range,1
-54,5,42,failed to update midpoint range,1
-55,22,27,missed null child,0
-55,22,34,forgot leaf node condition,2
-55,22,45,incorrect tree traversal order,3
-55,2,17,incorrect array boundary,5
-55,2,36,incorrect array boundary,5
-55,0,25,off by one array index,5
-55,0,46,forgot to include final element,2
-55,0,55,forgot to include final element,2
-55,9,22,visited graph vertex twice,3
-55,9,31,missing visited set in traversal,3
-55,9,41,missing visited set in traversal,3
-55,16,35,forgot termination condition,2
-55,16,47,forgot termination condition,2
-55,16,61,forgot termination condition,2
-55,18,9,recursive call never terminates,3
-55,18,21,forgot termination condition,2
-55,18,32,missing recursion base case,3
-55,18,37,missing recursion base case,3
-55,18,48,forgot termination condition,2
-55,17,27,recursive call never terminates,3
-55,17,36,missing recursion base case,3
-55,17,49,missing recursion base case,3
-55,10,9,visited graph vertex twice,3
-55,10,21,visited graph vertex twice,3
-55,10,34,missing visited set in traversal,3
-55,10,46,missing visited set in traversal,3
-55,10,61,missing visited set in traversal,3
-55,1,26,forgot to include final element,2
-55,1,33,forgot to include final element,2
-55,12,26,failed to initialize DP state,1
-55,5,30,wrong binary search left boundary,4
-56,16,22,forgot termination condition,2
-56,0,38,off by one array index,5
-56,0,50,incorrect array boundary,5
-56,20,28,missed null child,0
-56,20,37,missed null child,0
-56,20,51,incorrect tree traversal order,3
-56,20,63,forgot leaf node condition,2
-56,8,15,forgot to mark visited node,2
-56,8,26,visited graph vertex twice,3
-56,8,38,visited graph vertex twice,3
-56,8,40,missing visited set in traversal,3
-56,8,51,visited graph vertex twice,3
-56,8,54,visited graph vertex twice,3
-56,10,17,visited graph vertex twice,3
-56,1,9,off by one array index,5
-56,1,12,incorrect array boundary,5
-56,1,16,off by one array index,5
-56,1,35,off by one array index,5
-56,13,31,failed to initialize DP state,1
-56,13,38,incorrect DP state transition,1
-56,13,50,failed to initialize DP state,1
-56,13,61,incorrect DP state transition,1
-56,13,83,incorrect DP state transition,1
-56,22,27,missed null child,0
-56,22,33,missed null child,0
-56,5,13,wrong binary search left boundary,4
-56,5,26,wrong binary search left boundary,4
-56,5,48,failed to update midpoint range,1
-56,11,32,missing visited set in traversal,3
-56,11,53,forgot to mark visited node,2
-57,14,25,failed to initialize DP state,1
-57,14,40,incorrect DP state transition,1
+54,14,37,incorrect DP state transition,3
+54,14,51,failed to initialize DP state,3
+54,3,11,off by one array index,0
+54,3,28,forgot to include final element,1
+54,3,39,off by one array index,0
+54,10,4,missing visited set in traversal,5
+54,10,28,missing visited set in traversal,5
+54,5,20,failed to update midpoint range,3
+54,5,33,failed to update midpoint range,3
+54,5,42,failed to update midpoint range,3
+55,22,27,missed null child,1
+55,22,34,forgot leaf node condition,1
+55,22,45,incorrect tree traversal order,4
+55,2,17,incorrect array boundary,0
+55,2,36,incorrect array boundary,0
+55,0,25,off by one array index,0
+55,0,46,forgot to include final element,1
+55,0,55,forgot to include final element,1
+55,9,22,visited graph vertex twice,5
+55,9,31,missing visited set in traversal,5
+55,9,41,missing visited set in traversal,5
+55,16,35,forgot termination condition,1
+55,16,47,forgot termination condition,1
+55,16,61,forgot termination condition,1
+55,18,9,recursive call never terminates,4
+55,18,21,forgot termination condition,1
+55,18,32,missing recursion base case,4
+55,18,37,missing recursion base case,4
+55,18,48,forgot termination condition,1
+55,17,27,recursive call never terminates,4
+55,17,36,missing recursion base case,4
+55,17,49,missing recursion base case,4
+55,10,9,visited graph vertex twice,5
+55,10,21,visited graph vertex twice,5
+55,10,34,missing visited set in traversal,5
+55,10,46,missing visited set in traversal,5
+55,10,61,missing visited set in traversal,5
+55,1,26,forgot to include final element,1
+55,1,33,forgot to include final element,1
+55,12,26,failed to initialize DP state,3
+55,5,30,wrong binary search left boundary,2
+56,16,22,forgot termination condition,1
+56,0,38,off by one array index,0
+56,0,50,incorrect array boundary,0
+56,20,28,missed null child,1
+56,20,37,missed null child,1
+56,20,51,incorrect tree traversal order,4
+56,20,63,forgot leaf node condition,1
+56,8,15,forgot to mark visited node,5
+56,8,26,visited graph vertex twice,5
+56,8,38,visited graph vertex twice,5
+56,8,40,missing visited set in traversal,5
+56,8,51,visited graph vertex twice,5
+56,8,54,visited graph vertex twice,5
+56,10,17,visited graph vertex twice,5
+56,1,9,off by one array index,0
+56,1,12,incorrect array boundary,0
+56,1,16,off by one array index,0
+56,1,35,off by one array index,0
+56,13,31,failed to initialize DP state,3
+56,13,38,incorrect DP state transition,3
+56,13,50,failed to initialize DP state,3
+56,13,61,incorrect DP state transition,3
+56,13,83,incorrect DP state transition,3
+56,22,27,missed null child,1
+56,22,33,missed null child,1
+56,5,13,wrong binary search left boundary,2
+56,5,26,wrong binary search left boundary,2
+56,5,48,failed to update midpoint range,3
+56,11,32,missing visited set in traversal,5
+56,11,53,forgot to mark visited node,5
+57,14,25,failed to initialize DP state,3
+57,14,40,incorrect DP state transition,3
 57,14,46,wrong recurrence relation,4
-57,14,52,incorrect DP state transition,1
-57,11,10,forgot to mark visited node,2
-57,11,20,forgot to mark visited node,2
-57,11,32,visited graph vertex twice,3
-57,11,45,forgot to mark visited node,2
-57,17,19,forgot termination condition,2
-57,1,27,incorrect array boundary,5
-57,1,29,forgot to include final element,2
-57,1,35,incorrect array boundary,5
-57,7,28,binary search termination incorrect,4
-57,7,43,failed to update midpoint range,1
-57,5,26,failed to update midpoint range,1
-57,5,52,wrong binary search left boundary,4
-57,21,28,missed null child,0
-57,21,43,forgot leaf node condition,2
-57,21,53,incorrect tree traversal order,3
-57,4,16,wrong binary search left boundary,4
-57,4,37,wrong binary search left boundary,4
-57,4,50,failed to update midpoint range,1
-58,20,9,missed null child,0
-58,20,20,forgot leaf node condition,2
-58,20,40,missed null child,0
-58,5,24,failed to update midpoint range,1
-58,5,39,binary search termination incorrect,4
-58,5,49,binary search termination incorrect,4
-58,17,16,forgot termination condition,2
-58,17,22,recursive call never terminates,3
-58,17,35,missing recursion base case,3
-58,17,42,missing recursion base case,3
-58,17,52,forgot termination condition,2
-58,17,57,recursive call never terminates,3
-58,11,32,forgot to mark visited node,2
-58,11,36,visited graph vertex twice,3
-58,11,47,missing visited set in traversal,3
-58,9,39,forgot to mark visited node,2
-58,1,12,incorrect array boundary,5
-58,1,24,off by one array index,5
-58,1,33,forgot to include final element,2
-58,14,15,failed to initialize DP state,1
+57,14,52,incorrect DP state transition,3
+57,11,10,forgot to mark visited node,5
+57,11,20,forgot to mark visited node,5
+57,11,32,visited graph vertex twice,5
+57,11,45,forgot to mark visited node,5
+57,17,19,forgot termination condition,1
+57,1,27,incorrect array boundary,0
+57,1,29,forgot to include final element,1
+57,1,35,incorrect array boundary,0
+57,7,28,binary search termination incorrect,2
+57,7,43,failed to update midpoint range,3
+57,5,26,failed to update midpoint range,3
+57,5,52,wrong binary search left boundary,2
+57,21,28,missed null child,1
+57,21,43,forgot leaf node condition,1
+57,21,53,incorrect tree traversal order,4
+57,4,16,wrong binary search left boundary,2
+57,4,37,wrong binary search left boundary,2
+57,4,50,failed to update midpoint range,3
+58,20,9,missed null child,1
+58,20,20,forgot leaf node condition,1
+58,20,40,missed null child,1
+58,5,24,failed to update midpoint range,3
+58,5,39,binary search termination incorrect,2
+58,5,49,binary search termination incorrect,2
+58,17,16,forgot termination condition,1
+58,17,22,recursive call never terminates,4
+58,17,35,missing recursion base case,4
+58,17,42,missing recursion base case,4
+58,17,52,forgot termination condition,1
+58,17,57,recursive call never terminates,4
+58,11,32,forgot to mark visited node,5
+58,11,36,visited graph vertex twice,5
+58,11,47,missing visited set in traversal,5
+58,9,39,forgot to mark visited node,5
+58,1,12,incorrect array boundary,0
+58,1,24,off by one array index,0
+58,1,33,forgot to include final element,1
+58,14,15,failed to initialize DP state,3
 58,14,41,wrong recurrence relation,4
-58,6,18,failed to update midpoint range,1
-58,6,30,failed to update midpoint range,1
-58,6,41,wrong binary search left boundary,4
-58,2,25,off by one array index,5
-58,2,39,forgot to include final element,2
-59,1,29,incorrect array boundary,5
-59,1,46,incorrect array boundary,5
-59,1,51,off by one array index,5
-59,3,22,off by one array index,5
-59,3,33,off by one array index,5
-59,14,7,failed to initialize DP state,1
-59,14,20,incorrect DP state transition,1
-59,14,32,failed to initialize DP state,1
-59,12,15,failed to initialize DP state,1
+58,6,18,failed to update midpoint range,3
+58,6,30,failed to update midpoint range,3
+58,6,41,wrong binary search left boundary,2
+58,2,25,off by one array index,0
+58,2,39,forgot to include final element,1
+59,1,29,incorrect array boundary,0
+59,1,46,incorrect array boundary,0
+59,1,51,off by one array index,0
+59,3,22,off by one array index,0
+59,3,33,off by one array index,0
+59,14,7,failed to initialize DP state,3
+59,14,20,incorrect DP state transition,3
+59,14,32,failed to initialize DP state,3
+59,12,15,failed to initialize DP state,3
 59,12,36,wrong recurrence relation,4
-59,18,29,missing recursion base case,3
-59,20,35,missed null child,0
-59,20,51,missed null child,0
-59,20,63,missed null child,0
-59,21,21,missed null child,0
-59,21,27,missed null child,0
-59,11,23,forgot to mark visited node,2
-59,11,32,forgot to mark visited node,2
-59,11,40,missing visited set in traversal,3
-59,11,48,forgot to mark visited node,2
-59,17,17,recursive call never terminates,3
-59,17,24,missing recursion base case,3
-59,17,39,forgot termination condition,2
-59,17,45,forgot termination condition,2
-59,10,35,missing visited set in traversal,3
-59,10,41,missing visited set in traversal,3
-59,16,16,recursive call never terminates,3
-59,16,27,forgot termination condition,2
-59,16,42,missing recursion base case,3
-59,5,18,wrong binary search left boundary,4
-60,22,26,forgot leaf node condition,2
-60,22,51,missed null child,0
-60,2,18,forgot to include final element,2
-60,2,39,incorrect array boundary,5
-60,2,43,off by one array index,5
-60,9,45,missing visited set in traversal,3
-60,16,10,missing recursion base case,3
-60,21,39,forgot leaf node condition,2
-60,21,49,incorrect tree traversal order,3
-60,13,27,failed to initialize DP state,1
-60,13,34,failed to initialize DP state,1
+59,18,29,missing recursion base case,4
+59,20,35,missed null child,1
+59,20,51,missed null child,1
+59,20,63,missed null child,1
+59,21,21,missed null child,1
+59,21,27,missed null child,1
+59,11,23,forgot to mark visited node,5
+59,11,32,forgot to mark visited node,5
+59,11,40,missing visited set in traversal,5
+59,11,48,forgot to mark visited node,5
+59,17,17,recursive call never terminates,4
+59,17,24,missing recursion base case,4
+59,17,39,forgot termination condition,1
+59,17,45,forgot termination condition,1
+59,10,35,missing visited set in traversal,5
+59,10,41,missing visited set in traversal,5
+59,16,16,recursive call never terminates,4
+59,16,27,forgot termination condition,1
+59,16,42,missing recursion base case,4
+59,5,18,wrong binary search left boundary,2
+60,22,26,forgot leaf node condition,1
+60,22,51,missed null child,1
+60,2,18,forgot to include final element,1
+60,2,39,incorrect array boundary,0
+60,2,43,off by one array index,0
+60,9,45,missing visited set in traversal,5
+60,16,10,missing recursion base case,4
+60,21,39,forgot leaf node condition,1
+60,21,49,incorrect tree traversal order,4
+60,13,27,failed to initialize DP state,3
+60,13,34,failed to initialize DP state,3
 60,13,36,wrong recurrence relation,4
-60,8,14,missing visited set in traversal,3
-60,8,25,missing visited set in traversal,3
-60,17,28,recursive call never terminates,3
-60,17,44,recursive call never terminates,3
-60,23,31,incorrect tree traversal order,3
-60,23,37,missed null child,0
-60,23,45,incorrect tree traversal order,3
-60,23,49,incorrect tree traversal order,3
-60,23,59,forgot leaf node condition,2
-60,6,28,wrong binary search left boundary,4
-60,7,24,binary search termination incorrect,4
-60,7,31,binary search termination incorrect,4
-60,7,36,binary search termination incorrect,4
-60,7,43,binary search termination incorrect,4
-60,7,51,wrong binary search left boundary,4
+60,8,14,missing visited set in traversal,5
+60,8,25,missing visited set in traversal,5
+60,17,28,recursive call never terminates,4
+60,17,44,recursive call never terminates,4
+60,23,31,incorrect tree traversal order,4
+60,23,37,missed null child,1
+60,23,45,incorrect tree traversal order,4
+60,23,49,incorrect tree traversal order,4
+60,23,59,forgot leaf node condition,1
+60,6,28,wrong binary search left boundary,2
+60,7,24,binary search termination incorrect,2
+60,7,31,binary search termination incorrect,2
+60,7,36,binary search termination incorrect,2
+60,7,43,binary search termination incorrect,2
+60,7,51,wrong binary search left boundary,2
 60,12,22,wrong recurrence relation,4
-61,17,56,missing recursion base case,3
-61,12,23,failed to initialize DP state,1
+61,17,56,missing recursion base case,4
+61,12,23,failed to initialize DP state,3
 61,12,35,wrong recurrence relation,4
 61,12,59,wrong recurrence relation,4
-61,11,20,forgot to mark visited node,2
-61,11,32,missing visited set in traversal,3
-61,11,37,visited graph vertex twice,3
-61,11,52,forgot to mark visited node,2
-61,21,17,missed null child,0
-61,21,30,forgot leaf node condition,2
-61,21,41,incorrect tree traversal order,3
-61,21,54,forgot leaf node condition,2
-61,21,62,forgot leaf node condition,2
-61,14,45,incorrect DP state transition,1
-61,6,19,failed to update midpoint range,1
-61,6,34,failed to update midpoint range,1
-61,6,44,wrong binary search left boundary,4
-61,6,57,failed to update midpoint range,1
-61,6,65,failed to update midpoint range,1
-61,4,26,wrong binary search left boundary,4
-61,4,33,binary search termination incorrect,4
-61,16,30,recursive call never terminates,3
-61,16,48,forgot termination condition,2
-61,23,20,forgot leaf node condition,2
-61,23,31,forgot leaf node condition,2
-61,23,41,missed null child,0
-61,13,20,incorrect DP state transition,1
-61,22,14,incorrect tree traversal order,3
-61,22,26,forgot leaf node condition,2
-61,22,32,forgot leaf node condition,2
-61,22,45,missed null child,0
-61,22,54,incorrect tree traversal order,3
-61,22,68,forgot leaf node condition,2
+61,11,20,forgot to mark visited node,5
+61,11,32,missing visited set in traversal,5
+61,11,37,visited graph vertex twice,5
+61,11,52,forgot to mark visited node,5
+61,21,17,missed null child,1
+61,21,30,forgot leaf node condition,1
+61,21,41,incorrect tree traversal order,4
+61,21,54,forgot leaf node condition,1
+61,21,62,forgot leaf node condition,1
+61,14,45,incorrect DP state transition,3
+61,6,19,failed to update midpoint range,3
+61,6,34,failed to update midpoint range,3
+61,6,44,wrong binary search left boundary,2
+61,6,57,failed to update midpoint range,3
+61,6,65,failed to update midpoint range,3
+61,4,26,wrong binary search left boundary,2
+61,4,33,binary search termination incorrect,2
+61,16,30,recursive call never terminates,4
+61,16,48,forgot termination condition,1
+61,23,20,forgot leaf node condition,1
+61,23,31,forgot leaf node condition,1
+61,23,41,missed null child,1
+61,13,20,incorrect DP state transition,3
+61,22,14,incorrect tree traversal order,4
+61,22,26,forgot leaf node condition,1
+61,22,32,forgot leaf node condition,1
+61,22,45,missed null child,1
+61,22,54,incorrect tree traversal order,4
+61,22,68,forgot leaf node condition,1
 62,13,5,wrong recurrence relation,4
-62,13,11,failed to initialize DP state,1
+62,13,11,failed to initialize DP state,3
 62,13,16,wrong recurrence relation,4
-62,13,28,failed to initialize DP state,1
-62,4,18,failed to update midpoint range,1
-62,4,29,binary search termination incorrect,4
-62,4,39,wrong binary search left boundary,4
-62,17,21,forgot termination condition,2
-62,17,64,forgot termination condition,2
-62,18,25,forgot termination condition,2
-62,7,29,failed to update midpoint range,1
-62,2,26,incorrect array boundary,5
-62,2,38,forgot to include final element,2
-62,2,52,off by one array index,5
-62,2,60,off by one array index,5
-62,16,20,missing recursion base case,3
-62,12,29,failed to initialize DP state,1
-62,12,44,failed to initialize DP state,1
-62,12,54,incorrect DP state transition,1
-62,11,29,visited graph vertex twice,3
-62,11,35,visited graph vertex twice,3
-62,11,38,visited graph vertex twice,3
-62,11,52,missing visited set in traversal,3
-62,11,58,visited graph vertex twice,3
-62,11,70,forgot to mark visited node,2
-62,23,16,incorrect tree traversal order,3
-62,23,26,forgot leaf node condition,2
-62,23,34,missed null child,0
-62,23,49,missed null child,0
-62,23,64,missed null child,0
-62,23,71,incorrect tree traversal order,3
-62,22,22,forgot leaf node condition,2
-62,22,25,incorrect tree traversal order,3
-62,22,36,forgot leaf node condition,2
-62,22,38,missed null child,0
-62,15,32,failed to initialize DP state,1
+62,13,28,failed to initialize DP state,3
+62,4,18,failed to update midpoint range,3
+62,4,29,binary search termination incorrect,2
+62,4,39,wrong binary search left boundary,2
+62,17,21,forgot termination condition,1
+62,17,64,forgot termination condition,1
+62,18,25,forgot termination condition,1
+62,7,29,failed to update midpoint range,3
+62,2,26,incorrect array boundary,0
+62,2,38,forgot to include final element,1
+62,2,52,off by one array index,0
+62,2,60,off by one array index,0
+62,16,20,missing recursion base case,4
+62,12,29,failed to initialize DP state,3
+62,12,44,failed to initialize DP state,3
+62,12,54,incorrect DP state transition,3
+62,11,29,visited graph vertex twice,5
+62,11,35,visited graph vertex twice,5
+62,11,38,visited graph vertex twice,5
+62,11,52,missing visited set in traversal,5
+62,11,58,visited graph vertex twice,5
+62,11,70,forgot to mark visited node,5
+62,23,16,incorrect tree traversal order,4
+62,23,26,forgot leaf node condition,1
+62,23,34,missed null child,1
+62,23,49,missed null child,1
+62,23,64,missed null child,1
+62,23,71,incorrect tree traversal order,4
+62,22,22,forgot leaf node condition,1
+62,22,25,incorrect tree traversal order,4
+62,22,36,forgot leaf node condition,1
+62,22,38,missed null child,1
+62,15,32,failed to initialize DP state,3
 62,15,39,wrong recurrence relation,4
-62,15,59,incorrect DP state transition,1
-63,1,21,forgot to include final element,2
-63,1,23,forgot to include final element,2
-63,1,33,off by one array index,5
-63,5,24,binary search termination incorrect,4
-63,5,35,failed to update midpoint range,1
-63,5,50,binary search termination incorrect,4
-63,5,62,failed to update midpoint range,1
-63,5,73,binary search termination incorrect,4
-63,5,86,wrong binary search left boundary,4
-63,8,26,forgot to mark visited node,2
-63,8,35,visited graph vertex twice,3
-63,8,50,forgot to mark visited node,2
-63,8,62,missing visited set in traversal,3
-63,11,18,visited graph vertex twice,3
-63,11,25,missing visited set in traversal,3
-63,11,37,forgot to mark visited node,2
-63,4,22,failed to update midpoint range,1
-63,4,40,failed to update midpoint range,1
-63,4,51,binary search termination incorrect,4
-63,3,33,forgot to include final element,2
-63,3,42,incorrect array boundary,5
-63,7,34,binary search termination incorrect,4
-63,7,44,wrong binary search left boundary,4
-63,7,47,wrong binary search left boundary,4
+62,15,59,incorrect DP state transition,3
+63,1,21,forgot to include final element,1
+63,1,23,forgot to include final element,1
+63,1,33,off by one array index,0
+63,5,24,binary search termination incorrect,2
+63,5,35,failed to update midpoint range,3
+63,5,50,binary search termination incorrect,2
+63,5,62,failed to update midpoint range,3
+63,5,73,binary search termination incorrect,2
+63,5,86,wrong binary search left boundary,2
+63,8,26,forgot to mark visited node,5
+63,8,35,visited graph vertex twice,5
+63,8,50,forgot to mark visited node,5
+63,8,62,missing visited set in traversal,5
+63,11,18,visited graph vertex twice,5
+63,11,25,missing visited set in traversal,5
+63,11,37,forgot to mark visited node,5
+63,4,22,failed to update midpoint range,3
+63,4,40,failed to update midpoint range,3
+63,4,51,binary search termination incorrect,2
+63,3,33,forgot to include final element,1
+63,3,42,incorrect array boundary,0
+63,7,34,binary search termination incorrect,2
+63,7,44,wrong binary search left boundary,2
+63,7,47,wrong binary search left boundary,2
 63,14,41,wrong recurrence relation,4
-63,14,56,failed to initialize DP state,1
-63,17,9,missing recursion base case,3
-63,17,14,forgot termination condition,2
-63,17,27,missing recursion base case,3
-63,19,25,missing recursion base case,3
-63,21,30,forgot leaf node condition,2
-63,21,55,missed null child,0
+63,14,56,failed to initialize DP state,3
+63,17,9,missing recursion base case,4
+63,17,14,forgot termination condition,1
+63,17,27,missing recursion base case,4
+63,19,25,missing recursion base case,4
+63,21,30,forgot leaf node condition,1
+63,21,55,missed null child,1
 64,12,28,wrong recurrence relation,4
-64,12,43,incorrect DP state transition,1
+64,12,43,incorrect DP state transition,3
 64,12,48,wrong recurrence relation,4
-64,14,16,failed to initialize DP state,1
-64,14,22,failed to initialize DP state,1
+64,14,16,failed to initialize DP state,3
+64,14,22,failed to initialize DP state,3
 64,14,34,wrong recurrence relation,4
-64,13,17,incorrect DP state transition,1
-64,13,28,incorrect DP state transition,1
+64,13,17,incorrect DP state transition,3
+64,13,28,incorrect DP state transition,3
 64,13,29,wrong recurrence relation,4
-64,10,27,visited graph vertex twice,3
-64,10,37,forgot to mark visited node,2
-64,19,6,missing recursion base case,3
-64,4,33,failed to update midpoint range,1
-64,4,41,binary search termination incorrect,4
-64,4,52,binary search termination incorrect,4
-64,17,14,missing recursion base case,3
-64,17,29,recursive call never terminates,3
-64,17,44,recursive call never terminates,3
-64,17,58,missing recursion base case,3
-65,23,17,incorrect tree traversal order,3
-65,23,22,forgot leaf node condition,2
-65,23,36,incorrect tree traversal order,3
-65,23,49,missed null child,0
-65,23,62,forgot leaf node condition,2
-65,1,18,forgot to include final element,2
-65,1,30,incorrect array boundary,5
-65,1,43,incorrect array boundary,5
-65,22,33,forgot leaf node condition,2
-65,22,62,missed null child,0
-65,22,71,missed null child,0
-65,0,15,forgot to include final element,2
-65,0,23,forgot to include final element,2
-65,0,38,incorrect array boundary,5
-65,21,13,forgot leaf node condition,2
-65,7,16,wrong binary search left boundary,4
-65,11,19,missing visited set in traversal,3
-65,11,24,forgot to mark visited node,2
-65,10,7,visited graph vertex twice,3
-65,10,12,forgot to mark visited node,2
-65,10,24,missing visited set in traversal,3
-65,10,30,forgot to mark visited node,2
-65,10,42,missing visited set in traversal,3
-65,6,22,binary search termination incorrect,4
-65,2,36,incorrect array boundary,5
-65,8,29,missing visited set in traversal,3
-65,8,37,missing visited set in traversal,3
-66,14,33,failed to initialize DP state,1
-66,21,22,forgot leaf node condition,2
-66,21,33,missed null child,0
-66,21,53,missed null child,0
-66,3,26,incorrect array boundary,5
-66,3,35,incorrect array boundary,5
-66,19,16,forgot termination condition,2
-66,19,21,recursive call never terminates,3
-66,7,28,wrong binary search left boundary,4
-66,7,43,binary search termination incorrect,4
-66,8,31,visited graph vertex twice,3
-66,8,43,missing visited set in traversal,3
+64,10,27,visited graph vertex twice,5
+64,10,37,forgot to mark visited node,5
+64,19,6,missing recursion base case,4
+64,4,33,failed to update midpoint range,3
+64,4,41,binary search termination incorrect,2
+64,4,52,binary search termination incorrect,2
+64,17,14,missing recursion base case,4
+64,17,29,recursive call never terminates,4
+64,17,44,recursive call never terminates,4
+64,17,58,missing recursion base case,4
+65,23,17,incorrect tree traversal order,4
+65,23,22,forgot leaf node condition,1
+65,23,36,incorrect tree traversal order,4
+65,23,49,missed null child,1
+65,23,62,forgot leaf node condition,1
+65,1,18,forgot to include final element,1
+65,1,30,incorrect array boundary,0
+65,1,43,incorrect array boundary,0
+65,22,33,forgot leaf node condition,1
+65,22,62,missed null child,1
+65,22,71,missed null child,1
+65,0,15,forgot to include final element,1
+65,0,23,forgot to include final element,1
+65,0,38,incorrect array boundary,0
+65,21,13,forgot leaf node condition,1
+65,7,16,wrong binary search left boundary,2
+65,11,19,missing visited set in traversal,5
+65,11,24,forgot to mark visited node,5
+65,10,7,visited graph vertex twice,5
+65,10,12,forgot to mark visited node,5
+65,10,24,missing visited set in traversal,5
+65,10,30,forgot to mark visited node,5
+65,10,42,missing visited set in traversal,5
+65,6,22,binary search termination incorrect,2
+65,2,36,incorrect array boundary,0
+65,8,29,missing visited set in traversal,5
+65,8,37,missing visited set in traversal,5
+66,14,33,failed to initialize DP state,3
+66,21,22,forgot leaf node condition,1
+66,21,33,missed null child,1
+66,21,53,missed null child,1
+66,3,26,incorrect array boundary,0
+66,3,35,incorrect array boundary,0
+66,19,16,forgot termination condition,1
+66,19,21,recursive call never terminates,4
+66,7,28,wrong binary search left boundary,2
+66,7,43,binary search termination incorrect,2
+66,8,31,visited graph vertex twice,5
+66,8,43,missing visited set in traversal,5
 66,15,30,wrong recurrence relation,4
-66,15,41,incorrect DP state transition,1
-66,15,61,incorrect DP state transition,1
+66,15,41,incorrect DP state transition,3
+66,15,61,incorrect DP state transition,3
 66,15,73,wrong recurrence relation,4
-66,15,79,failed to initialize DP state,1
-66,2,36,incorrect array boundary,5
-66,2,48,off by one array index,5
-66,11,34,forgot to mark visited node,2
-66,11,37,missing visited set in traversal,3
-66,11,50,visited graph vertex twice,3
-67,4,21,wrong binary search left boundary,4
-67,4,32,failed to update midpoint range,1
-67,16,21,recursive call never terminates,3
-67,16,30,missing recursion base case,3
-67,16,44,forgot termination condition,2
-67,23,19,missed null child,0
-67,23,24,incorrect tree traversal order,3
-67,23,37,forgot leaf node condition,2
-67,23,47,missed null child,0
-67,23,58,missed null child,0
-67,9,36,visited graph vertex twice,3
-67,11,15,visited graph vertex twice,3
-67,11,36,forgot to mark visited node,2
-67,11,39,missing visited set in traversal,3
-67,11,49,missing visited set in traversal,3
-67,7,8,binary search termination incorrect,4
-67,7,15,binary search termination incorrect,4
-67,7,27,wrong binary search left boundary,4
-67,7,38,wrong binary search left boundary,4
-67,22,20,forgot leaf node condition,2
-67,22,34,missed null child,0
-67,14,17,failed to initialize DP state,1
+66,15,79,failed to initialize DP state,3
+66,2,36,incorrect array boundary,0
+66,2,48,off by one array index,0
+66,11,34,forgot to mark visited node,5
+66,11,37,missing visited set in traversal,5
+66,11,50,visited graph vertex twice,5
+67,4,21,wrong binary search left boundary,2
+67,4,32,failed to update midpoint range,3
+67,16,21,recursive call never terminates,4
+67,16,30,missing recursion base case,4
+67,16,44,forgot termination condition,1
+67,23,19,missed null child,1
+67,23,24,incorrect tree traversal order,4
+67,23,37,forgot leaf node condition,1
+67,23,47,missed null child,1
+67,23,58,missed null child,1
+67,9,36,visited graph vertex twice,5
+67,11,15,visited graph vertex twice,5
+67,11,36,forgot to mark visited node,5
+67,11,39,missing visited set in traversal,5
+67,11,49,missing visited set in traversal,5
+67,7,8,binary search termination incorrect,2
+67,7,15,binary search termination incorrect,2
+67,7,27,wrong binary search left boundary,2
+67,7,38,wrong binary search left boundary,2
+67,22,20,forgot leaf node condition,1
+67,22,34,missed null child,1
+67,14,17,failed to initialize DP state,3
 67,14,27,wrong recurrence relation,4
 67,14,35,wrong recurrence relation,4
-67,19,11,forgot termination condition,2
-67,19,19,forgot termination condition,2
-67,19,34,forgot termination condition,2
-67,19,47,forgot termination condition,2
-68,21,24,incorrect tree traversal order,3
-68,21,33,missed null child,0
-68,10,45,forgot to mark visited node,2
-68,18,21,recursive call never terminates,3
-68,18,32,recursive call never terminates,3
-68,18,39,forgot termination condition,2
-68,18,50,forgot termination condition,2
-68,18,62,forgot termination condition,2
-68,11,20,forgot to mark visited node,2
-68,11,34,visited graph vertex twice,3
-68,11,40,forgot to mark visited node,2
-68,11,49,visited graph vertex twice,3
-68,11,58,forgot to mark visited node,2
-68,19,13,missing recursion base case,3
-68,19,17,forgot termination condition,2
-68,20,27,missed null child,0
-68,20,46,forgot leaf node condition,2
-68,0,27,incorrect array boundary,5
-68,0,38,incorrect array boundary,5
-68,9,32,visited graph vertex twice,3
-68,4,25,wrong binary search left boundary,4
-68,4,39,wrong binary search left boundary,4
-68,13,2,incorrect DP state transition,1
-68,13,16,failed to initialize DP state,1
-68,7,16,failed to update midpoint range,1
-68,7,26,wrong binary search left boundary,4
-68,7,42,binary search termination incorrect,4
-68,7,47,failed to update midpoint range,1
-68,7,62,failed to update midpoint range,1
-69,9,18,forgot to mark visited node,2
-69,9,32,forgot to mark visited node,2
-69,4,13,wrong binary search left boundary,4
-69,4,28,binary search termination incorrect,4
-69,10,31,visited graph vertex twice,3
-69,5,24,wrong binary search left boundary,4
-69,5,34,failed to update midpoint range,1
-69,5,39,wrong binary search left boundary,4
-69,5,46,binary search termination incorrect,4
-69,5,61,wrong binary search left boundary,4
-69,8,19,missing visited set in traversal,3
-69,8,30,forgot to mark visited node,2
-69,7,44,wrong binary search left boundary,4
-69,7,57,failed to update midpoint range,1
-69,20,29,incorrect tree traversal order,3
-69,3,9,off by one array index,5
-69,16,32,missing recursion base case,3
-69,16,42,forgot termination condition,2
-70,18,26,recursive call never terminates,3
-70,18,39,forgot termination condition,2
-70,18,45,recursive call never terminates,3
-70,19,14,recursive call never terminates,3
-70,19,25,forgot termination condition,2
-70,19,40,recursive call never terminates,3
-70,19,51,missing recursion base case,3
+67,19,11,forgot termination condition,1
+67,19,19,forgot termination condition,1
+67,19,34,forgot termination condition,1
+67,19,47,forgot termination condition,1
+68,21,24,incorrect tree traversal order,4
+68,21,33,missed null child,1
+68,10,45,forgot to mark visited node,5
+68,18,21,recursive call never terminates,4
+68,18,32,recursive call never terminates,4
+68,18,39,forgot termination condition,1
+68,18,50,forgot termination condition,1
+68,18,62,forgot termination condition,1
+68,11,20,forgot to mark visited node,5
+68,11,34,visited graph vertex twice,5
+68,11,40,forgot to mark visited node,5
+68,11,49,visited graph vertex twice,5
+68,11,58,forgot to mark visited node,5
+68,19,13,missing recursion base case,4
+68,19,17,forgot termination condition,1
+68,20,27,missed null child,1
+68,20,46,forgot leaf node condition,1
+68,0,27,incorrect array boundary,0
+68,0,38,incorrect array boundary,0
+68,9,32,visited graph vertex twice,5
+68,4,25,wrong binary search left boundary,2
+68,4,39,wrong binary search left boundary,2
+68,13,2,incorrect DP state transition,3
+68,13,16,failed to initialize DP state,3
+68,7,16,failed to update midpoint range,3
+68,7,26,wrong binary search left boundary,2
+68,7,42,binary search termination incorrect,2
+68,7,47,failed to update midpoint range,3
+68,7,62,failed to update midpoint range,3
+69,9,18,forgot to mark visited node,5
+69,9,32,forgot to mark visited node,5
+69,4,13,wrong binary search left boundary,2
+69,4,28,binary search termination incorrect,2
+69,10,31,visited graph vertex twice,5
+69,5,24,wrong binary search left boundary,2
+69,5,34,failed to update midpoint range,3
+69,5,39,wrong binary search left boundary,2
+69,5,46,binary search termination incorrect,2
+69,5,61,wrong binary search left boundary,2
+69,8,19,missing visited set in traversal,5
+69,8,30,forgot to mark visited node,5
+69,7,44,wrong binary search left boundary,2
+69,7,57,failed to update midpoint range,3
+69,20,29,incorrect tree traversal order,4
+69,3,9,off by one array index,0
+69,16,32,missing recursion base case,4
+69,16,42,forgot termination condition,1
+70,18,26,recursive call never terminates,4
+70,18,39,forgot termination condition,1
+70,18,45,recursive call never terminates,4
+70,19,14,recursive call never terminates,4
+70,19,25,forgot termination condition,1
+70,19,40,recursive call never terminates,4
+70,19,51,missing recursion base case,4
 70,13,18,wrong recurrence relation,4
 70,15,33,wrong recurrence relation,4
 70,15,48,wrong recurrence relation,4
-70,15,65,incorrect DP state transition,1
-70,22,27,missed null child,0
-70,22,37,missed null child,0
-70,23,24,forgot leaf node condition,2
-70,23,31,missed null child,0
-70,23,33,missed null child,0
-70,23,46,forgot leaf node condition,2
-70,17,21,forgot termination condition,2
-70,17,35,forgot termination condition,2
-70,17,39,missing recursion base case,3
-70,17,43,missing recursion base case,3
-70,17,57,forgot termination condition,2
-71,9,22,visited graph vertex twice,3
-71,11,28,forgot to mark visited node,2
-71,11,35,forgot to mark visited node,2
-71,11,52,visited graph vertex twice,3
-71,14,20,failed to initialize DP state,1
-71,14,35,incorrect DP state transition,1
+70,15,65,incorrect DP state transition,3
+70,22,27,missed null child,1
+70,22,37,missed null child,1
+70,23,24,forgot leaf node condition,1
+70,23,31,missed null child,1
+70,23,33,missed null child,1
+70,23,46,forgot leaf node condition,1
+70,17,21,forgot termination condition,1
+70,17,35,forgot termination condition,1
+70,17,39,missing recursion base case,4
+70,17,43,missing recursion base case,4
+70,17,57,forgot termination condition,1
+71,9,22,visited graph vertex twice,5
+71,11,28,forgot to mark visited node,5
+71,11,35,forgot to mark visited node,5
+71,11,52,visited graph vertex twice,5
+71,14,20,failed to initialize DP state,3
+71,14,35,incorrect DP state transition,3
 71,14,48,wrong recurrence relation,4
-71,14,60,failed to initialize DP state,1
+71,14,60,failed to initialize DP state,3
 71,14,67,wrong recurrence relation,4
-71,7,22,failed to update midpoint range,1
-71,7,33,binary search termination incorrect,4
-71,7,47,binary search termination incorrect,4
-71,7,54,failed to update midpoint range,1
-71,19,15,recursive call never terminates,3
-71,22,19,missed null child,0
-71,22,32,forgot leaf node condition,2
-71,22,45,missed null child,0
-71,22,58,incorrect tree traversal order,3
-71,13,27,incorrect DP state transition,1
-71,13,34,failed to initialize DP state,1
+71,7,22,failed to update midpoint range,3
+71,7,33,binary search termination incorrect,2
+71,7,47,binary search termination incorrect,2
+71,7,54,failed to update midpoint range,3
+71,19,15,recursive call never terminates,4
+71,22,19,missed null child,1
+71,22,32,forgot leaf node condition,1
+71,22,45,missed null child,1
+71,22,58,incorrect tree traversal order,4
+71,13,27,incorrect DP state transition,3
+71,13,34,failed to initialize DP state,3
 71,13,64,wrong recurrence relation,4
 71,13,78,wrong recurrence relation,4
-71,23,4,missed null child,0
-71,23,12,forgot leaf node condition,2
+71,23,4,missed null child,1
+71,23,12,forgot leaf node condition,1
 71,12,5,wrong recurrence relation,4
-71,3,8,off by one array index,5
-71,21,20,missed null child,0
-72,8,18,missing visited set in traversal,3
-72,8,30,missing visited set in traversal,3
-72,8,37,missing visited set in traversal,3
-72,20,19,missed null child,0
-72,20,65,incorrect tree traversal order,3
-72,20,78,incorrect tree traversal order,3
-72,16,14,forgot termination condition,2
-72,16,19,recursive call never terminates,3
-72,16,30,recursive call never terminates,3
-72,16,47,forgot termination condition,2
-72,6,25,failed to update midpoint range,1
-72,5,21,binary search termination incorrect,4
-72,5,26,failed to update midpoint range,1
-72,7,36,binary search termination incorrect,4
-72,9,26,visited graph vertex twice,3
-72,9,34,forgot to mark visited node,2
-72,9,45,missing visited set in traversal,3
-72,10,28,visited graph vertex twice,3
-72,10,35,forgot to mark visited node,2
-73,9,49,forgot to mark visited node,2
-73,11,25,visited graph vertex twice,3
-73,5,27,wrong binary search left boundary,4
-73,5,32,binary search termination incorrect,4
-73,5,35,binary search termination incorrect,4
-73,5,41,failed to update midpoint range,1
-73,7,15,binary search termination incorrect,4
-73,7,39,wrong binary search left boundary,4
-73,6,42,failed to update midpoint range,1
-73,6,55,wrong binary search left boundary,4
-73,2,35,off by one array index,5
-73,17,20,recursive call never terminates,3
-73,17,27,forgot termination condition,2
-73,17,39,recursive call never terminates,3
-73,21,31,incorrect tree traversal order,3
-73,21,40,forgot leaf node condition,2
-73,23,25,missed null child,0
-73,23,31,incorrect tree traversal order,3
-73,23,50,incorrect tree traversal order,3
-73,23,55,missed null child,0
-73,13,44,failed to initialize DP state,1
-73,18,10,forgot termination condition,2
-73,18,22,missing recursion base case,3
-73,18,27,forgot termination condition,2
-74,4,13,wrong binary search left boundary,4
-74,4,26,failed to update midpoint range,1
-74,4,34,wrong binary search left boundary,4
+71,3,8,off by one array index,0
+71,21,20,missed null child,1
+72,8,18,missing visited set in traversal,5
+72,8,30,missing visited set in traversal,5
+72,8,37,missing visited set in traversal,5
+72,20,19,missed null child,1
+72,20,65,incorrect tree traversal order,4
+72,20,78,incorrect tree traversal order,4
+72,16,14,forgot termination condition,1
+72,16,19,recursive call never terminates,4
+72,16,30,recursive call never terminates,4
+72,16,47,forgot termination condition,1
+72,6,25,failed to update midpoint range,3
+72,5,21,binary search termination incorrect,2
+72,5,26,failed to update midpoint range,3
+72,7,36,binary search termination incorrect,2
+72,9,26,visited graph vertex twice,5
+72,9,34,forgot to mark visited node,5
+72,9,45,missing visited set in traversal,5
+72,10,28,visited graph vertex twice,5
+72,10,35,forgot to mark visited node,5
+73,9,49,forgot to mark visited node,5
+73,11,25,visited graph vertex twice,5
+73,5,27,wrong binary search left boundary,2
+73,5,32,binary search termination incorrect,2
+73,5,35,binary search termination incorrect,2
+73,5,41,failed to update midpoint range,3
+73,7,15,binary search termination incorrect,2
+73,7,39,wrong binary search left boundary,2
+73,6,42,failed to update midpoint range,3
+73,6,55,wrong binary search left boundary,2
+73,2,35,off by one array index,0
+73,17,20,recursive call never terminates,4
+73,17,27,forgot termination condition,1
+73,17,39,recursive call never terminates,4
+73,21,31,incorrect tree traversal order,4
+73,21,40,forgot leaf node condition,1
+73,23,25,missed null child,1
+73,23,31,incorrect tree traversal order,4
+73,23,50,incorrect tree traversal order,4
+73,23,55,missed null child,1
+73,13,44,failed to initialize DP state,3
+73,18,10,forgot termination condition,1
+73,18,22,missing recursion base case,4
+73,18,27,forgot termination condition,1
+74,4,13,wrong binary search left boundary,2
+74,4,26,failed to update midpoint range,3
+74,4,34,wrong binary search left boundary,2
 74,15,42,wrong recurrence relation,4
-74,10,18,missing visited set in traversal,3
-74,10,26,missing visited set in traversal,3
-74,8,9,missing visited set in traversal,3
-74,1,20,incorrect array boundary,5
-74,1,35,forgot to include final element,2
-74,1,52,incorrect array boundary,5
-74,19,17,forgot termination condition,2
-74,19,31,recursive call never terminates,3
-74,19,44,missing recursion base case,3
-74,22,48,missed null child,0
-74,18,11,forgot termination condition,2
-74,18,31,forgot termination condition,2
-74,18,47,recursive call never terminates,3
-74,18,62,recursive call never terminates,3
-74,13,9,failed to initialize DP state,1
+74,10,18,missing visited set in traversal,5
+74,10,26,missing visited set in traversal,5
+74,8,9,missing visited set in traversal,5
+74,1,20,incorrect array boundary,0
+74,1,35,forgot to include final element,1
+74,1,52,incorrect array boundary,0
+74,19,17,forgot termination condition,1
+74,19,31,recursive call never terminates,4
+74,19,44,missing recursion base case,4
+74,22,48,missed null child,1
+74,18,11,forgot termination condition,1
+74,18,31,forgot termination condition,1
+74,18,47,recursive call never terminates,4
+74,18,62,recursive call never terminates,4
+74,13,9,failed to initialize DP state,3
 75,12,15,wrong recurrence relation,4
-75,7,37,failed to update midpoint range,1
-75,19,7,recursive call never terminates,3
-75,14,36,incorrect DP state transition,1
-75,14,60,incorrect DP state transition,1
-75,20,23,incorrect tree traversal order,3
-75,20,41,incorrect tree traversal order,3
-75,20,55,missed null child,0
-75,9,12,forgot to mark visited node,2
-75,0,20,forgot to include final element,2
-75,21,30,missed null child,0
-75,21,40,forgot leaf node condition,2
-75,21,56,missed null child,0
-75,10,18,missing visited set in traversal,3
+75,7,37,failed to update midpoint range,3
+75,19,7,recursive call never terminates,4
+75,14,36,incorrect DP state transition,3
+75,14,60,incorrect DP state transition,3
+75,20,23,incorrect tree traversal order,4
+75,20,41,incorrect tree traversal order,4
+75,20,55,missed null child,1
+75,9,12,forgot to mark visited node,5
+75,0,20,forgot to include final element,1
+75,21,30,missed null child,1
+75,21,40,forgot leaf node condition,1
+75,21,56,missed null child,1
+75,10,18,missing visited set in traversal,5
 76,13,11,wrong recurrence relation,4
-76,13,25,incorrect DP state transition,1
+76,13,25,incorrect DP state transition,3
 76,13,35,wrong recurrence relation,4
-76,13,43,incorrect DP state transition,1
-76,13,48,incorrect DP state transition,1
-76,20,15,missed null child,0
-76,20,27,missed null child,0
-76,20,37,incorrect tree traversal order,3
-76,20,50,missed null child,0
-76,20,63,missed null child,0
-76,16,30,missing recursion base case,3
-76,16,39,missing recursion base case,3
-76,16,58,recursive call never terminates,3
-76,11,29,forgot to mark visited node,2
-76,11,39,missing visited set in traversal,3
-76,11,42,visited graph vertex twice,3
-76,22,37,forgot leaf node condition,2
-76,15,28,failed to initialize DP state,1
-76,1,9,off by one array index,5
-76,1,16,off by one array index,5
-76,1,29,off by one array index,5
-76,1,36,incorrect array boundary,5
-76,1,49,off by one array index,5
-76,2,17,off by one array index,5
-76,2,23,incorrect array boundary,5
-76,2,36,off by one array index,5
-76,2,39,incorrect array boundary,5
-76,19,14,forgot termination condition,2
-76,19,22,forgot termination condition,2
-76,19,34,recursive call never terminates,3
-76,10,12,forgot to mark visited node,2
-76,10,22,forgot to mark visited node,2
-76,10,26,missing visited set in traversal,3
-77,10,26,forgot to mark visited node,2
-77,5,26,failed to update midpoint range,1
-77,5,39,failed to update midpoint range,1
-77,23,26,incorrect tree traversal order,3
-77,19,21,recursive call never terminates,3
-77,19,27,recursive call never terminates,3
-77,19,45,forgot termination condition,2
-77,2,33,forgot to include final element,2
-77,2,46,off by one array index,5
-77,2,56,off by one array index,5
-77,18,18,recursive call never terminates,3
-77,18,27,missing recursion base case,3
-77,18,32,missing recursion base case,3
-77,18,39,missing recursion base case,3
-77,18,46,recursive call never terminates,3
-77,11,15,missing visited set in traversal,3
-77,11,28,visited graph vertex twice,3
-77,11,45,forgot to mark visited node,2
-77,11,53,forgot to mark visited node,2
-77,12,32,failed to initialize DP state,1
-77,12,40,incorrect DP state transition,1
-77,12,44,incorrect DP state transition,1
+76,13,43,incorrect DP state transition,3
+76,13,48,incorrect DP state transition,3
+76,20,15,missed null child,1
+76,20,27,missed null child,1
+76,20,37,incorrect tree traversal order,4
+76,20,50,missed null child,1
+76,20,63,missed null child,1
+76,16,30,missing recursion base case,4
+76,16,39,missing recursion base case,4
+76,16,58,recursive call never terminates,4
+76,11,29,forgot to mark visited node,5
+76,11,39,missing visited set in traversal,5
+76,11,42,visited graph vertex twice,5
+76,22,37,forgot leaf node condition,1
+76,15,28,failed to initialize DP state,3
+76,1,9,off by one array index,0
+76,1,16,off by one array index,0
+76,1,29,off by one array index,0
+76,1,36,incorrect array boundary,0
+76,1,49,off by one array index,0
+76,2,17,off by one array index,0
+76,2,23,incorrect array boundary,0
+76,2,36,off by one array index,0
+76,2,39,incorrect array boundary,0
+76,19,14,forgot termination condition,1
+76,19,22,forgot termination condition,1
+76,19,34,recursive call never terminates,4
+76,10,12,forgot to mark visited node,5
+76,10,22,forgot to mark visited node,5
+76,10,26,missing visited set in traversal,5
+77,10,26,forgot to mark visited node,5
+77,5,26,failed to update midpoint range,3
+77,5,39,failed to update midpoint range,3
+77,23,26,incorrect tree traversal order,4
+77,19,21,recursive call never terminates,4
+77,19,27,recursive call never terminates,4
+77,19,45,forgot termination condition,1
+77,2,33,forgot to include final element,1
+77,2,46,off by one array index,0
+77,2,56,off by one array index,0
+77,18,18,recursive call never terminates,4
+77,18,27,missing recursion base case,4
+77,18,32,missing recursion base case,4
+77,18,39,missing recursion base case,4
+77,18,46,recursive call never terminates,4
+77,11,15,missing visited set in traversal,5
+77,11,28,visited graph vertex twice,5
+77,11,45,forgot to mark visited node,5
+77,11,53,forgot to mark visited node,5
+77,12,32,failed to initialize DP state,3
+77,12,40,incorrect DP state transition,3
+77,12,44,incorrect DP state transition,3
 77,12,46,wrong recurrence relation,4
-77,8,18,forgot to mark visited node,2
-77,8,37,forgot to mark visited node,2
-77,9,4,missing visited set in traversal,3
-77,3,10,forgot to include final element,2
-77,3,17,off by one array index,5
-77,3,28,incorrect array boundary,5
-77,3,41,off by one array index,5
-77,3,56,forgot to include final element,2
-77,13,15,failed to initialize DP state,1
-77,13,30,incorrect DP state transition,1
-77,13,42,incorrect DP state transition,1
-78,21,17,forgot leaf node condition,2
-78,21,22,missed null child,0
-78,1,20,incorrect array boundary,5
-78,1,40,incorrect array boundary,5
-78,1,53,off by one array index,5
-78,11,14,forgot to mark visited node,2
-78,11,35,forgot to mark visited node,2
-78,11,43,visited graph vertex twice,3
-78,8,16,forgot to mark visited node,2
-78,8,27,forgot to mark visited node,2
-78,8,41,forgot to mark visited node,2
-78,8,44,missing visited set in traversal,3
-78,8,59,visited graph vertex twice,3
-78,17,15,recursive call never terminates,3
-78,17,31,recursive call never terminates,3
-78,17,39,recursive call never terminates,3
-78,9,46,missing visited set in traversal,3
-78,13,32,incorrect DP state transition,1
-78,5,17,wrong binary search left boundary,4
-78,5,25,failed to update midpoint range,1
-78,5,30,failed to update midpoint range,1
-79,8,25,missing visited set in traversal,3
-79,17,15,missing recursion base case,3
+77,8,18,forgot to mark visited node,5
+77,8,37,forgot to mark visited node,5
+77,9,4,missing visited set in traversal,5
+77,3,10,forgot to include final element,1
+77,3,17,off by one array index,0
+77,3,28,incorrect array boundary,0
+77,3,41,off by one array index,0
+77,3,56,forgot to include final element,1
+77,13,15,failed to initialize DP state,3
+77,13,30,incorrect DP state transition,3
+77,13,42,incorrect DP state transition,3
+78,21,17,forgot leaf node condition,1
+78,21,22,missed null child,1
+78,1,20,incorrect array boundary,0
+78,1,40,incorrect array boundary,0
+78,1,53,off by one array index,0
+78,11,14,forgot to mark visited node,5
+78,11,35,forgot to mark visited node,5
+78,11,43,visited graph vertex twice,5
+78,8,16,forgot to mark visited node,5
+78,8,27,forgot to mark visited node,5
+78,8,41,forgot to mark visited node,5
+78,8,44,missing visited set in traversal,5
+78,8,59,visited graph vertex twice,5
+78,17,15,recursive call never terminates,4
+78,17,31,recursive call never terminates,4
+78,17,39,recursive call never terminates,4
+78,9,46,missing visited set in traversal,5
+78,13,32,incorrect DP state transition,3
+78,5,17,wrong binary search left boundary,2
+78,5,25,failed to update midpoint range,3
+78,5,30,failed to update midpoint range,3
+79,8,25,missing visited set in traversal,5
+79,17,15,missing recursion base case,4
 79,15,12,wrong recurrence relation,4
-79,23,17,incorrect tree traversal order,3
-79,23,19,missed null child,0
-79,23,46,incorrect tree traversal order,3
-79,23,59,forgot leaf node condition,2
-79,7,41,wrong binary search left boundary,4
-79,5,42,binary search termination incorrect,4
-79,5,48,failed to update midpoint range,1
-79,5,58,binary search termination incorrect,4
-79,9,9,missing visited set in traversal,3
-79,4,33,binary search termination incorrect,4
-79,4,55,failed to update midpoint range,1
+79,23,17,incorrect tree traversal order,4
+79,23,19,missed null child,1
+79,23,46,incorrect tree traversal order,4
+79,23,59,forgot leaf node condition,1
+79,7,41,wrong binary search left boundary,2
+79,5,42,binary search termination incorrect,2
+79,5,48,failed to update midpoint range,3
+79,5,58,binary search termination incorrect,2
+79,9,9,missing visited set in traversal,5
+79,4,33,binary search termination incorrect,2
+79,4,55,failed to update midpoint range,3
 79,13,21,wrong recurrence relation,4
 79,13,40,wrong recurrence relation,4
-79,22,26,incorrect tree traversal order,3
-79,22,35,missed null child,0
-79,22,47,missed null child,0
-79,22,60,missed null child,0
-79,22,71,forgot leaf node condition,2
+79,22,26,incorrect tree traversal order,4
+79,22,35,missed null child,1
+79,22,47,missed null child,1
+79,22,60,missed null child,1
+79,22,71,forgot leaf node condition,1
 80,13,13,wrong recurrence relation,4
-80,13,22,failed to initialize DP state,1
-80,13,41,failed to initialize DP state,1
-80,13,54,incorrect DP state transition,1
-80,8,19,missing visited set in traversal,3
-80,8,24,missing visited set in traversal,3
-80,8,32,forgot to mark visited node,2
-80,23,29,missed null child,0
-80,23,40,incorrect tree traversal order,3
-80,23,52,missed null child,0
-80,23,58,missed null child,0
-80,23,73,forgot leaf node condition,2
-80,23,88,incorrect tree traversal order,3
-80,9,27,missing visited set in traversal,3
-80,9,36,visited graph vertex twice,3
-80,9,46,forgot to mark visited node,2
-80,9,50,missing visited set in traversal,3
-80,9,52,forgot to mark visited node,2
-80,9,66,visited graph vertex twice,3
-80,16,37,forgot termination condition,2
-80,16,49,missing recursion base case,3
-80,14,18,failed to initialize DP state,1
+80,13,22,failed to initialize DP state,3
+80,13,41,failed to initialize DP state,3
+80,13,54,incorrect DP state transition,3
+80,8,19,missing visited set in traversal,5
+80,8,24,missing visited set in traversal,5
+80,8,32,forgot to mark visited node,5
+80,23,29,missed null child,1
+80,23,40,incorrect tree traversal order,4
+80,23,52,missed null child,1
+80,23,58,missed null child,1
+80,23,73,forgot leaf node condition,1
+80,23,88,incorrect tree traversal order,4
+80,9,27,missing visited set in traversal,5
+80,9,36,visited graph vertex twice,5
+80,9,46,forgot to mark visited node,5
+80,9,50,missing visited set in traversal,5
+80,9,52,forgot to mark visited node,5
+80,9,66,visited graph vertex twice,5
+80,16,37,forgot termination condition,1
+80,16,49,missing recursion base case,4
+80,14,18,failed to initialize DP state,3
 80,14,22,wrong recurrence relation,4
-80,14,37,incorrect DP state transition,1
-80,0,23,off by one array index,5
-80,0,32,forgot to include final element,2
-80,0,37,forgot to include final element,2
-80,0,44,incorrect array boundary,5
-80,0,53,incorrect array boundary,5
-80,21,16,incorrect tree traversal order,3
-80,21,27,missed null child,0
-80,21,54,missed null child,0
-80,4,13,wrong binary search left boundary,4
-80,4,18,failed to update midpoint range,1
-80,4,43,wrong binary search left boundary,4
-80,19,29,recursive call never terminates,3
+80,14,37,incorrect DP state transition,3
+80,0,23,off by one array index,0
+80,0,32,forgot to include final element,1
+80,0,37,forgot to include final element,1
+80,0,44,incorrect array boundary,0
+80,0,53,incorrect array boundary,0
+80,21,16,incorrect tree traversal order,4
+80,21,27,missed null child,1
+80,21,54,missed null child,1
+80,4,13,wrong binary search left boundary,2
+80,4,18,failed to update midpoint range,3
+80,4,43,wrong binary search left boundary,2
+80,19,29,recursive call never terminates,4
 80,15,12,wrong recurrence relation,4
-80,18,25,missing recursion base case,3
-80,18,40,recursive call never terminates,3
-80,18,49,recursive call never terminates,3
+80,18,25,missing recursion base case,4
+80,18,40,recursive call never terminates,4
+80,18,49,recursive call never terminates,4

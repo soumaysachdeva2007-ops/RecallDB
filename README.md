@@ -1,8 +1,18 @@
 # RecallDB
 
-A DSA revision planner that estimates recall risk and builds a queue within a time budget. Open **index.html** to use the web version. All assets use relative paths, so the app also works under a GitHub Pages project URL.
+A DSA revision planner that estimates recall risk and builds a queue within a time budget. Run **python serve.py** in the project folder. This opens the local demo at http://127.0.0.1:8000/#mistakes using Python’s standard library. Opening index.html directly cannot load the encoder. All assets use relative paths, so the app also works under a GitHub Pages project URL.
 
 [Open the live demo](https://recalldb.soumays.site/)
+
+## MiniLM mistake search
+
+The web demo includes the model and runtime. Keep all three model.onnx.part files together in assets/encoder. Python and the browser join them automatically. No API key or external model request is needed. Search loads about 34 MB on first use, so use a browser that supports WebAssembly SIMD. The other tabs do not load the encoder. The launcher serves the project folder over loopback. Stop it with Ctrl+C. As with any static site, keep private files out of this directory.
+
+Try “I keep revisiting nodes in my graph”. The browser tokenizes the query locally and runs the same quantized MiniLM model used in Python. Cosine similarity ranks five positive matches at most. These are relative similarities, not calibrated probabilities. K-Means cluster IDs are descriptive and never filter search results. The Python index retains every event and supports student filtering. The website contains the 18 distinct simulated descriptions only. The browser does not index personal notes.
+
+After installing requirements, run **python evaluate_search.py** to reproduce outputs/search_check.csv. One hand-written query per description gives MiniLM 12/18 first-place and 16/18 top-three hits, versus 10/18 and 14/18 for TF-IDF. Five ambiguous prompts were revised after an initial run. This small development check is not a held-out study or a recall accuracy result. Rank 0 indicates no positive match for the expected description. Different runtimes can produce slightly different quantized scores. See THIRD_PARTY.md for the bundled model and dependencies.
+
+The current release changes mistake retrieval and clustering only. The existing offline 42–58% hybrid benchmark is retained separately.
 
 ## Seed 42 run (synthetic data only)
 The pipeline generated 5,291 records, including 4,331 later recall tests. The Python database exported all records unchanged. Chronological split at day 45: 3,422 training examples, 909 test examples.
@@ -25,7 +35,7 @@ Run `python benchmark_hybrid.py` to compare HLR with a logistic classifier that 
 - Expand a problem to compare recall estimates and inspect the forgetting curve. Save plan downloads a text file.
 - Choose **My practice · local** and log a solved problem. Expand it to record a review. Each Recalled or Missed click counts once. The planner uses full UTC calendar days. Only the latest attempt day and aggregate review counts are kept.
 - Personal practice data stays in local storage for this browser and origin. Other devices, private sessions and different domains do not share it. Other pages on the same origin can access that storage. Clearing site data removes the records. Use the hosted URL for consistent persistence. Avoid sensitive information.
-- Mistake search ranks distinct simulated descriptions by TF-IDF cosine similarity and shows K-Means clusters. Models shows the time-split results.
+- Mistake search ranks distinct simulated descriptions by MiniLM cosine similarity and shows K-Means clusters. Models shows the time-split results.
 
 ## What runs where
 
@@ -45,7 +55,7 @@ python -m venv .venv
 .\.venv\Scripts\python.exe export_web.py
 ```
 
-The demo regenerates data/ and outputs/ including local joblib files. The exporter independently regenerates assets/model.js from seed 42. Commit the updated browser assets to publish changes. Keep real student data out of this public repository.
+The demo regenerates data/ and outputs/ including the local joblib file. The exporter independently regenerates assets/model.js from seed 42. Commit the updated browser assets to publish changes. Keep real student data out of this public repository.
 
 On Linux or macOS, use `python3 -m venv .venv` and `.venv/bin/python` in place of the Windows interpreter path. To try another profile, pass `--student 12 --budget 60` to `demo.py`.
 
@@ -63,7 +73,7 @@ Synthetic learning history -> Python 4 KB store -> reopened CSV export
                                |
                        revision suggestions
 
-Synthetic mistakes -> TF-IDF -> vectors.vdb -> cosine search + K-Means
+Synthetic mistakes -> MiniLM (384 dimensions) -> vectors.vdb -> cosine search + K-Means
 ```
 
 ### Storage format
@@ -102,11 +112,11 @@ The planner uses risk = 1 - HLR recall probability and priority = risk * (2 - ma
 - data/attempts.rdb: persistent custom Python record file.
 - data/retrieved_events.csv: exported DB records, verified equal to input.
 - data/training_features.csv: historical features and labels.
-- data/vectors.vdb: saved TF-IDF arrays and IDs.
+- data/vectors.vdb: normalized MiniLM embeddings, cluster labels and IDs.
 - outputs/metrics.json: computed synthetic held-out scores.
 - outputs/demo_report.json: plan, dataset counts and example mistake retrieval.
 - outputs/mistake_clusters.csv: mistake notes with K-Means cluster assignments.
-- outputs/models.joblib / tfidf.joblib: regenerated when running the demo. Only load trusted locally generated model files.
+- outputs/models.joblib: regenerated when running the demo. Only load trusted locally generated model files.
 
 ## What to improve next
 
@@ -114,7 +124,7 @@ The planner uses risk = 1 - HLR recall probability and priority = risk * (2 - ma
 2. Add individual live attempt/revision logging and a paged record append operation.
 3. Collect consented real recall-test data or use an appropriate educational dataset; evaluate domain transfer and user-held-out performance.
 4. Compare scheduling policies fairly using a simulation or controlled equal-budget retention study.
-5. Swap TF-IDF for MiniLM embeddings; manually evaluate semantic retrieval and cluster quality.
+5. Evaluate MiniLM retrieval and cluster quality with independent student queries.
 6. Add index/query support, richer vector storage and more query operations only after the ML pipeline is sound.
 
 ## Development

@@ -1,0 +1,37 @@
+model,query,expected,first,rank
+tfidf,I indexed one slot too far in the list,off by one array index,missing visited set in traversal,2
+tfidf,The last item was never processed,forgot to include final element,recursive call never terminates,0
+tfidf,I accessed a position beyond the end of the list,incorrect array boundary,,0
+tfidf,My binary search moved the lower limit incorrectly,wrong binary search left boundary,binary search termination incorrect,2
+tfidf,My binary search interval stays the same after checking the middle,failed to update midpoint range,binary search termination incorrect,0
+tfidf,Binary search keeps looping forever,binary search termination incorrect,binary search termination incorrect,1
+tfidf,I forgot to record which nodes I had already explored,forgot to mark visited node,forgot to mark visited node,1
+tfidf,I keep revisiting nodes in my graph,visited graph vertex twice,visited graph vertex twice,1
+tfidf,I did not track explored nodes during traversal,missing visited set in traversal,incorrect tree traversal order,2
+tfidf,My DP state transition uses an invalid move,incorrect DP state transition,incorrect DP state transition,1
+tfidf,My DP recurrence uses the wrong previous value,wrong recurrence relation,wrong recurrence relation,1
+tfidf,I left the first cells of my DP table empty,failed to initialize DP state,wrong binary search left boundary,3
+tfidf,I left out the simplest case of recursion,missing recursion base case,missing recursion base case,1
+tfidf,My recursive procedure never returns,recursive call never terminates,recursive call never terminates,1
+tfidf,I used the wrong condition to stop recursing,forgot termination condition,forgot termination condition,1
+tfidf,I explored children of the tree in the wrong sequence,incorrect tree traversal order,incorrect tree traversal order,1
+tfidf,I dereferenced an absent child node,missed null child,missed null child,1
+tfidf,The algorithm skips terminal nodes of a tree,forgot leaf node condition,incorrect tree traversal order,0
+minilm,I indexed one slot too far in the list,off by one array index,off by one array index,1
+minilm,The last item was never processed,forgot to include final element,forgot termination condition,2
+minilm,I accessed a position beyond the end of the list,incorrect array boundary,forgot to include final element,7
+minilm,My binary search moved the lower limit incorrectly,wrong binary search left boundary,wrong binary search left boundary,1
+minilm,My binary search interval stays the same after checking the middle,failed to update midpoint range,binary search termination incorrect,3
+minilm,Binary search keeps looping forever,binary search termination incorrect,binary search termination incorrect,1
+minilm,I forgot to record which nodes I had already explored,forgot to mark visited node,forgot to mark visited node,1
+minilm,I keep revisiting nodes in my graph,visited graph vertex twice,visited graph vertex twice,1
+minilm,I did not track explored nodes during traversal,missing visited set in traversal,forgot to mark visited node,2
+minilm,My DP state transition uses an invalid move,incorrect DP state transition,incorrect DP state transition,1
+minilm,My DP recurrence uses the wrong previous value,wrong recurrence relation,wrong recurrence relation,1
+minilm,I left the first cells of my DP table empty,failed to initialize DP state,failed to initialize DP state,1
+minilm,I left out the simplest case of recursion,missing recursion base case,missing recursion base case,1
+minilm,My recursive procedure never returns,recursive call never terminates,recursive call never terminates,1
+minilm,I used the wrong condition to stop recursing,forgot termination condition,recursive call never terminates,4
+minilm,I explored children of the tree in the wrong sequence,incorrect tree traversal order,incorrect tree traversal order,1
+minilm,I dereferenced an absent child node,missed null child,missed null child,1
+minilm,The algorithm skips terminal nodes of a tree,forgot leaf node condition,incorrect tree traversal order,2

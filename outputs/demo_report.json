@@ -54,33 +54,33 @@
   "example_global_mistake_search": [
     {
       "mistake": "incorrect DP state transition",
-      "score": 0.6541739711298287,
+      "score": 0.7249693274497986,
       "student_id": 1,
       "problem_id": 14
     },
     {
-      "mistake": "incorrect DP state transition",
-      "score": 0.6541739711298287,
-      "student_id": 1,
-      "problem_id": 14
-    },
-    {
-      "mistake": "incorrect DP state transition",
-      "score": 0.6541739711298287,
+      "mistake": "wrong recurrence relation",
+      "score": 0.642082691192627,
       "student_id": 1,
       "problem_id": 12
     },
     {
-      "mistake": "incorrect DP state transition",
-      "score": 0.6541739711298287,
-      "student_id": 2,
-      "problem_id": 12
+      "mistake": "missing recursion base case",
+      "score": 0.46555882692337036,
+      "student_id": 1,
+      "problem_id": 19
     },
     {
-      "mistake": "incorrect DP state transition",
-      "score": 0.6541739711298287,
-      "student_id": 2,
-      "problem_id": 14
+      "mistake": "failed to initialize DP state",
+      "score": 0.4395030736923218,
+      "student_id": 1,
+      "problem_id": 15
+    },
+    {
+      "mistake": "recursive call never terminates",
+      "score": 0.43808937072753906,
+      "student_id": 1,
+      "problem_id": 19
     }
   ]
 }

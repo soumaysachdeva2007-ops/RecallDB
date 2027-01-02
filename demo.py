@@ -41,7 +41,6 @@ def main():
     _,candidates=make_features(loaded,as_of)
     plan=make_plan(candidates,models,args.student,args.budget)
     vectorizer,labels=build_vectors(notes,data/"vectors.vdb")
-    joblib.dump(vectorizer,out/"tfidf.joblib")
     notes.assign(cluster=labels).to_csv(out/"mistake_clusters.csv",index=False)
     matches=retrieve("incorrect DP recurrence transition",vectorizer,data/"vectors.vdb",5)
     report={"data_origin":"synthetic only","seed":args.seed,"students":int(loaded.student_id.nunique()),
